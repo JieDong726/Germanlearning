@@ -18,7 +18,15 @@
 - nebensatz-verbende: fail
 ### 学习者的理解
 - da-wort-vor-dass: 我现在先想动词带哪个介词，再决定 darauf
+### 学习记录
+- 分钟: 103
+- 完成: review, episode, lecture, own, speaking（plan.json 里 blocks 的 id）
+- 视频: ep35 完成；ep32 已内化
+- 抽考: 9/9
+- 周测: 18/20；错的标签：genus, modalverb-infinitiv
 ```
+
+- 学习记录：Muse 页面上的打卡、分钟数、抽考 / 周测成绩、「已内化」都写在这里，Claude 合并进 learner/progress.csv，用来做周报和调整计划。
 
 规则：
 - `tag` 用 `learner/tags.json` 里已有的标签；没有合适的就写 `new:简短描述`，Claude 合并时会建新标签并挂到语法树节点上。

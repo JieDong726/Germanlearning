@@ -1,6 +1,7 @@
 # 学习者档案（给 Muse 和 Claude）
 
 - `errors.csv`：错题档案（每条：日期、弱点类别、错句、正确句、规则、学习者自己的理解、来源）。动态更新。
+- `plan.json`：**今天的完整学习计划**（每天早上由 Claude 生成）。Muse 的页面和练习都按它排，不另排进度。
 - `map.md` / `grammar_tree.json`：A1–B1 语法树（61 个节点，7 枝），每个节点的状态、专题讲义、相关视频和练习册。网页版：`../map/`。
 - `tags.json`：每个错题标签的规则、例句、所属语法树节点。
 - `inbox/`：Muse 的错题块，等 Claude 合并（格式见 inbox/README.md）。
