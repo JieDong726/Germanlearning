@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>视频语法册</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1f2328;--mute:#5b6270;--line:#e3ded3;--acc:#2f5bd3}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171b;--card:#1e2127;--ink:#e8e6e1;--mute:#a3a9b5;--line:#333842;--acc:#86a6ff}}
+:root[data-theme="dark"]{--bg:#15171b;--card:#1e2127;--ink:#e8e6e1;--mute:#a3a9b5;--line:#333842;--acc:#86a6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 56px}.top a{color:var(--acc);text-decoration:none;font-size:14px;margin-right:14px}
+h1{font-size:26px;margin:14px 0 4px}p.sub{color:var(--mute);margin-top:0}
+.item{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.no{font-weight:700;color:var(--acc);min-width:2.2em}.t{font-weight:600}.g{color:var(--mute);font-size:14px}.links{margin-left:auto;display:flex;gap:10px;font-size:14px;white-space:nowrap}
+.links a{color:var(--acc);text-decoration:none}
+@media (max-width:520px){.item{flex-wrap:wrap}.links{margin-left:3.2em}}
+</style></head><body><div class="wrap">
+<div class="top"><a href="../videos/">德语情景视频</a><a href="../">B1 语法路线</a></div>
+<h1>视频语法册</h1><p class="sub">每集视频配一本语法册：视频里只讲公式，这里讲细节、常见错误，并附互动练习。由新到旧排列。</p>
+<div id="list"></div></div>
+<script>
+// newest first; add each new workbook at the top
+const BOOKS = [
+  {n:"35", t:"网店开张", g:"je …, desto / umso"},
+];
+const list=document.getElementById('list');
+for(const b of BOOKS){const d=document.createElement('div');d.className='item';
+ const no=document.createElement('span');no.className='no';no.textContent=b.n;
+ const m=document.createElement('div');const t=document.createElement('div');t.className='t';t.textContent=b.g;const g=document.createElement('div');g.className='g';g.textContent='第 '+b.n+' 集 · '+b.t;m.append(t,g);
+ const l=document.createElement('div');l.className='links';const a1=document.createElement('a');a1.href='ep'+b.n+'.html';a1.textContent='语法册 →';const a2=document.createElement('a');a2.href='../videos/ep'+b.n+'.html';a2.textContent='视频';l.append(a2,a1);
+ d.append(no,m,l);list.append(d);}
+</script></body></html>

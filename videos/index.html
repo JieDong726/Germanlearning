@@ -43,12 +43,12 @@ h1 { font-size: 30px; margin: 6px 0 6px; text-wrap: balance; }
   <p class="lead">陈芸在科隆 LumaTec 公司工作的一年。每集 20 个词、一个 B1 语法点：单词卡 → 情景对话 → 语法 → 再听一遍。每天早上更新一集；新学的词会陆续加进来。</p>
   <div class="progress"><div class="bar"><i id="bar"></i></div><span id="count"></span></div>
   <div class="list" id="list"></div>
-  <p class="foot">词汇来自 Quizlet 单词集；语法章节会链接到 Germanlearning 仓库里对应的练习册。</p>
+  <p class="foot">词汇来自 wordbank 词库。视频里的语法只讲公式；从第 35 集起每集配一本详细的<a href="../grammatik/" style="color:inherit">语法册</a>（讲解 + 常见错误 + 互动练习）。</p>
 </div>
 <script>
 // EPISODES: newest first; add each new episode at the top
 const EPISODES = [
-  {n:"35", t:"网店开张", g:"je …, desto / umso", url:"ep35.html"},
+  {n:"35", t:"网店开张", g:"je …, desto / umso", url:"ep35.html", wb:"../grammatik/ep35.html"},
   {n:"32", t:"电脑被锁了！", g:"被动态：过去时 · 完成时 · 状态", url:"ep32.html"},
   {n:"31", t:"破冰：认错人了", g:"构词：un- / -lich / -schaft", url:"ep31.html"},
   {n:"30", t:"精读：联系新客户", g:"长句拆解：从句与 zu 不定式", url:"ep30.html"},
@@ -89,6 +89,7 @@ for (const e of EPISODES) {
   const t = document.createElement('div'); t.className = 't';
   const b = document.createElement('b'); b.textContent = e.t;
   const s = document.createElement('span'); s.textContent = '语法：' + e.g;
+  if (e.wb) { const w = document.createElement('a'); w.href = e.wb; w.textContent = ' · 语法册 →'; w.style.color = 'inherit'; s.append(w); }
   t.append(b, s);
   let r;
   if (e.url) { r = document.createElement('a'); r.className = 'play'; r.href = e.url; r.target = '_blank'; r.rel = 'noopener noreferrer'; r.textContent = '观看'; done++; }
