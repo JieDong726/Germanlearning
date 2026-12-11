@@ -2,19 +2,19 @@
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：缺口 3，薄弱 11，未学 5，学过·未检验 30，基础·未检验 12；讲义已写 2 / 61。
+统计：缺口 5，薄弱 13，未学 5，学过·未检验 29，基础·未检验 9；讲义已写 2 / 61。
 
 ## 1 动词与时态
 
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
-| A1 | 现在时变位（含不规则）、主谓一致（Präsens） `praesens` | 薄弱 | 1 |  |  |  |
-| A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 3 |  |  |  |
+| A1 | 现在时变位（含不规则）、主谓一致（Präsens） `praesens` | 薄弱 | 3 |  |  |  |
+| A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 7 |  |  |  |
 | A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
 | A1 | 命令式（Imperativ） `imperativ` | 基础·未检验 |  |  |  |  |
 | A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 基础·未检验 |  |  |  |  |
 | A2 | sein / haben / 情态动词的过去时（Präteritum: sein, haben, Modalverben） `praet-sein-modal` | 学过·未检验 |  |  | [ep22](https://jiedong726.github.io/Germanlearning/videos/ep22.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
-| A2 | 反身动词（reflexive Verben） `reflexiv` | 薄弱 | 1 |  | [ep02](https://jiedong726.github.io/Germanlearning/videos/ep02.html) [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
+| A2 | 反身动词（reflexive Verben） `reflexiv` | 缺口 | 3 |  | [ep02](https://jiedong726.github.io/Germanlearning/videos/ep02.html) [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
 | A2 | würde / hätte / wäre / könnte 礼貌说法（höfliche Bitten mit Konjunktiv II） `wuerde-hoeflich` | 薄弱 | 1 |  | [ep07](https://jiedong726.github.io/Germanlearning/videos/ep07.html) |  |
 | B1 | 过去时 Präteritum（Präteritum） `praeteritum` | 学过·未检验 |  |  | [ep04](https://jiedong726.github.io/Germanlearning/videos/ep04.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Praeteritum_Beruf_Training.html) |
 | B1 | 过去完成时（Plusquamperfekt） `plusquamperfekt` | 学过·未检验 |  |  | [ep21](https://jiedong726.github.io/Germanlearning/videos/ep21.html) |  |
@@ -32,8 +32,8 @@
 
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
-| A1 | 名词的性与复数（Genus und Plural） `genus-plural` | 基础·未检验 |  |  |  |  |
-| A1 | 第一 / 四格冠词（Artikel im Nominativ und Akkusativ） `nom-akk-artikel` | 薄弱 | 1 |  |  |  |
+| A1 | 名词的性与复数（Genus und Plural） `genus-plural` | 缺口 | 4 |  |  |  |
+| A1 | 第一 / 四格冠词（Artikel im Nominativ und Akkusativ） `nom-akk-artikel` | 薄弱 | 2 |  |  |  |
 | A1 | kein / nicht 否定（Negation） `negation` | 基础·未检验 |  |  |  |  |
 | A2 | 第三格（冠词、名词词尾）（Dativ） `dativ` | 薄弱 | 1 |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Dativ_Beruf_Training.html) |
 | B1 | 第二格（Genitiv） `genitiv` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer.Genitive.html) |
@@ -59,7 +59,7 @@
 | A2 | 形容词变格（定冠词 / 不定冠词 / 无冠词）（Adjektivdeklination） `adj-deklination` | 薄弱 | 3 |  | [ep08](https://jiedong726.github.io/Germanlearning/videos/ep08.html) [ep19](https://jiedong726.github.io/Germanlearning/videos/ep19.html) |  |
 | A2 | 比较级和最高级（Komparativ und Superlativ） `komparativ` | 薄弱 | 1 |  | [ep15](https://jiedong726.github.io/Germanlearning/videos/ep15.html) |  |
 | B1 | als / wie / genauso … wie（Vergleichssätze） `vergleich` | 学过·未检验 |  |  | [ep27](https://jiedong726.github.io/Germanlearning/videos/ep27.html) |  |
-| B1 | 分词作形容词（interessant / interessiert）（Partizipien als Adjektive） `partizip-adj` | 薄弱 | 1 |  |  |  |
+| B1 | 分词作形容词（interessant / interessiert）（Partizipien als Adjektive） `partizip-adj` | 薄弱 | 2 |  |  |  |
 | B1 | 名词化形容词（der Angestellte）（substantivierte Adjektive） `adj-nominal` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Substantivierte_Adjektive_Beruf_Sprechen.html) |
 
 ## 5 介词
@@ -67,7 +67,7 @@
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
 | A1 | 时间介词 am / um / im / von … bis（temporale Präpositionen） `praep-zeit` | 学过·未检验 |  |  | [ep29](https://jiedong726.github.io/Germanlearning/videos/ep29.html) |  |
-| A1 | 地点介词 in / aus / nach / zu / bei（lokale Präpositionen） `praep-ort` | 基础·未检验 |  |  |  |  |
+| A1 | 地点介词 in / aus / nach / zu / bei（lokale Präpositionen） `praep-ort` | 薄弱 | 1 |  |  |  |
 | A2 | 四格介词和三格介词（Präpositionen mit Akk. / Dat.） `praep-akk-dat` | 学过·未检验 |  |  | [ep05](https://jiedong726.github.io/Germanlearning/videos/ep05.html) |  |
 | A2 | 双向介词（stellen / stehen）（Wechselpräpositionen） `wechselpraep` | 基础·未检验 |  |  |  |  |
 | B1 | 二格介词（wegen / trotz / während / innerhalb）（Präpositionen mit Genitiv） `praep-genitiv` | 学过·未检验 |  |  | [ep17](https://jiedong726.github.io/Germanlearning/videos/ep17.html) [ep24](https://jiedong726.github.io/Germanlearning/videos/ep24.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer.Genitive.html) |
@@ -76,7 +76,7 @@
 
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
-| A1 | 主句动词第二位与倒装（Verbzweitstellung） `v2-inversion` | 基础·未检验 |  |  |  |  |
+| A1 | 主句动词第二位与倒装（Verbzweitstellung） `v2-inversion` | 薄弱 | 1 |  |  |  |
 | A1 | W- 问句和是非问句（W-Fragen und Ja/Nein-Fragen） `fragen` | 基础·未检验 |  |  |  |  |
 | A2 | 并列连词 und / aber / oder / denn / sondern（Konjunktionen (Position 0)） `konj-hauptsatz` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) |
 | A2 | 从句语序：dass / weil / wenn / ob，动词放句末（Nebensatz: Verb am Ende） `nebensatz` | 缺口 | 3 |  | [ep30](https://jiedong726.github.io/Germanlearning/videos/ep30.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) |
@@ -85,8 +85,8 @@
 | B1 | 原因和结果：weil / da / denn / deshalb / darum / sodass（kausale und konsekutive Verbindungen） `kausal-konsekutiv` | 学过·未检验 |  |  | [ep13](https://jiedong726.github.io/Germanlearning/videos/ep13.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) [2](https://jiedong726.github.io/Germanlearning/B1_Lassen_Konsekutivsatz_Beruf.html) |
 | B1 | obwohl / trotzdem / trotz（konzessive Verbindungen） `konzessiv` | 学过·未检验 |  |  | [ep24](https://jiedong726.github.io/Germanlearning/videos/ep24.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) |
 | B1 | um … zu / damit（Finalsätze） `um-zu-damit` | 学过·未检验 |  |  | [ep09](https://jiedong726.github.io/Germanlearning/videos/ep09.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Um_Zu_Damit_Wozu_Beruf.html) |
-| B1 | dass 从句还是 zu 不定式（dass-Satz oder Infinitiv mit zu） `dass-oder-zu` | 薄弱 | 2 |  | [ep16](https://jiedong726.github.io/Germanlearning/videos/ep16.html) [ep30](https://jiedong726.github.io/Germanlearning/videos/ep30.html) |  |
-| B1 | 间接疑问句（indirekte Fragen） `indirekte-frage` | 学过·未检验 |  |  | [ep14](https://jiedong726.github.io/Germanlearning/videos/ep14.html) |  |
+| B1 | dass 从句还是 zu 不定式（dass-Satz oder Infinitiv mit zu） `dass-oder-zu` | 薄弱 | 3 |  | [ep16](https://jiedong726.github.io/Germanlearning/videos/ep16.html) [ep30](https://jiedong726.github.io/Germanlearning/videos/ep30.html) |  |
+| B1 | 间接疑问句（indirekte Fragen） `indirekte-frage` | 薄弱 | 1 |  | [ep14](https://jiedong726.github.io/Germanlearning/videos/ep14.html) |  |
 | B1 | 关系从句（Relativsätze） `relativsatz` | 学过·未检验 |  |  | [ep01](https://jiedong726.github.io/Germanlearning/videos/ep01.html) [ep23](https://jiedong726.github.io/Germanlearning/videos/ep23.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Relativsaetze_Beruf_Training.html) |
 | B1 | 双部分连词 sowohl … als auch / weder … noch …（zweiteilige Konjunktionen） `doppelkonj` | 学过·未检验 |  |  | [ep12](https://jiedong726.github.io/Germanlearning/videos/ep12.html) |  |
 | B1 | je … desto / umso（je … desto） `je-desto` | 学过·未检验 |  |  | [ep35](https://jiedong726.github.io/Germanlearning/videos/ep35.html) |  |
@@ -124,3 +124,10 @@
 | `frage-wo-wort` | `da-wo-woerter` |
 | `artikel` | `nom-akk-artikel` |
 | `wortstellung-mittelfeld` | `mittelfeld-nicht` |
+| `sein-plus-verb` | `praesens` |
+| `w-nebensatz` | `indirekte-frage` |
+| `genus` | `genus-plural` |
+| `modalverb-infinitiv` | `modalverben` |
+| `praep-wahl` | `praep-ort` |
+| `verb-fehlt` | `v2-inversion` |
+| `es-adj-zu` | `dass-oder-zu` |

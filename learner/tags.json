@@ -162,5 +162,60 @@
   "cat": "发音",
   "rule": "usw. 读 und so weiter；z. B. 读 zum Beispiel。",
   "ex": ""
+ },
+ "sein-plus-verb": {
+  "zh": "实义动词前别加 bin / ist",
+  "cat": "语法",
+  "rule": "一个句子只有一个变位动词：Ich interessiere mich …（不是 Ich bin interessiere）。要用 sein 就配形容词或分词：Ich bin interessiert.",
+  "ex": "Ich arbeite hier. / Ich bin hier neu.",
+  "node": "praesens"
+ },
+ "w-nebensatz": {
+  "zh": "间接疑问句：动词放句末",
+  "cat": "语法",
+  "rule": "Ich weiß nicht / Können Sie mir sagen + was / wann / wo / wie / ob …：从句里变位动词放最后，主语在疑问词后面。",
+  "ex": "Können Sie mir sagen, wann das Gespräch beginnt?",
+  "node": "indirekte-frage"
+ },
+ "wortart": {
+  "zh": "名词和动词分清",
+  "cat": "词汇",
+  "rule": "arbeiten（动词）/ die Arbeit（名词）；bewerben / die Bewerbung；名词大写、带冠词。",
+  "ex": "Die Arbeit beginnt um acht. Ich arbeite ab acht."
+ },
+ "genus": {
+  "zh": "名词的性",
+  "cat": "语法",
+  "rule": "词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。",
+  "ex": "die Besprechung, der Stil, das Gespräch",
+  "node": "genus-plural"
+ },
+ "modalverb-infinitiv": {
+  "zh": "情态动词 + 不定式（不加 zu）",
+  "cat": "语法",
+  "rule": "können / müssen / sollen / wollen / dürfen / möchten：第二位变位，另一个动词用原形放句末，不加 zu，不用分词；可分动词在句末合写（aussehen, vorbereiten）。",
+  "ex": "Der Bewerber soll sich gut vorbereiten und freundlich wirken.",
+  "node": "modalverben"
+ },
+ "praep-wahl": {
+  "zh": "介词选择（工作场景）",
+  "cat": "语法",
+  "rule": "在某公司：bei + Dat.（bei einer Bank）；在某部门：in der Abteilung；担任职位：als Assistent；举例：wie + 同格。",
+  "ex": "Ich arbeite als Assistent bei einer Versicherung.",
+  "node": "praep-ort"
+ },
+ "verb-fehlt": {
+  "zh": "句子要有变位动词",
+  "cat": "语法",
+  "rule": "德语每个主句都需要一个变位动词放第二位；形容词前常用 sein：Dann sind Sie nicht so nervös.",
+  "ex": "Dann ist man ruhiger.",
+  "node": "v2-inversion"
+ },
+ "es-adj-zu": {
+  "zh": "Es ist + 形容词 + zu 不定式",
+  "cat": "语法",
+  "rule": "评价一件事（有用、重要、难）：Es ist / Es kann … sein, … zu + 不定式。主语是 es，不是 man；可分动词 zu 在中间：aufzuschreiben。",
+  "ex": "Es ist nützlich, sich Notizen zu machen.",
+  "node": "dass-oder-zu"
  }
 }
