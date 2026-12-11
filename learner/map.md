@@ -2,14 +2,14 @@
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：缺口 5，薄弱 13，未学 5，学过·未检验 29，基础·未检验 9；讲义已写 2 / 61。
+统计：缺口 5，薄弱 13，未学 5，学过·未检验 29，基础·未检验 9；讲义已写 3 / 61。
 
 ## 1 动词与时态
 
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
 | A1 | 现在时变位（含不规则）、主谓一致（Präsens） `praesens` | 薄弱 | 3 |  |  |  |
-| A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 7 |  |  |  |
+| A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 7 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html) |  |  |
 | A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
 | A1 | 命令式（Imperativ） `imperativ` | 基础·未检验 |  |  |  |  |
 | A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 基础·未检验 |  |  |  |  |

@@ -8,7 +8,7 @@
   例：*Die Katze frisst, wir essen.*
 - **wir + 情态动词复数形式**（错 4 次，薄弱）：wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。  
   例：*Wir können morgen weitermachen.*  
-  专题：情态动词（讲义待写）
+  专题：情态动词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html)
 - **dass / zu 前面要先放 da(r)-词**（错 4 次，薄弱）：带介词的动词后面接 dass 从句或 zu 不定式时，介词变成 da(r)-词放在主句里：sich freuen auf → Ich freue mich darauf, dass … / darauf, … zu …  
   例：*Wir haben darüber gesprochen, dass das Meeting verschoben wird.*  
   专题：介词动词体系（sich freuen auf …） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html)
@@ -23,7 +23,7 @@
   专题：反身动词（讲义待写）
 - **情态动词 + 不定式（不加 zu）**（错 3 次，薄弱）：können / müssen / sollen / wollen / dürfen / möchten：第二位变位，另一个动词用原形放句末，不加 zu，不用分词；可分动词在句末合写（aussehen, vorbereiten）。  
   例：*Der Bewerber soll sich gut vorbereiten und freundlich wirken.*  
-  专题：情态动词（讲义待写）
+  专题：情态动词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html)
 - **事物用 da(r)+介词**（错 2 次，薄弱）：代替一件事物时用 da(r)+介词：an dem Training → daran, auf die Reisen → darauf。元音开头的介词加 r。  
   例：*Das Training war gut. Ich habe gern daran teilgenommen.*  
   专题：da(r)- / wo(r)- 与「介词 + 人称代词」 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html)
