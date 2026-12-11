@@ -1,1 +1,916 @@
 word,article_plural,pos,chinese,example_de,example_zh,source,date_added,status,used_in_episode
+der Empfang,"der, -¨e",Nomen,前台，接待处,Bitte melden Sie sich am Empfang.,请您到前台登记。,旧词库,2026-12-11,used,ep01
+erwarten,,Verb,期待，等候,Wir erwarten Sie schon.,我们已经在等您了。,旧词库,2026-12-11,used,ep01
+einen Termin haben,mit + Dat.,Ausdruck,（和某人）有预约,Ich habe um neun Uhr einen Termin mit Herrn Wagner.,我九点和 Wagner 先生有个预约。,旧词库,2026-12-11,used,ep01
+Platz nehmen,nimmt · nahm · hat genommen,Ausdruck,就座,Nehmen Sie doch bitte Platz!,请坐吧！,旧词库,2026-12-11,used,ep01
+Bescheid sagen,jemandem (Dat.) Bescheid sagen,Ausdruck,通知（某人）,Ich sage Herrn Wagner sofort Bescheid.,我马上通知 Wagner 先生。,旧词库,2026-12-11,used,ep01
+geschätzt,,Adjektiv,受人尊敬的，被看重的,Herr Wagner ist ein sehr geschätzter Chef.,Wagner 先生是一位很受尊敬的领导。,旧词库,2026-12-11,used,ep01
+der Eindruck,"der, die Eindrücke",Nomen,印象,Wie ist Ihr erster Eindruck?,您的第一印象怎么样？,旧词库,2026-12-11,used,ep01
+hilfsbereit,,Adjektiv,乐于助人的,Die Kollegin am Empfang war sehr hilfsbereit.,前台的同事非常乐于助人。,旧词库,2026-12-11,used,ep01
+vorstellen,jemandem (Dat.) jemanden (Akk.) vorstellen,Verb,介绍,Darf ich Ihnen Frau Chen vorstellen?,请允许我向您介绍陈女士。,旧词库,2026-12-11,used,ep01
+zu Beginn,,Ausdruck,一开始，起初,Zu Beginn zeige ich Ihnen die Abteilungen.,一开始我先带您看看各个部门。,旧词库,2026-12-11,used,ep01
+zusammenarbeiten,mit + Dat. · arbeitete zusammen · hat zusammengearbeitet,Verb,合作，一起工作,Mit diesen Abteilungen arbeiten Sie oft zusammen.,您会经常和这些部门合作。,旧词库,2026-12-11,used,ep01
+die Buchhaltung,"die, ohne Plural",Nomen,会计部，财务处,Er arbeitet seit zwanzig Jahren in der Buchhaltung.,他在财务部工作了二十年。,旧词库,2026-12-11,used,ep01
+langjährig,,Adjektiv,多年的，长期的,Herr Özdemir ist ein langjähriger Kollege.,厄兹代米尔先生是一位共事多年的同事。,旧词库,2026-12-11,used,ep01
+der Buchhalter,"der, - / die Buchhalterin, -nen",Nomen,会计,Der Buchhalter prüft alle Quittungen.,会计检查所有的收据。,旧词库,2026-12-11,used,ep01
+der Spitzname,"der, -n",Nomen,外号，昵称,Memo ist mein Spitzname.,Memo 是我的外号。,旧词库,2026-12-11,used,ep01
+der Vertreter,"der, - / die Vertreterin, -nen",Nomen,（销售）代表,Jonas arbeitet als Vertreter für unsere neue Produktlinie.,Jonas 是我们新产品线的销售代表。,旧词库,2026-12-11,used,ep01
+sich kümmern um,+ Akk. · kümmerte sich · hat sich gekümmert,Verb,负责，处理，照顾,"Keine Sorge, ich kümmere mich darum.",别担心，这事我来处理。,旧词库,2026-12-11,used,ep01
+der Kundendienst,"der, -e",Nomen,客户服务（部）,Der Kundendienst beantwortet alle Kundenanfragen.,客服部回答所有客户咨询。,旧词库,2026-12-11,used,ep01
+kompetent,,Adjektiv,有能力的，专业的,Die Kollegen im Kundendienst sind sehr kompetent.,客服部的同事都非常专业。,旧词库,2026-12-11,used,ep01
+sympathisch,,Adjektiv,讨人喜欢的，给人好感的,Das Team ist wirklich sympathisch.,这个团队真的很讨人喜欢。,旧词库,2026-12-11,used,ep01
+der Aufgabenbereich,"der, -e",Nomen,职责范围，任务范围,Mein Aufgabenbereich umfasst die Kundenbetreuung.,我的职责范围包括客户服务。,旧词库,2026-12-11,used,ep02
+umfassen,umfasste · hat umfasst,Verb,包括，包含,Das Projekt umfasst drei Phasen.,这个项目包括三个阶段。,旧词库,2026-12-11,used,ep02
+die Verantwortlichkeit,"die, -en",Nomen,职责，责任,Die Verantwortlichkeiten im Team sind klar verteilt.,团队里的职责分得很清楚。,旧词库,2026-12-11,used,ep02
+verantwortlich sein für,+ Akk.,Ausdruck,对……负责,Wer ist für die Datenanalyse verantwortlich?,谁负责数据分析？,旧词库,2026-12-11,used,ep02
+die Korrespondenz,"die, ohne Plural",Nomen,（商务）往来信函,Sie erledigt die tägliche Korrespondenz.,她处理日常的商务信函。,旧词库,2026-12-11,used,ep02
+erledigen,erledigte · hat erledigt,Verb,处理完，办妥,"Keine Sorge, ich erledige das sofort.",别担心，我马上办好。,旧词库,2026-12-11,used,ep02
+die Pressemitteilung,"die, -en",Nomen,新闻稿,Ich muss heute eine Pressemitteilung verfassen.,我今天得写一份新闻稿。,旧词库,2026-12-11,used,ep02
+verfassen,verfasste · hat verfasst,Verb,撰写，起草,Wer verfasst den Text für die Webseite?,网站上的文字谁来写？,旧词库,2026-12-11,used,ep02
+der Bericht,"der, -e",Nomen,报告,Der Bericht ist bis Freitag fertig.,报告周五之前完成。,旧词库,2026-12-11,used,ep02
+analysieren,analysierte · hat analysiert,Verb,分析,Wir analysieren die Verkaufszahlen.,我们分析销售数据。,旧词库,2026-12-11,used,ep02
+assistieren,jemandem (Dat.) bei etwas (Dat.) assistieren,Verb,协助（某人做某事）,Ich assistiere dem Chef bei der Planung.,我协助领导做计划。,旧词库,2026-12-11,used,ep02
+Zeit verbringen mit,verbrachte · hat verbracht · + Dat.,Ausdruck,花时间在……上；和……一起度过,Ich verbringe viel Zeit mit meinen Kollegen.,我花很多时间和同事们在一起。,旧词库,2026-12-11,used,ep02
+die Kundenbetreuung,"die, ohne Plural",Nomen,客户服务，客户关怀,Gute Kundenbetreuung ist sehr wichtig.,好的客户服务非常重要。,旧词库,2026-12-11,used,ep02
+die Datenanalyse,"die, -n",Nomen,数据分析,Die Datenanalyse dauert noch eine Woche.,数据分析还需要一周。,旧词库,2026-12-11,used,ep02
+wöchentlich,,Adjektiv / Adverb,每周的，每周一次,Wir haben ein wöchentliches Meeting am Montag.,我们每周一开一次例会。,旧词库,2026-12-11,used,ep02
+die Durchführung,"die, -en",Nomen,执行，实施,Jonas ist für die Durchführung der Aktion verantwortlich.,Jonas 负责这次活动的执行。,旧词库,2026-12-11,used,ep02
+die Marketingabteilung,"die, -en",Nomen,市场部,In welcher Abteilung arbeitest du? In der Marketingabteilung.,你在哪个部门工作？在市场部。,旧词库,2026-12-11,used,ep02
+sich konzentrieren auf,+ Akk. · konzentrierte sich · hat sich konzentriert,Verb,专注于，集中精力于,Wir müssen uns auf den Ausbau konzentrieren.,我们必须专注于业务扩展。,旧词库,2026-12-11,used,ep02
+die Unterlagen,"die, Plural",Nomen,文件，资料,Bitte schicken Sie mir die Unterlagen per E-Mail.,请把资料用邮件发给我。,旧词库,2026-12-11,used,ep02
+rechtzeitig,,Adjektiv / Adverb,及时的，按时的,Bitte geben Sie den Bericht rechtzeitig ab.,请按时交报告。,旧词库,2026-12-11,used,ep02
+der Einzelhandel,"der, ohne Plural",Nomen,零售业,Unsere Produkte gibt es im Einzelhandel.,我们的产品在零售店有售。,旧词库,2026-12-11,used,ep03
+der Großhandel,"der, ohne Plural",Nomen,批发业,Der Großhandel kauft große Mengen.,批发商大批量采购。,旧词库,2026-12-11,used,ep03
+die Branche,"die, -n",Nomen,行业,In welcher Branche arbeiten Sie?,您在哪个行业工作？,旧词库,2026-12-11,used,ep03
+das Großunternehmen,"das, -",Nomen,大型企业,LumaTec ist ein Großunternehmen mit über fünftausend Mitarbeitern.,LumaTec 是一家有五千多名员工的大企业。,旧词库,2026-12-11,used,ep03
+der Hauptsitz,"der, -e",Nomen,总部,Der Hauptsitz der Firma ist in Köln.,公司总部在科隆。,旧词库,2026-12-11,used,ep03
+die Zentrale,"die, -n",Nomen,总部，总公司,Die Zentrale entscheidet über das Budget.,预算由总部决定。,旧词库,2026-12-11,used,ep03
+die Niederlassung,"die, -en",Nomen,分支机构，营业处,Wir haben eine Niederlassung in Polen.,我们在波兰有一个分支机构。,旧词库,2026-12-11,used,ep03
+die Filiale,"die, -n",Nomen,分店，分行,Die Bank hat eine Filiale am Bahnhof.,这家银行在火车站有一个分行。,旧词库,2026-12-11,used,ep03
+die Zweigstelle,"die, -n",Nomen,分部，分支机构,Die Zweigstelle in Shanghai ist noch klein.,上海的分部规模还很小。,旧词库,2026-12-11,used,ep03
+der Standort,"der, -e",Nomen,所在地，营业地点,Das Unternehmen hat drei Standorte.,这家企业有三个营业地点。,旧词库,2026-12-11,used,ep03
+die Fabrik,"die, -en",Nomen,工厂,In der Fabrik arbeiten achthundert Menschen.,这家工厂有八百名工人。,旧词库,2026-12-11,used,ep03
+die Dienstleistung,"die, -en",Nomen,服务,Wir bieten auch Dienstleistungen wie Reparaturen an.,我们也提供维修之类的服务。,旧词库,2026-12-11,used,ep03
+liefern an,+ Akk. · lieferte · hat geliefert,Ausdruck,向……供货，交付给,Wir liefern an Händler in ganz Europa.,我们向全欧洲的经销商供货。,旧词库,2026-12-11,used,ep03
+hergestellt werden,herstellen · stellte her · hat hergestellt,Ausdruck,被生产，被制造,Die Geräte werden in Deutschland hergestellt.,这些设备是在德国生产的。,旧词库,2026-12-11,used,ep03
+der Hersteller,"der, -",Nomen,制造商，生产商,LumaTec ist ein Hersteller von Haushaltsgeräten.,LumaTec 是一家家电制造商。,旧词库,2026-12-11,used,ep03
+die Marke,"die, -n",Nomen,品牌,Diese Marke kennt fast jeder.,这个品牌几乎人人都知道。,旧词库,2026-12-11,used,ep03
+kostengünstig,,Adjektiv,成本低的，划算的,Wir suchen eine kostengünstige Lösung.,我们在找一个划算的解决方案。,旧词库,2026-12-11,used,ep03
+umweltfreundlich,,Adjektiv,环保的,Das neue Gerät ist besonders umweltfreundlich.,这台新设备特别环保。,旧词库,2026-12-11,used,ep03
+effektiv,,Adjektiv,有效的，高效的,Diese Werbung ist sehr effektiv.,这个广告效果很好。,旧词库,2026-12-11,used,ep03
+der Verbraucher,"der, - / die Verbraucherin, -nen",Nomen,消费者,Die Verbraucher wollen gute Qualität zu fairen Preisen.,消费者想要价格公道的好质量产品。,旧词库,2026-12-11,used,ep03
+die Firmengeschichte,"die, -n",Nomen,公司历史,Memo kennt die Firmengeschichte sehr gut.,Memo 对公司历史非常了解。,旧词库,2026-12-11,used,ep04
+die Gründung,"die, -en",Nomen,创立，成立,Seit der Gründung sind hundert Jahre vergangen.,从创立到现在已经过去一百年了。,旧词库,2026-12-11,used,ep04
+gründen,gründete · hat gegründet,Verb,创立，建立,Gustav Lumann gründete das Unternehmen.,古斯塔夫·卢曼创立了这家企业。,旧词库,2026-12-11,used,ep04
+der Gründer,"der, - / die Gründerin, -nen",Nomen,创始人,Der Gründer hatte am Anfang nur zwei Mitarbeiter.,创始人一开始只有两名员工。,旧词库,2026-12-11,used,ep04
+das Fuhrunternehmen,"das, -",Nomen,运输公司,Damals war die Firma ein kleines Fuhrunternehmen.,那时公司还是一家小运输公司。,旧词库,2026-12-11,used,ep04
+der Pferdewagen,"der, -",Nomen,马车,Früher transportierte man Waren mit Pferdewagen.,以前人们用马车运货。,旧词库,2026-12-11,used,ep04
+der LKW,"der, -s",Nomen,卡车，载重汽车,Hermann kaufte die ersten LKW.,赫尔曼买下了第一批卡车。,旧词库,2026-12-11,used,ep04
+das Jahrzehnt,"das, -e",Nomen,十年，年代,In den letzten Jahrzehnten hat sich viel verändert.,过去几十年里变化很大。,旧词库,2026-12-11,used,ep04
+die Fusion,"die, -en",Nomen,合并,Die Fusion war ein großer Erfolg.,这次合并非常成功。,旧词库,2026-12-11,used,ep04
+fusionieren,fusionierte · hat fusioniert,Verb,合并,Die beiden Firmen fusionierten im Jahr neunzehnhundertfünfundsechzig.,这两家公司在1965年合并了。,旧词库,2026-12-11,used,ep04
+die Übernahme,"die, -n",Nomen,接管，收购,Nach der Übernahme bekam die Firma einen neuen Namen.,被收购之后，这家公司换了新名字。,旧词库,2026-12-11,used,ep04
+übernehmen,übernahm · hat übernommen,Verb,接管，承担,Sein Sohn übernahm die Firma.,他的儿子接管了公司。,旧词库,2026-12-11,used,ep04
+beitreten,+ Dat. · trat bei · ist beigetreten,Verb,加入,Lukas trat dem Firmenvorstand bei.,卢卡斯加入了公司董事会。,旧词库,2026-12-11,used,ep04
+der Firmenvorstand,"der, -¨e",Nomen,公司董事会，管理层,Der Firmenvorstand trifft sich jeden Monat.,公司董事会每月开一次会。,旧词库,2026-12-11,used,ep04
+das Wachstum,"das, ohne Plural",Nomen,增长，成长,Das Wachstum war in diesem Jahr besonders stark.,今年的增长特别强劲。,旧词库,2026-12-11,used,ep04
+die Expansion,"die, -en",Nomen,扩张,Die Expansion nach Asien kostet viel Geld.,向亚洲扩张要花很多钱。,旧词库,2026-12-11,used,ep04
+expandieren,expandierte · hat expandiert,Verb,扩张，扩展,Die Firma expandierte nach Osteuropa.,公司向东欧扩张了。,旧词库,2026-12-11,used,ep04
+der Meilenstein,"der, -e",Nomen,里程碑,Die erste Fabrik war ein wichtiger Meilenstein.,第一家工厂是一个重要的里程碑。,旧词库,2026-12-11,used,ep04
+das Jubiläum,"das, die Jubiläen",Nomen,周年纪念,Dieses Jahr feiern wir unser hundertjähriges Jubiläum.,今年我们庆祝一百周年。,旧词库,2026-12-11,used,ep04
+der Urenkel,"der, - / die Urenkelin, -nen",Nomen,曾孙 / 曾孙女,Clara ist die Urenkelin des Gründers.,克拉拉是创始人的曾孙女。,旧词库,2026-12-11,used,ep04
+der Beamer,"der, -",Nomen,投影仪,Der Beamer funktioniert schon wieder nicht.,投影仪又不好用了。,旧词库,2026-12-11,used,ep05
+die Tabelle,"die, -n",Nomen,表格,Die Zahlen stehen in der Tabelle.,数据都在表格里。,旧词库,2026-12-11,used,ep05
+darstellen,stellte dar · hat dargestellt,Verb,展示，呈现,Ich habe die Ergebnisse in einer Grafik dargestellt.,我把结果做成了一张图表。,旧词库,2026-12-11,used,ep05
+der Fakt,"der, -en",Nomen,事实,Das ist ein wichtiger Fakt für unsere Planung.,这是我们做计划时一个重要的事实。,旧词库,2026-12-11,used,ep05
+die Zahl,"die, -en",Nomen,数字，数据,Die Zahlen sind besser als im letzten Jahr.,数据比去年好。,旧词库,2026-12-11,used,ep05
+das Quartal,"das, -e",Nomen,季度,Im dritten Quartal haben wir viel verkauft.,第三季度我们卖得很好。,旧词库,2026-12-11,used,ep05
+der Umsatz,"der, -¨e",Nomen,营业额，销售额,Der Umsatz ist deutlich gestiegen.,销售额明显上升了。,旧词库,2026-12-11,used,ep05
+steigen,stieg · ist gestiegen,Verb,上升，增长,Die Preise steigen jedes Jahr.,价格每年都在上涨。,旧词库,2026-12-11,used,ep05
+sinken,sank · ist gesunken,Verb,下降,Die Kosten sind um fünf Prozent gesunken.,成本下降了百分之五。,旧词库,2026-12-11,used,ep05
+die Ergebnisse,"die, Plural",Nomen,结果，业绩,Die Ergebnisse waren sehr gut.,业绩非常好。,旧词库,2026-12-11,used,ep05
+wesentlich,,Adjektiv,重要的，根本的,Das ist ein wesentlicher Unterschied.,这是一个根本性的区别。,旧词库,2026-12-11,used,ep05
+weit vorn liegen,lag · hat gelegen,Ausdruck,排名靠前，遥遥领先,Bei den Kaffeemaschinen liegen wir weit vorn.,在咖啡机方面我们遥遥领先。,旧词库,2026-12-11,used,ep05
+unter die besten zehn,unter + Akk.（进入某个群体）,Ausdruck,进入前十名,Wir sind unter die besten zehn Hersteller gekommen.,我们进入了制造商前十名。,旧词库,2026-12-11,used,ep05
+im Vergleich zu,+ Dat.,Ausdruck,与……相比,Im Vergleich zum Vorjahr verkaufen wir mehr.,和去年相比，我们卖得更多。,旧词库,2026-12-11,used,ep05
+der Ausbau,"der, ohne Plural",Nomen,扩建，扩展,Wir planen den Ausbau unseres Geschäfts in Asien.,我们计划扩展亚洲业务。,旧词库,2026-12-11,used,ep05
+beschreiben,beschrieb · hat beschrieben,Verb,描述,Können Sie die Entwicklung kurz beschreiben?,您能简单描述一下发展情况吗？,旧词库,2026-12-11,used,ep05
+zum ersten Mal,,Ausdruck,第一次,Ich halte heute zum ersten Mal eine Präsentation.,我今天第一次做报告。,旧词库,2026-12-11,used,ep05
+ausgezeichnet,,Adjektiv,出色的，优秀的,Das ist eine ausgezeichnete Arbeit!,这是一项非常出色的工作！,旧词库,2026-12-11,used,ep05
+die Entwicklung,"die, -en",Nomen,发展，变化,Die Entwicklung im Herbst war positiv.,秋天的发展态势是积极的。,旧词库,2026-12-11,used,ep05
+benötigen,benötigte · hat benötigt,Verb,需要,Für das Projekt benötigen wir mehr Personal.,这个项目我们需要更多人手。,旧词库,2026-12-11,used,ep05
+der Small Talk,"der, -s",Nomen,闲聊,Small Talk auf Deutsch ist gar nicht so schwer.,用德语闲聊其实没那么难。,旧词库,2026-12-11,used,ep06
+sich unterhalten über,+ Akk. · unterhielt sich · hat sich unterhalten,Verb,聊天，交谈（关于……）,Wir haben uns über das Wetter unterhalten.,我们聊了聊天气。,旧词库,2026-12-11,used,ep06
+die Unterhaltung,"die, -en",Nomen,谈话，聊天,Das war eine sehr nette Unterhaltung.,这次聊天很愉快。,旧词库,2026-12-11,used,ep06
+das Gespräch fortsetzen,das,Nomen,继续谈话,Können wir das Gespräch morgen fortsetzen?,我们明天再继续谈好吗？,旧词库,2026-12-11,used,ep06
+Stimmt's?,= Stimmt es?,Verb,对吧？是不是？,"Du kommst aus Bonn, stimmt's?",你是波恩人，对吧？,旧词库,2026-12-11,used,ep06
+bekannt vorkommen,jemandem · kam vor · ist vorgekommen,Ausdruck,看起来眼熟,Sie kommen mir bekannt vor.,您看起来有点眼熟。,旧词库,2026-12-11,used,ep06
+ständig,,Adverb,总是，不断地,Mein Telefon klingelt ständig.,我的电话总是响个不停。,旧词库,2026-12-11,used,ep06
+häufig,,Adverb,经常,Ich esse häufig in der Kantine.,我经常在食堂吃饭。,旧词库,2026-12-11,used,ep06
+ab und zu,,Ausdruck,偶尔，有时,Ab und zu gehe ich ins Kino.,我偶尔去看电影。,旧词库,2026-12-11,used,ep06
+so gut wie nie,= fast nie,Ausdruck,几乎从不,Ich trinke so gut wie nie Kaffee.,我几乎从不喝咖啡。,旧词库,2026-12-11,used,ep06
+pendeln,pendelte · ist gependelt,Verb,通勤,Ich pendle jeden Tag mit dem Zug zur Arbeit.,我每天坐火车通勤上班。,旧词库,2026-12-11,used,ep06
+in Kontakt bleiben,blieb · ist geblieben,Ausdruck,保持联系,Lass uns in Kontakt bleiben!,我们保持联系吧！,旧词库,2026-12-11,used,ep06
+es gewohnt sein,+ zu + Infinitiv,Ausdruck,习惯于（做某事）,"Ich bin es gewohnt, früh aufzustehen.",我习惯早起。,旧词库,2026-12-11,used,ep06
+wegfahren,fuhr weg · ist weggefahren,Verb,出门，外出（旅行）,Am Wochenende fahren wir weg.,周末我们要出去玩。,旧词库,2026-12-11,used,ep06
+irgendwann,,Adverb,某个时候，将来某天,Irgendwann möchte ich in Berlin leben.,将来某天我想住在柏林。,旧词库,2026-12-11,used,ep06
+gemütlich,,Adjektiv,舒适的，惬意的,"Das Café ist klein, aber sehr gemütlich.",这家咖啡馆很小，但很舒适。,旧词库,2026-12-11,used,ep06
+die Umgebung,"die, -en",Nomen,周边地区，环境,Die Umgebung von Köln ist sehr schön.,科隆周边很漂亮。,旧词库,2026-12-11,used,ep06
+mittlerweile,,Adverb,如今，到现在,Mittlerweile spreche ich schon gut Deutsch.,如今我德语已经说得不错了。,旧词库,2026-12-11,used,ep06
+nämlich,,Adverb,因为，其实是,Ich bin müde. Ich habe nämlich schlecht geschlafen.,我很累，因为我没睡好。,旧词库,2026-12-11,used,ep06
+gemeinsam,,Adjektiv / Adverb,一起，共同的,Wir essen gemeinsam zu Mittag.,我们一起吃午饭。,旧词库,2026-12-11,used,ep06
+die Einladung,"die, -en",Nomen,邀请，请柬,Vielen Dank für die Einladung!,谢谢您的邀请！,旧词库,2026-12-11,used,ep07
+zusagen,sagte zu · hat zugesagt,Verb,答应，接受邀请,"Als sie die Einladung bekam, hat sie sofort zugesagt.",她一收到邀请就立刻答应了。,旧词库,2026-12-11,used,ep07
+die Zusage,"die, -n",Nomen,答应，确认参加,Wir haben schon fünfzehn Zusagen.,我们已经收到了十五个确认参加的回复。,旧词库,2026-12-11,used,ep07
+die Absage,"die, -n",Nomen,拒绝，取消,Leider muss ich Ihnen eine Absage geben.,很遗憾，我得谢绝您了。,旧词库,2026-12-11,used,ep07
+dazwischenkommen,kam dazwischen · ist dazwischengekommen,Verb,（临时）有事耽搁,Mir ist leider etwas dazwischengekommen.,很抱歉，我临时有事。,旧词库,2026-12-11,used,ep07
+schon etwas vorhaben,hatte vor · hat vorgehabt,Ausdruck,已经有安排了,Am Samstag habe ich schon etwas vor.,星期六我已经有安排了。,旧词库,2026-12-11,used,ep07
+verschieben,verschob · hat verschoben,Verb,推迟，改期,Wir müssen das Meeting auf Freitag verschieben.,我们得把会议改到星期五。,旧词库,2026-12-11,used,ep07
+demnächst,,Adverb,不久，近期,Demnächst beginnt ein neues Projekt.,近期会开始一个新项目。,旧词库,2026-12-11,used,ep07
+nachholen,holte nach · hat nachgeholt,Verb,补上，改天再做,Das Treffen holen wir nächste Woche nach.,这次聚会我们下周再补上。,旧词库,2026-12-11,used,ep07
+das Treffen,"das, -",Nomen,会面，聚会,Das Treffen findet im Konferenzraum statt.,会面在会议室举行。,旧词库,2026-12-11,used,ep07
+sich herzlich bedanken für,+ Akk.,Verb,衷心感谢……,Ich bedanke mich herzlich für Ihre Hilfe.,衷心感谢您的帮助。,旧词库,2026-12-11,used,ep07
+teilnehmen an,+ Dat. · nahm teil · hat teilgenommen,Ausdruck,参加,Wie viele Kunden nehmen am Workshop teil?,有多少客户参加研讨会？,旧词库,2026-12-11,used,ep07
+sich beteiligen,an + Dat. · beteiligte sich · hat sich beteiligt,Verb,参与,Alle Kollegen beteiligen sich an dem Projekt.,所有同事都参与了这个项目。,旧词库,2026-12-11,used,ep07
+Wäre es möglich …?,+ zu + Infinitiv,Ausdruck,有没有可能……？,"Wäre es möglich, den Bericht morgen zu schicken?",有没有可能明天把报告发过来？,旧词库,2026-12-11,used,ep07
+jemanden an etwas erinnern,+ Akk. · erinnerte · hat erinnert,Ausdruck,提醒某人某事,Darf ich Sie an unseren Termin erinnern?,我可以提醒您一下我们的约会吗？,旧词库,2026-12-11,used,ep07
+die Alternative,"die, -n",Nomen,替代方案，其他选择,Gibt es eine Alternative?,有别的方案吗？,旧词库,2026-12-11,used,ep07
+die Frist,"die, -en",Nomen,期限，截止日期,Die Frist endet am Freitag.,截止日期是星期五。,旧词库,2026-12-11,used,ep07
+unter keinen Umständen,,Ausdruck,无论如何都不，绝不,Das dürfen wir unter keinen Umständen vergessen.,这件事我们绝对不能忘。,旧词库,2026-12-11,used,ep07
+Die Zeit ist knapp.,knapp · Adjektiv,Ausdruck,时间紧迫。,"Die Zeit ist knapp, deswegen müssen wir uns beeilen.",时间紧迫，所以我们得抓紧。,旧词库,2026-12-11,used,ep07
+sich melden bei,+ Dat. · meldete sich · hat sich gemeldet,Verb,联系某人,Ich melde mich morgen bei Ihnen.,我明天联系您。,旧词库,2026-12-11,used,ep07
+das Sortiment,"das, -e",Nomen,（商品的）品种，货色,Unser Sortiment wird jedes Jahr größer.,我们的产品种类每年都在增加。,旧词库,2026-12-11,used,ep08
+das breite Spektrum,"das, die Spektren",Nomen,广泛的范围,Wir bieten ein breites Spektrum an Haushaltsgeräten.,我们提供种类广泛的家用电器。,旧词库,2026-12-11,used,ep08
+die Produktlinie,"die, -n",Nomen,产品线，产品系列,Die neue Produktlinie kommt im Frühling auf den Markt.,新产品系列将在春天上市。,旧词库,2026-12-11,used,ep08
+das Produktangebot,"das, -e",Nomen,产品供应，所提供的产品,Unser Produktangebot ist sehr vielfältig.,我们提供的产品非常多样。,旧词库,2026-12-11,used,ep08
+die Qualität,"die, -en",Nomen,质量,Bei uns steht die Qualität an erster Stelle.,在我们这里，质量第一。,旧词库,2026-12-11,used,ep08
+die Komponente,"die, -n",Nomen,组件，部件,Alle Komponenten kommen aus Europa.,所有部件都来自欧洲。,旧词库,2026-12-11,used,ep08
+das Haushaltsgerät,"das, -e",Nomen,家用电器,Ein Wasserkocher ist ein typisches Haushaltsgerät.,电水壶是典型的家用电器。,旧词库,2026-12-11,used,ep08
+das Elektrowerkzeug,"das, -e",Nomen,电动工具,Bohrmaschinen sind Elektrowerkzeuge.,电钻属于电动工具。,旧词库,2026-12-11,used,ep08
+der Apparat,"der, -e",Nomen,器械，装置；电话机,Der Apparat ist leicht zu bedienen.,这个装置很容易操作。,旧词库,2026-12-11,used,ep08
+zuverlässig,,Adjektiv,可靠的,Unsere Geräte sind sehr zuverlässig.,我们的设备非常可靠。,旧词库,2026-12-11,used,ep08
+bestehen aus,+ Dat. · bestand · hat bestanden,Ausdruck,由……组成,Der Wasserkocher besteht aus Stahl.,这个电水壶是钢做的。,旧词库,2026-12-11,used,ep08
+enthalten,enthält · enthielt · hat enthalten,Verb,包含,Das Paket enthält eine Anleitung.,包裹里有一份说明书。,旧词库,2026-12-11,used,ep08
+dazugehören,gehörte dazu · hat dazugehört,Verb,属于其中，包括在内,Ein Kabel gehört auch dazu.,一根电线也包括在内。,旧词库,2026-12-11,used,ep08
+der Stahl,"der, -¨e",Nomen,钢,Der Deckel ist aus Stahl.,盖子是钢做的。,旧词库,2026-12-11,used,ep08
+der Deckel,"der, -",Nomen,盖子,Mach bitte den Deckel zu!,请把盖子盖上！,旧词库,2026-12-11,used,ep08
+der Henkel,"der, -",Nomen,（杯、壶的）把手,Der Henkel der Tasse ist abgebrochen.,杯子的把手断了。,旧词库,2026-12-11,used,ep08
+das Kabel,"das, -",Nomen,电线，电缆,Das Kabel ist leider zu kurz.,可惜电线太短了。,旧词库,2026-12-11,used,ep08
+wasserdicht,,Adjektiv,防水的,Die Uhr ist wasserdicht.,这块表是防水的。,旧词库,2026-12-11,used,ep08
+überzeugend,,Adjektiv,令人信服的,Die Präsentation war sehr überzeugend.,这次展示非常有说服力。,旧词库,2026-12-11,used,ep08
+das Zielpublikum,"das, ohne Plural",Nomen,目标观众，目标受众,Das Zielpublikum sind junge Familien.,目标受众是年轻家庭。,旧词库,2026-12-11,used,ep08
+bedienen,bediente · hat bedient,Verb,操作（机器）；服务,Wie bedient man diese Maschine?,这台机器怎么操作？,旧词库,2026-12-11,used,ep09
+die Bedienungsanleitung,"die, -en",Nomen,使用说明书,Lies zuerst die Bedienungsanleitung!,先看说明书！,旧词库,2026-12-11,used,ep09
+der Schalter,"der, -",Nomen,开关,Der Schalter ist an der Seite.,开关在侧面。,旧词库,2026-12-11,used,ep09
+drücken,drückte · hat gedrückt,Verb,按，压,Drück bitte auf den roten Knopf.,请按红色按钮。,旧词库,2026-12-11,used,ep09
+die Taste,"die, -n",Nomen,按键,Mit dieser Taste startest du das Programm.,用这个键启动程序。,旧词库,2026-12-11,used,ep09
+der Knopf,"der, -¨e",Nomen,按钮，旋钮；纽扣,Dreh den Knopf nach links.,把旋钮往左转。,旧词库,2026-12-11,used,ep09
+die Fernbedienung,"die, -en",Nomen,遥控器,Wo ist die Fernbedienung vom Fernseher?,电视遥控器在哪儿？,旧词库,2026-12-11,used,ep09
+einstellen,stellte ein · hat eingestellt,Verb,调节，设置,Ich stelle die Temperatur auf zwanzig Grad ein.,我把温度调到二十度。,旧词库,2026-12-11,used,ep09
+die Einstellung,"die, -en",Nomen,设置,Die Einstellungen findest du im Menü.,设置在菜单里。,旧词库,2026-12-11,used,ep09
+anschließen,an + Akk. · schloss an · hat angeschlossen,Verb,连接，接上,Ich schließe den Drucker an den Computer an.,我把打印机接到电脑上。,旧词库,2026-12-11,used,ep09
+der Anschluss,"der, -¨e",Nomen,接口，插口；连接,Der Laptop hat zwei Anschlüsse für USB.,这台笔记本有两个 USB 接口。,旧词库,2026-12-11,used,ep09
+der Stecker,"der, -",Nomen,插头,"Zieh den Stecker, bevor du das Gerät reinigst.",清洁设备前先拔插头。,旧词库,2026-12-11,used,ep09
+die Steckdose,"die, -n",Nomen,插座,Hier gibt es keine Steckdose.,这里没有插座。,旧词库,2026-12-11,used,ep09
+stecken,steckte · hat gesteckt,Verb,插入，放进,Steck das Kabel in die Steckdose.,把线插进插座。,旧词库,2026-12-11,used,ep09
+drehen,drehte · hat gedreht,Verb,转动，旋转,Du musst den Schlüssel zweimal drehen.,钥匙要转两圈。,旧词库,2026-12-11,used,ep09
+der Lautsprecher,"der, -",Nomen,扬声器，音箱,Der Lautsprecher ist zu laut.,喇叭声音太大了。,旧词库,2026-12-11,used,ep09
+stumm schalten,schaltete · hat geschaltet,Ausdruck,调成静音,Bitte schalten Sie Ihr Handy stumm.,请把手机调成静音。,旧词库,2026-12-11,used,ep09
+die Batterie aufladen,die,Nomen,给电池充电,Ich muss die Batterie über Nacht aufladen.,我得整晚给电池充电。,旧词库,2026-12-11,used,ep09
+der Fingerabdruck,"der, -¨e",Nomen,指纹,Das Handy öffnet sich mit dem Fingerabdruck.,手机用指纹解锁。,旧词库,2026-12-11,used,ep09
+Wozu brauchst du das?,wozu = 为了什么,Ausdruck,你要这个干什么？,Wozu brauchst du das? – Um den Drucker anzuschließen.,你要这个干嘛？——为了连打印机。,旧词库,2026-12-11,used,ep09
+die Messe,"die, -n",Nomen,展会，博览会,Auf der Messe zeigen wir unsere neuen Produkte.,我们在展会上展示新产品。,旧词库,2026-12-11,used,ep10
+der Vorschlag,"der, -¨e",Nomen,建议,Das ist ein guter Vorschlag!,这是个好建议！,旧词库,2026-12-11,used,ep10
+vorschlagen,schlägt vor · schlug vor · hat vorgeschlagen,Verb,建议，提议,"Ich schlage vor, dass wir eine Pause machen.",我建议我们休息一下。,旧词库,2026-12-11,used,ep10
+der Einwand,"der, -¨e",Nomen,异议，反对意见,Hat jemand einen Einwand?,有人有异议吗？,旧词库,2026-12-11,used,ep10
+Bedenken haben,die Bedenken · Plural,Ausdruck,有顾虑，有疑虑,Ich habe Bedenken wegen der Kosten.,我对费用有顾虑。,旧词库,2026-12-11,used,ep10
+Bedenken äußern,äußerte · hat geäußert,Ausdruck,表达顾虑,Darf ich hier kurz Bedenken äußern?,我可以在这里说一下我的顾虑吗？,旧词库,2026-12-11,used,ep10
+statt,+ Gen.,Verb,代替，而不是,Statt eines Autos kaufe ich ein Fahrrad.,我不买汽车，买一辆自行车。,旧词库,2026-12-11,used,ep10
+lösungsorientiert,,Adjektiv,以解决问题为导向的,Wir müssen lösungsorientiert denken.,我们得着眼于解决问题。,旧词库,2026-12-11,used,ep10
+auf der einen / anderen Seite,,Ausdruck,一方面 / 另一方面,"Auf der einen Seite ist es teuer, auf der anderen Seite sehr gut.",一方面它很贵，另一方面它非常好。,旧词库,2026-12-11,used,ep10
+begeistern,begeisterte · hat begeistert,Verb,使着迷，使兴奋,Die Show hat das Publikum begeistert.,演出让观众着了迷。,旧词库,2026-12-11,used,ep10
+gratis,,Adverb,免费的,Den Kaffee gibt es heute gratis.,今天咖啡免费。,旧词库,2026-12-11,used,ep10
+zur Verfügung stellen,stellte · hat gestellt,Ausdruck,提供，供……使用,Die Firma stellt uns einen Raum zur Verfügung.,公司给我们提供一间屋子。,旧词库,2026-12-11,used,ep10
+das Werbegeschenk,"das, -e",Nomen,广告赠品,Kugelschreiber sind beliebte Werbegeschenke.,圆珠笔是很受欢迎的广告赠品。,旧词库,2026-12-11,used,ep10
+die Verlosung,"die, -en",Nomen,抽奖,Bei der Verlosung kann man ein Fahrrad gewinnen.,抽奖可以赢一辆自行车。,旧词库,2026-12-11,used,ep10
+verlosen,verloste · hat verlost,Verb,以抽奖方式送出,Wir verlosen drei Kinokarten.,我们抽奖送出三张电影票。,旧词库,2026-12-11,used,ep10
+das Preisausschreiben,"das, -",Nomen,有奖竞赛,Machen Sie mit bei unserem Preisausschreiben!,来参加我们的有奖竞赛吧！,旧词库,2026-12-11,used,ep10
+zustimmen,+ Dat. · stimmte zu · hat zugestimmt,Verb,同意，赞成,Ich stimme Ihnen völlig zu.,我完全同意您的看法。,旧词库,2026-12-11,used,ep10
+etwas anders sehen,sah · hat gesehen,Ausdruck,对某事看法不同,Das sehe ich ein bisschen anders.,这个我看法有点不同。,旧词库,2026-12-11,used,ep10
+meiner Meinung nach,,Ausdruck,依我看,Meiner Meinung nach ist das zu teuer.,依我看，这太贵了。,旧词库,2026-12-11,used,ep10
+Ich stimme dem nicht zu.,,Ausdruck,我不同意。,"Ich stimme dem nicht zu, das ist zu riskant.",我不同意，这太冒险了。,旧词库,2026-12-11,used,ep10
+sich beschweren,über + Akk. · beschwerte sich · hat sich beschwert,Verb,投诉，抱怨,Der Gast hat sich über das Essen beschwert.,客人投诉了饭菜。,旧词库,2026-12-11,used,ep11
+die Beschwerde,"die, -n",Nomen,投诉,Wir haben heute viele Beschwerden bekommen.,我们今天收到了很多投诉。,旧词库,2026-12-11,used,ep11
+reklamieren,reklamierte · hat reklamiert,Verb,（对商品）投诉，要求退换,Ich möchte diesen Drucker reklamieren.,我想对这台打印机提出退换。,旧词库,2026-12-11,used,ep11
+die Unannehmlichkeit,"die, -en",Nomen,不便，麻烦,Entschuldigen Sie bitte die Unannehmlichkeiten.,给您带来不便，请原谅。,旧词库,2026-12-11,used,ep11
+unverzüglich,,Adverb,立即，毫不迟延,Wir kümmern uns unverzüglich darum.,我们立即处理。,旧词库,2026-12-11,used,ep11
+prompt,,Adjektiv,迅速的，及时的,Vielen Dank für Ihre prompte Antwort!,非常感谢您的及时回复！,旧词库,2026-12-11,used,ep11
+Recht haben,hatte · hat gehabt,Ausdruck,有道理，说得对,Da haben Sie völlig Recht.,您说得完全对。,旧词库,2026-12-11,used,ep11
+sobald,Konjunktion,Verb,一……就……,"Sobald ich Zeit habe, rufe ich dich an.",我一有时间就给你打电话。,旧词库,2026-12-11,used,ep11
+keine Umstände bereiten,bereitete · hat bereitet,Ausdruck,不添麻烦,Ich möchte Ihnen keine Umstände bereiten.,我不想给您添麻烦。,旧词库,2026-12-11,used,ep11
+das Kundenbedürfnis,"das, -se",Nomen,客户需求,Wir orientieren uns an den Kundenbedürfnissen.,我们以客户需求为导向。,旧词库,2026-12-11,used,ep11
+das Callcenter,"das, -",Nomen,呼叫中心，客服中心,Meine Schwester arbeitet in einem Callcenter.,我姐姐在呼叫中心工作。,旧词库,2026-12-11,used,ep11
+die Warteschleife,"die, -n",Nomen,电话等待线,Ich hänge schon zehn Minuten in der Warteschleife.,我已经在电话等待线上等了十分钟。,旧词库,2026-12-11,used,ep11
+die Geduld,"die, ohne Plural",Nomen,耐心,Vielen Dank für Ihre Geduld.,感谢您的耐心。,旧词库,2026-12-11,used,ep11
+das Verständnis,"das, ohne Plural",Nomen,理解,Ich habe Verständnis für Ihre Situation.,我理解您的处境。,旧词库,2026-12-11,used,ep11
+ein Anliegen haben,das Anliegen · -,Ausdruck,有事相求，有诉求,Was ist Ihr Anliegen?,您有什么事？,旧词库,2026-12-11,used,ep11
+den Hörer auflegen,legte auf · hat aufgelegt,Ausdruck,挂断电话,Er hat einfach den Hörer aufgelegt.,他直接挂了电话。,旧词库,2026-12-11,used,ep11
+nicht termingerecht,,Adjektiv,没有按时的,Die Lieferung kam nicht termingerecht.,货没有按时送到。,旧词库,2026-12-11,used,ep11
+die Garantie,"die, -n",Nomen,保修，保证,Das Gerät hat zwei Jahre Garantie.,这台设备保修两年。,旧词库,2026-12-11,used,ep11
+die Quittung,"die, -en",Nomen,收据,Kann ich bitte eine Quittung bekommen?,可以给我一张收据吗？,旧词库,2026-12-11,used,ep11
+der Kassenzettel,"der, -",Nomen,购物小票,Heben Sie den Kassenzettel gut auf!,请保存好购物小票！,旧词库,2026-12-11,used,ep11
+der Vorteil,"der, -e",Nomen,优点，好处,"Ein Vorteil von Homeoffice ist, dass man Zeit spart.",在家办公的一个好处是省时间。,旧词库,2026-12-11,used,ep12
+der Nachteil,"der, -e",Nomen,缺点，坏处,Der Nachteil ist der hohe Preis.,缺点是价格高。,旧词库,2026-12-11,used,ep12
+die Kundenzufriedenheit,"die, ohne Plural",Nomen,客户满意度,Die Kundenzufriedenheit ist dieses Jahr gestiegen.,今年客户满意度提高了。,旧词库,2026-12-11,used,ep12
+die Kundenbindung,"die, ohne Plural",Nomen,客户黏性，维系客户,Gute Kundenbindung spart viel Geld.,好的客户维系能省很多钱。,旧词库,2026-12-11,used,ep12
+treu,,Adjektiv,忠实的,Herr Brandt ist seit zehn Jahren ein treuer Kunde.,Brandt 先生十年来一直是忠实客户。,旧词库,2026-12-11,used,ep12
+die Kundentreue,"die, ohne Plural",Nomen,客户忠诚,Kundentreue kann man nicht kaufen.,客户的忠诚是买不来的。,旧词库,2026-12-11,used,ep12
+die Kundenloyalität,"die, ohne Plural",Nomen,客户忠诚度,Mit einem Bonusprogramm steigt die Kundenloyalität.,有了积分计划，客户忠诚度会提高。,旧词库,2026-12-11,used,ep12
+woanders,,Adverb,在别处,"Wenn es hier zu teuer ist, kaufe ich woanders.",这里太贵的话，我就去别家买。,旧词库,2026-12-11,used,ep12
+vertrauen,+ Dat. · vertraute · hat vertraut,Verb,信任,Ich vertraue meinem Team.,我信任我的团队。,旧词库,2026-12-11,used,ep12
+An Ihrer Stelle würde ich …,,Ausdruck,如果我是您，我会……,An Ihrer Stelle würde ich das Angebot annehmen.,如果我是您，我会接受这个报价。,旧词库,2026-12-11,used,ep12
+in Erinnerung bleiben,blieb · ist geblieben,Ausdruck,留在记忆中,Der Abend wird mir lange in Erinnerung bleiben.,那个晚上我会记很久。,旧词库,2026-12-11,used,ep12
+beeinflussen,beeinflusste · hat beeinflusst,Verb,影响,Werbung beeinflusst unsere Entscheidungen.,广告会影响我们的决定。,旧词库,2026-12-11,used,ep12
+das Kaufverhalten,"das, ohne Plural",Nomen,购买行为,Das Kaufverhalten hat sich durch das Internet verändert.,互联网改变了人们的购买行为。,旧词库,2026-12-11,used,ep12
+sich etwas merken,merkte sich · hat sich gemerkt,Verb,记住某事,Ich kann mir keine Namen merken.,我记不住名字。,旧词库,2026-12-11,used,ep12
+überrascht sein,war · ist gewesen,Ausdruck,感到惊讶,Ich war sehr überrascht über das Geschenk.,我对这份礼物非常惊讶。,旧词库,2026-12-11,used,ep12
+neugierig werden,wurde · ist geworden,Ausdruck,变得好奇,Nach dem Trailer bin ich neugierig geworden.,看了预告片后我好奇起来了。,旧词库,2026-12-11,used,ep12
+aufmerksam werden,auf + Akk. · wurde · ist geworden,Ausdruck,注意到,Ich bin auf das Plakat aufmerksam geworden.,我注意到了那张海报。,旧词库,2026-12-11,used,ep12
+funktionieren,funktionierte · hat funktioniert,Verb,运转，奏效,Der Trick funktioniert immer.,这个招总是管用。,旧词库,2026-12-11,used,ep12
+reichen,reichte · hat gereicht,Verb,足够,Das Geld reicht nicht für eine Reise.,这些钱不够旅行。,旧词库,2026-12-11,used,ep12
+die Werbung,"die, ohne Plural",Nomen,广告,Im Fernsehen gibt es zu viel Werbung.,电视里广告太多了。,旧词库,2026-12-11,used,ep13
+die Reklame,"die, -n",Nomen,广告（较旧的说法）,Früher gab es überall Reklame für Zigaretten.,以前到处都是香烟广告。,旧词库,2026-12-11,used,ep13
+Werbung machen für,+ Akk.,Ausdruck,为……做广告,Wir machen Werbung für unser neues Produkt.,我们为新产品做广告。,旧词库,2026-12-11,used,ep13
+der Werbespruch,"der, -¨e",Nomen,广告语,Der Werbespruch ist kurz und einfach.,这句广告语简短好记。,旧词库,2026-12-11,used,ep13
+der Slogan,"der, -s",Nomen,口号，标语,Wie heißt der Slogan dieser Firma?,这家公司的口号是什么？,旧词库,2026-12-11,used,ep13
+das Wortspiel,"das, -e",Nomen,文字游戏，双关语,Viele Slogans sind Wortspiele.,很多口号都是双关语。,旧词库,2026-12-11,used,ep13
+die Anrede,"die, -n",Nomen,称呼,In der Werbung ist die Anrede oft du.,广告里常用 du 来称呼。,旧词库,2026-12-11,used,ep13
+Gefühle ansprechen,sprach an · hat angesprochen,Ausdruck,触动情感,Der Film spricht die Gefühle der Zuschauer an.,这部电影触动了观众的情感。,旧词库,2026-12-11,used,ep13
+Emotionen wecken,weckte · hat geweckt,Ausdruck,唤起情绪,Musik kann starke Emotionen wecken.,音乐能唤起强烈的情绪。,旧词库,2026-12-11,used,ep13
+Wünsche wecken,weckte · hat geweckt,Ausdruck,激发欲望,Gute Werbung weckt Wünsche.,好广告能激发购买欲。,旧词库,2026-12-11,used,ep13
+Lust auf etwas bekommen,bekam · hat bekommen,Ausdruck,想要（做）某事,Bei dem Wetter bekomme ich Lust auf Eis.,这种天气让我想吃冰淇淋。,旧词库,2026-12-11,used,ep13
+originell,,Adjektiv,有创意的，新颖的,Die Idee ist wirklich originell.,这个主意真有创意。,旧词库,2026-12-11,used,ep13
+witzig,,Adjektiv,风趣的，好笑的,Der Spot ist sehr witzig.,这个广告片很好笑。,旧词库,2026-12-11,used,ep13
+typisch für,+ Akk.,Ausdruck,对……来说典型的,Das ist typisch für deutsche Werbung.,这是典型的德国广告风格。,旧词库,2026-12-11,used,ep13
+etwas mit etwas verbinden,verband · hat verbunden,Ausdruck,把某物和某物联系起来,Viele verbinden Kaffee mit Gemütlichkeit.,很多人把咖啡和惬意联系在一起。,旧词库,2026-12-11,used,ep13
+deshalb,,Adverb,因此,"Ich war krank, deshalb bin ich zu Hause geblieben.",我病了，所以待在家里。,旧词库,2026-12-11,used,ep13
+deswegen,,Adverb,因此,"Es regnet, deswegen nehme ich den Bus.",下雨了，所以我坐公交。,旧词库,2026-12-11,used,ep13
+daher,,Adverb,因此,"Der Zug hatte Verspätung, daher kam ich zu spät.",火车晚点，因此我迟到了。,旧词库,2026-12-11,used,ep13
+darum,,Adverb,所以,"Ich habe Hunger, darum esse ich jetzt.",我饿了，所以现在吃饭。,旧词库,2026-12-11,used,ep13
+egal wie,,Ausdruck,不管怎样,"Egal wie spät es ist, ruf mich an!",不管多晚，都给我打电话！,旧词库,2026-12-11,used,ep13
+die Medien,"die, Plural",Nomen,媒体,Die Medien berichten jeden Tag über das Thema.,媒体每天都在报道这个话题。,旧词库,2026-12-11,used,ep14
+die Printmedien,"die, Plural",Nomen,纸质媒体,Zeitungen und Zeitschriften sind Printmedien.,报纸和杂志属于纸质媒体。,旧词库,2026-12-11,used,ep14
+die Digitalmedien,"die, Plural",Nomen,数字媒体,Junge Leute nutzen vor allem Digitalmedien.,年轻人主要使用数字媒体。,旧词库,2026-12-11,used,ep14
+das Plakat,"das, -e",Nomen,海报,Am Bahnhof hängt ein großes Plakat.,火车站挂着一张大海报。,旧词库,2026-12-11,used,ep14
+der Flyer,"der, -",Nomen,传单,Wir verteilen Flyer in der Fußgängerzone.,我们在步行街发传单。,旧词库,2026-12-11,used,ep14
+die sozialen Medien,"die, Plural",Nomen,社交媒体,Viele Firmen machen Werbung in den sozialen Medien.,很多公司在社交媒体上做广告。,旧词库,2026-12-11,used,ep14
+posten in,postete · hat gepostet,Ausdruck,（在……上）发帖,Sie postet jeden Tag Fotos in ihrem Profil.,她每天在主页上发照片。,旧词库,2026-12-11,used,ep14
+das Telefonmarketing,"das, ohne Plural",Nomen,电话营销,Telefonmarketing finden viele Menschen nervig.,很多人觉得电话营销很烦。,旧词库,2026-12-11,used,ep14
+die Umfrage,"die, -n",Nomen,问卷调查,Laut einer Umfrage lesen viele Menschen online.,据一项调查，很多人在网上阅读。,旧词库,2026-12-11,used,ep14
+das Networking,"das, ohne Plural",Nomen,拓展人脉,Networking ist im Beruf sehr wichtig.,拓展人脉在职场中非常重要。,旧词库,2026-12-11,used,ep14
+der / das Blog,"der, -s",Nomen,博客,Sie schreibt einen Blog über Reisen.,她写一个旅行博客。,旧词库,2026-12-11,used,ep14
+das Forum,"das, die Foren",Nomen,论坛,In diesem Forum tauschen sich Eltern aus.,家长们在这个论坛上交流。,旧词库,2026-12-11,used,ep14
+das Intranet,"das, -s",Nomen,公司内网,Die Termine stehen im Intranet.,日程都在公司内网上。,旧词库,2026-12-11,used,ep14
+die Cloud,"die, -s",Nomen,云端，云存储,Ich speichere meine Fotos in der Cloud.,我把照片存在云端。,旧词库,2026-12-11,used,ep14
+sich registrieren,registrierte sich · hat sich registriert,Verb,注册,Sie müssen sich zuerst registrieren.,您得先注册。,旧词库,2026-12-11,used,ep14
+sich anmelden,meldete sich an · hat sich angemeldet,Verb,登录；报名,"Ich kann mich nicht anmelden, das Passwort ist falsch.",我登录不了，密码不对。,旧词库,2026-12-11,used,ep14
+teilen,teilte · hat geteilt,Verb,分享；分,Kannst du den Link mit mir teilen?,你能把链接分享给我吗？,旧词库,2026-12-11,used,ep14
+verlinken,verlinkte · hat verlinkt,Verb,添加链接，加链接,Im Beitrag habe ich unsere Website verlinkt.,我在帖子里加了我们网站的链接。,旧词库,2026-12-11,used,ep14
+die Kontaktanfrage,"die, -n",Nomen,好友申请,Ich habe eine Kontaktanfrage von meinem Chef bekommen.,我收到了老板的好友申请。,旧词库,2026-12-11,used,ep14
+"Ich frage mich, ob …",,Ausdruck,我在想是否……,"Ich frage mich, ob das eine gute Idee ist.",我在想这是不是个好主意。,旧词库,2026-12-11,used,ep14
+das Kundenprofil,"das, -e",Nomen,客户画像,"Das Kundenprofil zeigt, wer unsere Produkte kauft.",客户画像显示了谁在买我们的产品。,旧词库,2026-12-11,used,ep15
+ein Kundenprofil erstellen,erstellte · hat erstellt,Ausdruck,制作客户画像,Wir müssen zuerst ein Kundenprofil erstellen.,我们得先做一个客户画像。,旧词库,2026-12-11,used,ep15
+die Zielgruppe,"die, -n",Nomen,目标群体,Die Zielgruppe sind Familien mit Kindern.,目标群体是有孩子的家庭。,旧词库,2026-12-11,used,ep15
+potenziell,,Adjektiv,潜在的,Jeder Besucher ist ein potenzieller Kunde.,每个参观者都是潜在客户。,旧词库,2026-12-11,used,ep15
+die Mehrheit,"die, -en",Nomen,多数，大多数,Die Mehrheit der Mitarbeiter ist zufrieden.,大多数员工都很满意。,旧词库,2026-12-11,used,ep15
+die meisten,die,Nomen,大多数（人／东西）,Die meisten Kunden bestellen online.,大多数客户在网上订购。,旧词库,2026-12-11,used,ep15
+weiblich,,Adjektiv,女性的,Sechzig Prozent der Studierenden sind weiblich.,百分之六十的学生是女性。,旧词库,2026-12-11,used,ep15
+männlich,,Adjektiv,男性的,In der Technik arbeiten mehr männliche Kollegen.,技术部门的男同事更多。,旧词库,2026-12-11,used,ep15
+das Geschlecht,"das, -er",Nomen,性别,Bitte geben Sie Ihr Alter und Ihr Geschlecht an.,请填写您的年龄和性别。,旧词库,2026-12-11,used,ep15
+der Familienstand,"der, ohne Plural",Nomen,婚姻状况,"Familienstand: ledig, verheiratet oder geschieden?",婚姻状况：未婚、已婚还是离异？,旧词库,2026-12-11,used,ep15
+verwitwet,,Adjektiv,丧偶的,Meine Großmutter ist seit fünf Jahren verwitwet.,我奶奶丧偶已经五年了。,旧词库,2026-12-11,used,ep15
+die Altersgruppe,"die, -n",Nomen,年龄段,Die Altersgruppe zwischen dreißig und vierzig kauft am meisten.,三十到四十岁这个年龄段买得最多。,旧词库,2026-12-11,used,ep15
+fortgeschrittenen Alters,,Ausdruck,上了年纪的,Viele Kunden fortgeschrittenen Alters bestellen telefonisch.,很多上了年纪的客户电话订购。,旧词库,2026-12-11,used,ep15
+das Bildungsniveau,"das, -s",Nomen,教育水平,Das Bildungsniveau in der Stadt ist hoch.,这座城市的教育水平很高。,旧词库,2026-12-11,used,ep15
+das Einkommen,"das, -",Nomen,收入,Mit diesem Einkommen kann man gut leben.,有这份收入可以过得不错。,旧词库,2026-12-11,used,ep15
+das Einkommensniveau,"das, -s",Nomen,收入水平,Das Einkommensniveau ist in München höher als in Leipzig.,慕尼黑的收入水平比莱比锡高。,旧词库,2026-12-11,used,ep15
+demografisch,,Adjektiv,人口统计学的,Demografische Daten sind zum Beispiel Alter und Geschlecht.,人口统计数据比如年龄和性别。,旧词库,2026-12-11,used,ep15
+geografisch,,Adjektiv,地理的,Geografisch gesehen liegt Köln sehr zentral.,从地理上看，科隆位置很居中。,旧词库,2026-12-11,used,ep15
+psychografisch,,Adjektiv,心理特征的,Psychografische Merkmale sind Werte und Interessen.,心理特征指的是价值观和兴趣。,旧词库,2026-12-11,used,ep15
+mit einem niedrigen Einkommen,,Ausdruck,低收入的,Familien mit einem niedrigen Einkommen bekommen Hilfe.,低收入家庭可以得到帮助。,旧词库,2026-12-11,used,ep15
+verwirklichen,verwirklichte · hat verwirklicht,Verb,实现,Sie hat sich ihren Traum verwirklicht.,她实现了自己的梦想。,旧词库,2026-12-11,used,ep16
+der Spielraum,"der, -¨e",Nomen,余地，回旋空间,Beim Preis haben wir wenig Spielraum.,价格上我们没有多少余地。,旧词库,2026-12-11,used,ep16
+der Umfang,"der, ohne Plural",Nomen,范围，规模,Der Umfang des Projekts ist noch unklar.,项目的范围还不清楚。,旧词库,2026-12-11,used,ep16
+umfangreich,,Adjektiv,规模大的，内容丰富的,Das ist eine sehr umfangreiche Aufgabe.,这是一项非常繁重的任务。,旧词库,2026-12-11,used,ep16
+das Kriterium,"das, die Kriterien",Nomen,标准，准则,Der Preis ist nicht das einzige Kriterium.,价格不是唯一的标准。,旧词库,2026-12-11,used,ep16
+kalkulieren,kalkulierte · hat kalkuliert,Verb,核算，估算,Wir müssen die Kosten genau kalkulieren.,我们必须准确核算成本。,旧词库,2026-12-11,used,ep16
+berechnen,berechnete · hat berechnet,Verb,计算,"Kannst du berechnen, wie lange das dauert?",你能算一下这要多长时间吗？,旧词库,2026-12-11,used,ep16
+messbar,,Adjektiv,可衡量的,Ein gutes Ziel ist messbar.,好的目标是可以衡量的。,旧词库,2026-12-11,used,ep16
+der Rahmen,"der, -",Nomen,框架，范围,Das Projekt hat einen klaren Rahmen.,这个项目有明确的框架。,旧词库,2026-12-11,used,ep16
+im Rahmen von,+ Dat.,Ausdruck,在……范围内,Im Rahmen des Projekts lernen wir viel.,在这个项目中我们学到很多。,旧词库,2026-12-11,used,ep16
+spezifisch,,Adjektiv,具体的，特定的,Das Ziel muss spezifisch sein.,目标必须具体。,旧词库,2026-12-11,used,ep16
+akzeptiert,,Partizip,被认可的，被接受的,Das Ziel muss im Team akzeptiert sein.,目标必须得到团队的认可。,旧词库,2026-12-11,used,ep16
+terminiert,,Partizip,有明确期限的,Jedes Ziel sollte terminiert sein.,每个目标都应该有截止日期。,旧词库,2026-12-11,used,ep16
+realistisch,,Adjektiv,现实的，可行的,Ist dieser Plan realistisch?,这个计划现实吗？,旧词库,2026-12-11,used,ep16
+machbar,,Adjektiv,可行的，做得到的,Mit mehr Personal ist das machbar.,人手多一点的话，这是做得到的。,旧词库,2026-12-11,used,ep16
+utopisch,,Adjektiv,不切实际的，空想的,Eine Million Kunden in einem Monat? Das ist utopisch!,一个月一百万客户？这太不切实际了！,旧词库,2026-12-11,used,ep16
+der Zeitrahmen,"der, -",Nomen,时间框架,Der Zeitrahmen beträgt drei Monate.,时间框架是三个月。,旧词库,2026-12-11,used,ep16
+die Sicherheitsvorschrift,"die, -en",Nomen,安全规定,Bitte beachten Sie die Sicherheitsvorschriften.,请遵守安全规定。,旧词库,2026-12-11,used,ep16
+"Es ist noch zu früh, … zu …",,Ausdruck,现在……还为时过早,"Es ist noch zu früh, das Ergebnis zu nennen.",现在说结果还为时过早。,旧词库,2026-12-11,used,ep16
+das Budget,"das, -s",Nomen,预算,Unser Budget ist leider begrenzt.,可惜我们的预算有限。,旧词库,2026-12-11,used,ep16
+die Anfangsphase,"die, -n",Nomen,开始阶段,In der Anfangsphase gibt es oft viele Fragen.,开始阶段往往问题很多。,旧词库,2026-12-11,used,ep17
+die Zwischenphase,"die, -n",Nomen,中间阶段,Das Projekt ist jetzt in der Zwischenphase.,项目现在处于中间阶段。,旧词库,2026-12-11,used,ep17
+die Endphase,"die, -n",Nomen,最后阶段,In der Endphase muss alles schnell gehen.,最后阶段一切都得很快。,旧词库,2026-12-11,used,ep17
+der Zwischenstand,"der, -stände",Nomen,阶段性情况，中期进度,Bitte schicken Sie mir den Zwischenstand.,请把目前的进度发给我。,旧词库,2026-12-11,used,ep17
+Wie ist der Stand der Dinge?,,Frage,事情进展如何？,"Hallo Jonas, wie ist der Stand der Dinge?",你好 Jonas，事情进展得怎么样了？,旧词库,2026-12-11,used,ep17
+die Verzögerung,"die, -en",Nomen,延误，推迟,Wegen des Streiks gibt es eine Verzögerung.,因为罢工，出现了延误。,旧词库,2026-12-11,used,ep17
+der Verzug,"der, ohne Plural",Nomen,拖延，逾期（in Verzug sein）,Wir sind mit der Lieferung in Verzug.,我们的交货已经逾期了。,旧词库,2026-12-11,used,ep17
+hinterherlaufen,läuft hinterher · lief hinterher · ist hinterhergelaufen,Verb,落后于，追赶,Wir laufen dem Zeitplan hinterher.,我们落后于时间表。,旧词库,2026-12-11,used,ep17
+der Auftragnehmer,"der, -",Nomen,承包方，受托方,Der Auftragnehmer liefert die Teile.,承包方负责供货。,旧词库,2026-12-11,used,ep17
+im Auftrag von,+ Dat.,Ausdruck,受……委托,Ich rufe im Auftrag von Herrn Wagner an.,我受 Wagner 先生委托打这个电话。,旧词库,2026-12-11,used,ep17
+der Kostenvoranschlag,"der, -schläge",Nomen,费用估算，报价,Können Sie uns einen Kostenvoranschlag schicken?,您能给我们发一份报价吗？,旧词库,2026-12-11,used,ep17
+höhere Gewalt,", ohne Plural",Nomen,不可抗力,Ein Sturm ist höhere Gewalt.,暴风雨属于不可抗力。,旧词库,2026-12-11,used,ep17
+Maßnahmen einleiten,leitete ein · hat eingeleitet,Ausdruck,采取措施,Wir müssen sofort Maßnahmen einleiten.,我们必须马上采取措施。,旧词库,2026-12-11,used,ep17
+der Schritt,"der, -e",Nomen,步骤，一步,Der erste Schritt ist ein Plan.,第一步是做个计划。,旧词库,2026-12-11,used,ep17
+der Entwurf,"der, Entwürfe",Nomen,草稿，设计稿,Der Entwurf für das Plakat ist fertig.,海报的设计稿做好了。,旧词库,2026-12-11,used,ep17
+das Amt,"das, Ämter",Nomen,政府部门，机关,Das Amt muss den Antrag prüfen.,政府部门得审核这份申请。,旧词库,2026-12-11,used,ep17
+fristgerecht abgeben,gab ab · hat abgegeben,Ausdruck,按期提交,Bitte geben Sie den Bericht fristgerecht ab.,请按期提交报告。,旧词库,2026-12-11,used,ep17
+anfordern,forderte an · hat angefordert,Verb,索取，要求提供,Ich fordere die Unterlagen beim Kunden an.,我向客户索取资料。,旧词库,2026-12-11,used,ep17
+die Umstrukturierung,"die, -en",Nomen,重组，结构调整,Nach der Umstrukturierung hat die Firma zwei Abteilungen.,重组以后公司有两个部门。,旧词库,2026-12-11,used,ep17
+die Erkenntnis,"die, -se",Nomen,认识，结论,Das ist eine wichtige Erkenntnis für uns.,这对我们来说是一个重要的认识。,旧词库,2026-12-11,used,ep17
+die Bewerbung,"die, -en",Nomen,求职申请；求职材料,Ihre Bewerbung ist sehr gut.,您的求职材料很不错。,旧词库,2026-12-11,used,ep18
+sich bewerben um,bewirbt · bewarb · hat beworben,Verb,申请（某职位）,Ich bewerbe mich um eine Stelle als Ingenieurin.,我申请一个工程师的职位。,旧词库,2026-12-11,used,ep18
+der Bewerber,"der, -",Nomen,求职者,Wir haben dreißig Bewerber.,我们有三十个求职者。,旧词库,2026-12-11,used,ep18
+der Kandidat,"der, -en",Nomen,候选人,Sie ist die beste Kandidatin.,她是最好的候选人。,旧词库,2026-12-11,used,ep18
+das Bewerbungsschreiben,"das, -",Nomen,求职信,Das Bewerbungsschreiben sollte eine Seite lang sein.,求职信应该写一页。,旧词库,2026-12-11,used,ep18
+aussagekräftig,,Adjektiv,有说服力的，内容充实的,Bitte schicken Sie uns aussagekräftige Unterlagen.,请寄给我们内容翔实的材料。,旧词库,2026-12-11,used,ep18
+der Werdegang,"der, Werdegänge",Nomen,（职业）经历，履历,Erzählen Sie uns etwas über Ihren Werdegang.,请讲讲您的经历。,旧词库,2026-12-11,used,ep18
+der Studienabschluss,"der, -abschlüsse",Nomen,大学学历，大学毕业,Ein Studienabschluss ist erforderlich.,必须有大学学历。,旧词库,2026-12-11,used,ep18
+das Arbeitszeugnis,"das, -se",Nomen,工作证明（前雇主写的评价）,Das Arbeitszeugnis ist sehr positiv.,这份工作证明评价很高。,旧词库,2026-12-11,used,ep18
+das Praktikum,"das, Praktika",Nomen,实习,Ich mache ein Praktikum bei Siemens.,我在西门子实习。,旧词库,2026-12-11,used,ep18
+die Kenntnisse,"die, Plural",Nomen,知识，技能,Sie hat gute Kenntnisse in Englisch.,她英语很好。,旧词库,2026-12-11,used,ep18
+die Berufserfahrung,"die, ohne Plural",Nomen,工作经验,Berufserfahrung ist wünschenswert.,有工作经验者佳。,旧词库,2026-12-11,used,ep18
+die Fortbildung,"die, -en",Nomen,进修，培训,Er macht eine Fortbildung im Marketing.,他在进修市场营销。,旧词库,2026-12-11,used,ep18
+sich eignen für,eignete · hat geeignet,Verb,适合,Sie eignet sich gut für diese Stelle.,她很适合这个职位。,旧词库,2026-12-11,used,ep18
+die Voraussetzung,"die, -en",Nomen,前提条件，要求,Sie erfüllt alle Voraussetzungen.,她满足所有要求。,旧词库,2026-12-11,used,ep18
+beifügen,fügte bei · hat beigefügt,Verb,附上,Bitte fügen Sie Ihre Zeugnisse bei.,请附上您的证书。,旧词库,2026-12-11,used,ep18
+hochladen,lädt hoch · lud hoch · hat hochgeladen,Verb,上传,Laden Sie die Dokumente bitte als PDF hoch.,请把文件以 PDF 格式上传。,旧词库,2026-12-11,used,ep18
+der Anhang,"der, Anhänge",Nomen,（邮件）附件,Im Anhang finden Sie meinen Lebenslauf.,附件是我的简历。,旧词库,2026-12-11,used,ep18
+sich erkundigen nach,erkundigte · hat erkundigt,Verb,打听，询问,Ich möchte mich nach der Stelle erkundigen.,我想打听一下这个职位。,旧词库,2026-12-11,used,ep18
+erforderlich,,Adjektiv,必需的,Deutschkenntnisse sind erforderlich.,必须会德语。,旧词库,2026-12-11,used,ep18
+das Vorstellungsgespräch,"das, -e",Nomen,面试,Morgen habe ich ein Vorstellungsgespräch.,我明天有个面试。,旧词库,2026-12-11,used,ep19
+sich vorbereiten auf,bereitete vor · hat vorbereitet · + Akk.,Verb,为……做准备,Ich bereite mich gut auf das Gespräch vor.,我为面试做了充分准备。,旧词库,2026-12-11,used,ep19
+der erste Eindruck,"der, Eindrücke",Nomen,第一印象,Der erste Eindruck ist sehr wichtig.,第一印象很重要。,旧词库,2026-12-11,used,ep19
+der Gesamtauftritt,"der, -e",Nomen,整体形象,Ihr Gesamtauftritt war professionell.,她的整体形象很专业。,旧词库,2026-12-11,used,ep19
+das Benehmen,"das, ohne Plural",Nomen,举止，行为,Gutes Benehmen ist immer wichtig.,举止得体永远重要。,旧词库,2026-12-11,used,ep19
+konservativ,,Adjektiv,保守的，传统的,Bei Banken ist die Kleidung eher konservativ.,在银行，穿着比较传统。,旧词库,2026-12-11,used,ep19
+locker,,Adjektiv,轻松的，随意的,Bleib locker!,放轻松！,旧词库,2026-12-11,used,ep19
+steif sitzen,saß · hat gesessen,Ausdruck,坐得很僵硬,Sitz nicht so steif!,别坐得那么僵！,旧词库,2026-12-11,used,ep19
+der Sessel,"der, -",Nomen,单人沙发，扶手椅,Bitte nehmen Sie im Sessel Platz.,请在沙发上坐。,旧词库,2026-12-11,used,ep19
+Aufmerksamkeit signalisieren,signalisierte · hat signalisiert,Ausdruck,表现出专注,Mit Blickkontakt signalisiert man Aufmerksamkeit.,用眼神交流可以表现出专注。,旧词库,2026-12-11,used,ep19
+die Aufregung,"die, -en",Nomen,紧张，激动,Vor Aufregung konnte ich nicht schlafen.,我紧张得睡不着。,旧词库,2026-12-11,used,ep19
+zweifeln an,zweifelte · hat gezweifelt · + Dat.,Ausdruck,怀疑,Ich zweifle nicht an Ihren Fähigkeiten.,我不怀疑您的能力。,旧词库,2026-12-11,used,ep19
+die Stärke,"die, -n",Nomen,长处，强项,Teamarbeit ist meine Stärke.,团队合作是我的强项。,旧词库,2026-12-11,used,ep19
+die Schwäche,"die, -n",Nomen,弱点,Jeder Mensch hat Schwächen.,每个人都有弱点。,旧词库,2026-12-11,used,ep19
+überwinden,überwand · hat überwunden,Verb,克服,Sie hat ihre Angst überwunden.,她克服了自己的恐惧。,旧词库,2026-12-11,used,ep19
+überqualifiziert,,Adjektiv,资历过高的,Für ein Praktikum ist er fast überqualifiziert.,对一个实习来说，他的资历几乎过高了。,旧词库,2026-12-11,used,ep19
+eine attraktive Position,die Position · -en,Ausdruck,一个有吸引力的职位,Die Firma bietet eine attraktive Position.,这家公司提供一个很有吸引力的职位。,旧词库,2026-12-11,used,ep19
+Worauf haben Sie sich spezialisiert?,sich spezialisieren auf + Akk.,Ausdruck,您专攻什么领域？,Worauf haben Sie sich im Studium spezialisiert?,您读书时专攻什么？,旧词库,2026-12-11,used,ep19
+das Fachwissen,"das, ohne Plural",Nomen,专业知识,Ihr Fachwissen ist beeindruckend.,您的专业知识让人印象深刻。,旧词库,2026-12-11,used,ep19
+ausschlaggebend,,Adjektiv,起决定作用的,Am Ende war die Erfahrung ausschlaggebend.,最后起决定作用的是经验。,旧词库,2026-12-11,used,ep19
+peinlich,,Adjektiv,尴尬的，丢脸的,Das ist mir wirklich peinlich.,这真让我觉得很丢脸。,旧词库,2026-12-11,used,ep20
+unangenehm,,Adjektiv,令人不舒服的，让人难堪的,Das Ganze war mir sehr unangenehm.,整件事让我很难堪。,旧词库,2026-12-11,used,ep20
+sich irren,irrte sich · hat sich geirrt,Verb,弄错，搞错,"Entschuldigung, ich habe mich geirrt.",抱歉，我弄错了。,旧词库,2026-12-11,used,ep20
+verwechseln,verwechselte · hat verwechselt,Verb,混淆，弄混,Ich habe die Namen verwechselt.,我把名字搞混了。,旧词库,2026-12-11,used,ep20
+aus Versehen,,Ausdruck,不小心，无意中,Ich habe die Datei aus Versehen gelöscht.,我不小心把文件删了。,旧词库,2026-12-11,used,ep20
+verschütten,verschüttete · hat verschüttet,Verb,洒出，泼洒,Er hat Kaffee auf den Tisch verschüttet.,他把咖啡洒在了桌子上。,旧词库,2026-12-11,used,ep20
+schiefgehen,ging schief · ist schiefgegangen,Verb,出错，进展不顺,Heute geht wirklich alles schief.,今天真是事事不顺。,旧词库,2026-12-11,used,ep20
+Verzeihen Sie!,verzeihen · verzieh · hat verziehen,Ausdruck,请您原谅！,Verzeihen Sie bitte die Verspätung!,迟到了，请您原谅！,旧词库,2026-12-11,used,ep20
+der Kurierdienst,"der, -e",Nomen,快递服务，快递公司,Der Kurierdienst kommt jeden Tag um zehn Uhr.,快递每天十点来。,旧词库,2026-12-11,used,ep20
+der Abholschein,"der, -e",Nomen,取件单，取件凭证,Bitte bringen Sie den Abholschein mit.,请带上取件单。,旧词库,2026-12-11,used,ep20
+ein Paket abholen,holte ab · hat abgeholt,Ausdruck,领取包裹,Ich möchte mein Paket abholen.,我想领取我的包裹。,旧词库,2026-12-11,used,ep20
+draufstehen,stand drauf · hat draufgestanden,Verb,写在上面，标在上面,Die Adresse steht schon drauf.,地址已经写在上面了。,旧词库,2026-12-11,used,ep20
+der Code,"der, -s",Nomen,代码，编码,Zeigen Sie einfach den Code am Schalter.,在柜台出示这个编码就行。,旧词库,2026-12-11,used,ep20
+beim Einparken,einparken · parkte ein · hat eingeparkt,Ausdruck,停车（入位）时,Beim Einparken bin ich immer nervös.,停车的时候我总是很紧张。,旧词库,2026-12-11,used,ep20
+der Besitzer,"der, - / die Besitzerin, -nen",Nomen,所有者，主人,Wem gehört das Auto? Ich suche den Besitzer.,这辆车是谁的？我在找车主。,旧词库,2026-12-11,used,ep20
+rumlaufen,umgangssprachlich · lief rum · ist rumgelaufen,Verb,到处走动，闲逛,So kann ich doch nicht im Büro rumlaufen!,我可不能这样在办公室里走来走去！,旧词库,2026-12-11,used,ep20
+die Tönung,"die, -en",Nomen,（半永久）染发，色调,Die Tönung hält nur ein paar Wochen.,这种染色只能保持几个星期。,旧词库,2026-12-11,used,ep20
+sich die Haare schneiden lassen,sich (Dat.) · ließ · hat … schneiden lassen,Verb,（请人）剪头发,Ich lasse mir einmal im Monat die Haare schneiden.,我每个月剪一次头发。,旧词库,2026-12-11,used,ep20
+sich die Hände waschen,sich (Dat.) · wusch · hat gewaschen,Verb,洗手,Vor dem Essen wasche ich mir die Hände.,吃饭前我会洗手。,旧词库,2026-12-11,used,ep20
+schreckliche Kopfschmerzen,die Kopfschmerzen (Pl.),Ausdruck,头疼得厉害,Ich habe heute schreckliche Kopfschmerzen.,我今天头疼得厉害。,旧词库,2026-12-11,used,ep20
+zufällig,,Adjektiv / Adverb,偶然的，碰巧,Ich habe ihn zufällig im Zug getroffen.,我在火车上碰巧遇到了他。,旧词库,2026-12-11,used,ep21
+die Sehnsucht nach,"die, Sehnsüchte",Nomen,对……的渴望，思念,Er hat Sehnsucht nach seiner Heimat.,他想念家乡。,旧词库,2026-12-11,used,ep21
+Erfahrungen sammeln,sammelte · hat gesammelt,Ausdruck,积累经验,Im Praktikum habe ich viele Erfahrungen gesammelt.,实习时我积累了很多经验。,旧词库,2026-12-11,used,ep21
+sich einsetzen für,setzte ein · hat eingesetzt,Verb,致力于，为……出力,Sie setzt sich für die Umwelt ein.,她致力于环保。,旧词库,2026-12-11,used,ep21
+der Weltmeister,"der, -",Nomen,世界冠军,Deutschland wurde zweitausendvierzehn Weltmeister.,德国在二〇一四年获得了世界冠军。,旧词库,2026-12-11,used,ep21
+der Höhepunkt,"der, -e",Nomen,高潮，顶峰,Das Konzert war der Höhepunkt des Abends.,音乐会是那晚的高潮。,旧词库,2026-12-11,used,ep21
+sich ereignen,ereignete sich · hat sich ereignet,Verb,发生,Der Unfall ereignete sich am Morgen.,事故发生在早上。,旧词库,2026-12-11,used,ep21
+stürzen,stürzte · ist gestürzt,Verb,摔倒，跌落,Sie ist vom Fahrrad gestürzt.,她从自行车上摔了下来。,旧词库,2026-12-11,used,ep21
+sich verletzen,verletzte sich · hat sich verletzt,Verb,受伤,Ich habe mich am Knie verletzt.,我膝盖受伤了。,旧词库,2026-12-11,used,ep21
+der Oberkörper,"der, -",Nomen,上身,Er hat einen starken Oberkörper.,他上身很强壮。,旧词库,2026-12-11,used,ep21
+von einem Tag auf den anderen,,Ausdruck,一夜之间，突然,Von einem Tag auf den anderen war alles anders.,一夜之间一切都变了。,旧词库,2026-12-11,used,ep21
+sich verändern,veränderte sich · hat sich verändert,Verb,改变，变化,Die Stadt hat sich sehr verändert.,这座城市变化很大。,旧词库,2026-12-11,used,ep21
+radikal,,Adjektiv,彻底的，根本的,Wir müssen radikal umdenken.,我们必须彻底转变思路。,旧词库,2026-12-11,used,ep21
+kämpfen für,kämpfte · hat gekämpft,Ausdruck,为……奋斗,Sie kämpft für ihre Rechte.,她为自己的权利而奋斗。,旧词库,2026-12-11,used,ep21
+die Selbstständigkeit,"die, ohne Plural",Nomen,独立，自理能力,Kinder lernen Selbstständigkeit.,孩子们学习独立。,旧词库,2026-12-11,used,ep21
+der Optimismus,"der, ohne Plural",Nomen,乐观,Ihr Optimismus hat ihr geholfen.,她的乐观帮了她。,旧词库,2026-12-11,used,ep21
+bewundern,bewunderte · hat bewundert,Verb,钦佩，赞赏,Ich bewundere deinen Mut.,我佩服你的勇气。,旧词库,2026-12-11,used,ep21
+schließlich,,Adverb,最后，终于,Schließlich haben wir eine Lösung gefunden.,我们最后找到了办法。,旧词库,2026-12-11,used,ep21
+schwach,,Adjektiv,虚弱的，弱的,Nach der Grippe war ich sehr schwach.,得了流感以后我很虚弱。,旧词库,2026-12-11,used,ep21
+wieder der / die Alte sein,,Ausdruck,恢复原样，又是从前的样子,Nach dem Urlaub ist sie wieder die Alte.,休假回来，她又恢复了往日的状态。,旧词库,2026-12-11,used,ep21
+die Kindheit,"die, ohne Plural",Nomen,童年,Ich hatte eine glückliche Kindheit.,我有一个幸福的童年。,旧词库,2026-12-11,used,ep22
+in meiner Jugend,die Jugend · ohne Plural,Ausdruck,在我年轻的时候,In meiner Jugend habe ich viel Sport gemacht.,我年轻时经常运动。,旧词库,2026-12-11,used,ep22
+im Gegensatz zu heute,im Gegensatz zu + Dat.,Ausdruck,和今天相反,Im Gegensatz zu heute gab es damals kein Internet.,和今天不同，那时候没有网络。,旧词库,2026-12-11,used,ep22
+im Vergleich zu früher,im Vergleich zu + Dat.,Ausdruck,和以前相比,Im Vergleich zu früher lese ich mehr.,和以前相比，我读书更多了。,旧词库,2026-12-11,used,ep22
+die Schulbildung,"die, ohne Plural",Nomen,学校教育,Eine gute Schulbildung ist wichtig.,良好的学校教育很重要。,旧词库,2026-12-11,used,ep22
+die Disziplin,"die, ohne Plural",Nomen,纪律，自律,Zum Lernen braucht man Disziplin.,学习需要自律。,旧词库,2026-12-11,used,ep22
+streng,,Adjektiv,严格的,Unsere Lehrerin war sehr streng.,我们的老师很严格。,旧词库,2026-12-11,used,ep22
+tolerant,,Adjektiv,宽容的,Meine Eltern waren sehr tolerant.,我父母很宽容。,旧词库,2026-12-11,used,ep22
+eine Strafe bekommen,bekam · hat bekommen,Ausdruck,受到惩罚,"Wer zu spät kam, hat eine Strafe bekommen.",迟到的人会受罚。,旧词库,2026-12-11,used,ep22
+schüchtern,,Adjektiv,害羞的，腼腆的,Als Kind war ich sehr schüchtern.,我小时候很害羞。,旧词库,2026-12-11,used,ep22
+sich trauen,traute sich · hat sich getraut,Verb,敢于,"Ich habe mich nicht getraut, Fragen zu stellen.",我不敢提问。,旧词库,2026-12-11,used,ep22
+eine Grenze setzen,setzte · hat gesetzt,Ausdruck,设定界限,Eltern müssen ihren Kindern Grenzen setzen.,父母必须给孩子立规矩。,旧词库,2026-12-11,used,ep22
+Unterstützung bekommen,bekam · hat bekommen,Ausdruck,得到支持,Von meinen Freunden habe ich viel Unterstützung bekommen.,我从朋友那里得到了很多支持。,旧词库,2026-12-11,used,ep22
+die eigene Stärke finden,die,Nomen,找到自己的长处,Im Sport hat sie ihre eigene Stärke gefunden.,她在运动中找到了自己的长处。,旧词库,2026-12-11,used,ep22
+sich ängstlich fühlen,fühlte sich · hat sich gefühlt,Verb,感到害怕,Vor Prüfungen fühlte ich mich immer ängstlich.,考试前我总是很害怕。,旧词库,2026-12-11,used,ep22
+nicht gut genug sein,war · ist gewesen,Ausdruck,不够好,"Ich dachte immer, ich bin nicht gut genug.",我总觉得自己不够好。,旧词库,2026-12-11,used,ep22
+bessere Noten bekommen,die Note · -n,Ausdruck,取得更好的成绩,Mit Nachhilfe hat er bessere Noten bekommen.,补习以后他成绩好多了。,旧词库,2026-12-11,used,ep22
+die Gruppenarbeit,"die, -en",Nomen,小组作业,In der Gruppenarbeit lernt man Teamwork.,小组作业能学会团队合作。,旧词库,2026-12-11,used,ep22
+der Lehrling,"der, -e",Nomen,学徒,Er war drei Jahre Lehrling bei einem Bäcker.,他在面包师那里当了三年学徒。,旧词库,2026-12-11,used,ep22
+der Verein,"der, -e",Nomen,协会，俱乐部,Ich spiele Fußball in einem Verein.,我在一个俱乐部踢足球。,旧词库,2026-12-11,used,ep22
+der Rechtsanwalt,"der, ¨-e",Nomen,律师,Mein Bruder arbeitet als Rechtsanwalt.,我哥哥是律师。,旧词库,2026-12-11,used,ep23
+der Richter,"der, -",Nomen,法官,Die Richterin hört beide Seiten an.,法官听取双方的陈述。,旧词库,2026-12-11,used,ep23
+ein Urteil sprechen,spricht · sprach · hat gesprochen,Ausdruck,宣判,Morgen spricht das Gericht das Urteil.,法院明天宣判。,旧词库,2026-12-11,used,ep23
+das Verbrechen,"das, -",Nomen,罪行，犯罪,Das ist doch kein Verbrechen!,这又不是犯罪！,旧词库,2026-12-11,used,ep23
+die Akte,"die, -n",Nomen,档案，卷宗,Die Akte liegt auf meinem Schreibtisch.,卷宗在我桌上。,旧词库,2026-12-11,used,ep23
+die Öffentlichkeit,"die, ohne Plural",Nomen,公众,Der Prozess ist für die Öffentlichkeit offen.,这场审判对公众开放。,旧词库,2026-12-11,used,ep23
+die Landwirtschaft,"die, ohne Plural",Nomen,农业,Meine Eltern arbeiten in der Landwirtschaft.,我父母从事农业。,旧词库,2026-12-11,used,ep23
+Gemüse anbauen,baut an · baute an · hat angebaut,Ausdruck,种蔬菜,Im Garten bauen wir Gemüse an.,我们在花园里种菜。,旧词库,2026-12-11,used,ep23
+der Schreiner,"der, -",Nomen,木匠,Der Schreiner baut einen neuen Tisch.,木匠在做一张新桌子。,旧词库,2026-12-11,used,ep23
+der Maler,"der, -",Nomen,油漆工；画家,Der Maler streicht die Wände.,油漆工在刷墙。,旧词库,2026-12-11,used,ep23
+körperlich anstrengend,,Adjektiv,体力上很累的,Die Arbeit auf dem Bau ist körperlich anstrengend.,工地上的活儿很耗体力。,旧词库,2026-12-11,used,ep23
+schmutzig werden,wird · wurde · ist geworden,Ausdruck,弄脏,Bei der Gartenarbeit wird man schmutzig.,干园艺活会弄脏。,旧词库,2026-12-11,used,ep23
+exakt arbeiten,arbeitete · hat gearbeitet,Ausdruck,工作精确细致,Ein Schreiner muss exakt arbeiten.,木匠必须精确细致。,旧词库,2026-12-11,used,ep23
+Tests durchführen,führt durch · führte durch · hat durchgeführt,Ausdruck,做测试，做检测,Das Labor führt heute Tests durch.,实验室今天做检测。,旧词库,2026-12-11,used,ep23
+untersuchen,untersuchte · hat untersucht,Verb,检查，调查,Die Ärztin untersucht den Patienten.,医生在给病人做检查。,旧词库,2026-12-11,used,ep23
+die Eigenschaft,"die, -en",Nomen,特点，品质,Geduld ist eine wichtige Eigenschaft.,耐心是一个重要的品质。,旧词库,2026-12-11,used,ep23
+eine Rolle spielen,spielte · hat gespielt,Ausdruck,起作用，有关系,Das Geld spielt keine Rolle.,钱不是问题。,旧词库,2026-12-11,used,ep23
+die Pflegekraft,"die, ¨-e",Nomen,护理人员,Pflegekräfte arbeiten oft nachts.,护理人员经常上夜班。,旧词库,2026-12-11,used,ep23
+die Diagnose,"die, -n",Nomen,诊断,Die Diagnose war zum Glück harmlos.,幸好诊断结果没什么大碍。,旧词库,2026-12-11,used,ep23
+die Behandlung,"die, -en",Nomen,治疗,Die Behandlung dauert zwei Wochen.,治疗持续两周。,旧词库,2026-12-11,used,ep23
+die Technologie,"die, -n",Nomen,技术,"Die Technologie ist neu, aber einfach.",这项技术很新，但用起来简单。,旧词库,2026-12-11,used,ep24
+der Strom,"der, ohne Plural",Nomen,电，电力,Das System spart viel Strom.,这个系统很省电。,旧词库,2026-12-11,used,ep24
+der Einbruch,"der, ¨-e",Nomen,入室盗窃,Nach dem Einbruch haben wir eine Kamera gekauft.,失窃以后我们买了一个摄像头。,旧词库,2026-12-11,used,ep24
+die Stimmung,"die, -en",Nomen,气氛；心情,Die Stimmung im Team ist gut.,团队里的气氛很好。,旧词库,2026-12-11,used,ep24
+anpassen (an + Akk.),passt an · passte an · hat angepasst,Ausdruck,使适应，调整,Das Licht passt sich an das Wetter an.,灯光会根据天气自动调节。,旧词库,2026-12-11,used,ep24
+bemerken,bemerkte · hat bemerkt,Verb,注意到，察觉,Die Kamera bemerkt jede Bewegung.,摄像头能察觉每一个动作。,旧词库,2026-12-11,used,ep24
+berühren,berührte · hat berührt,Verb,触摸，碰,Berühren Sie kurz das Display.,请轻触一下屏幕。,旧词库,2026-12-11,used,ep24
+auffallen,fällt auf · fiel auf · ist aufgefallen,Verb,引人注意，被注意到,"Mir ist aufgefallen, dass es leiser ist.",我注意到这里安静了。,旧词库,2026-12-11,used,ep24
+der Tagesablauf,"der, ¨-e",Nomen,日常作息,Das System lernt unseren Tagesablauf.,系统会学习我们的作息。,旧词库,2026-12-11,used,ep24
+sparsam,,Adjektiv,节约的，省的,Das Gerät ist sehr sparsam.,这台设备很省电。,旧词库,2026-12-11,used,ep24
+der Staubsauger,"der, -",Nomen,吸尘器,Der Staubsauger fährt jeden Abend durchs Büro.,吸尘器每天晚上在办公室里转一圈。,旧词库,2026-12-11,used,ep24
+die Daten,"die, Plural",Nomen,数据,Wo werden die Daten gespeichert?,数据存在哪里？,旧词库,2026-12-11,used,ep24
+sich Sorgen machen um,machte · hat gemacht,Verb,为……担心,Ich mache mir Sorgen um meine Daten.,我担心我的数据。,旧词库,2026-12-11,used,ep24
+geschehen,geschieht · geschah · ist geschehen,Verb,发生,Das ist letzten Monat geschehen.,这是上个月发生的。,旧词库,2026-12-11,used,ep24
+kontrollieren,kontrollierte · hat kontrolliert,Verb,控制；检查,Die App kontrolliert Licht und Heizung.,这个应用控制灯光和暖气。,旧词库,2026-12-11,used,ep24
+laden,lädt · lud · hat geladen,Verb,充电；装载,Der Roboter lädt an seiner Station.,机器人在它的充电座上充电。,旧词库,2026-12-11,used,ep24
+keine Ausnahme,", die Ausnahme, -n",Nomen,没有例外,"Das gilt für alle, keine Ausnahme.",这对所有人都适用，没有例外。,旧词库,2026-12-11,used,ep24
+der Austausch,"der, ohne Plural",Nomen,交流,Der Austausch mit dem Hersteller war hilfreich.,和厂家的交流很有帮助。,旧词库,2026-12-11,used,ep24
+stattfinden,findet statt · fand statt · hat stattgefunden,Verb,举行，进行,Das Meeting findet am Donnerstag statt.,会议周四举行。,旧词库,2026-12-11,used,ep24
+wegen der hohen Kosten,wegen + Genitiv,Ausdruck,由于成本高,Wegen der hohen Kosten warten wir noch.,由于成本高，我们再等等。,旧词库,2026-12-11,used,ep24
+die Ökobilanz,"die, -en",Nomen,生态评估，环境影响评估,Die Ökobilanz von Glasflaschen ist gar nicht so schlecht.,玻璃瓶的环境影响评估其实没那么差。,旧词库,2026-12-11,used,ep27
+der ökologische Fußabdruck,"der, -¨e",Nomen,生态足迹,Fliegen vergrößert den ökologischen Fußabdruck stark.,坐飞机会让生态足迹大大增加。,旧词库,2026-12-11,used,ep27
+das Öko-Duell,"das, -e",Nomen,环保对决，环保对比,Im Öko-Duell vergleichen wir zwei Produkte.,在环保对决中，我们比较两种产品。,旧词库,2026-12-11,used,ep27
+die Nahrungsmittel,"die, Plural",Nomen,食品，食物,Viele Nahrungsmittel kommen aus dem Ausland.,很多食品来自国外。,旧词库,2026-12-11,used,ep27
+die Herkunft,"die, ohne Plural",Nomen,来源，出处,Achten Sie auf die Herkunft der Produkte.,请注意产品的产地。,旧词库,2026-12-11,used,ep27
+die Mülltrennung,"die, ohne Plural",Nomen,垃圾分类,In Deutschland ist Mülltrennung sehr wichtig.,在德国，垃圾分类非常重要。,旧词库,2026-12-11,used,ep27
+der Bedarf,der,Nomen,需求,Der Bedarf an Fachkräften ist groß.,对专业人才的需求很大。,旧词库,2026-12-11,used,ep27
+der Marktanteil,"der, -e",Nomen,市场份额,Unser Marktanteil ist um zwei Prozent gestiegen.,我们的市场份额增长了百分之二。,旧词库,2026-12-11,used,ep27
+der Produktverkauf,"der, -¨e",Nomen,产品销售,Der Produktverkauf läuft dieses Jahr sehr gut.,今年产品销售得很好。,旧词库,2026-12-11,used,ep27
+die Grafik,"die, -en",Nomen,图表，图形,Die Grafik zeigt die Entwicklung der Preise.,这张图表显示了价格的变化。,旧词库,2026-12-11,used,ep27
+der Durchschnitt / im Durchschnitt,"der, -e",Nomen,平均值 / 平均而言,Im Durchschnitt arbeiten wir acht Stunden am Tag.,我们平均每天工作八小时。,旧词库,2026-12-11,used,ep27
+liegen bei,+ Dat. · lag · hat gelegen,Ausdruck,（数值）为，达到,Die Kosten liegen bei etwa tausend Euro.,费用大约为一千欧元。,旧词库,2026-12-11,used,ep27
+liegen an,+ Dat. · lag · hat gelegen,Ausdruck,原因在于,Das Problem liegt am Wetter.,问题出在天气上。,旧词库,2026-12-11,used,ep27
+rund die Hälfte,,Ausdruck,大约一半,Rund die Hälfte der Kunden kauft online.,大约一半的客户在网上购买。,旧词库,2026-12-11,used,ep27
+ungefähr,,Adverb,大约，大概,Die Fahrt dauert ungefähr zwei Stunden.,路上大约要两小时。,旧词库,2026-12-11,used,ep27
+mitrechnen,rechnete mit · hat mitgerechnet,Verb,计算在内,Hast du die Steuern mitgerechnet?,你把税算进去了吗？,旧词库,2026-12-11,used,ep27
+vermuten,vermutete · hat vermutet,Verb,猜测，推测,"Ich vermute, dass er heute krank ist.",我猜他今天病了。,旧词库,2026-12-11,used,ep27
+verglichen mit,+ Dat.,Ausdruck,与……相比,Verglichen mit letztem Jahr verkaufen wir mehr.,和去年相比，我们卖得更多。,旧词库,2026-12-11,used,ep27
+das Resultat,"das, -e",Nomen,结果,Das Resultat hat uns alle überrascht.,结果让我们所有人都很意外。,旧词库,2026-12-11,used,ep27
+Woher weiß ich das?,,Ausdruck,我怎么知道这个？（从哪儿得知？）,Die Antwort ist richtig. Woher weiß ich das? Aus dem Internet.,答案是对的。我怎么知道的？从网上。,旧词库,2026-12-11,used,ep27
+der Stromverbrauch,"der, ohne Plural",Nomen,用电量,Unser Stromverbrauch ist im Winter höher.,我们冬天的用电量更高。,旧词库,2026-12-11,used,ep28
+der Verbrauch,"der, ohne Plural",Nomen,消耗，消耗量,Der Verbrauch von Wasser ist gesunken.,用水量下降了。,旧词库,2026-12-11,used,ep28
+der Stand-by-Modus,"der, ohne Plural",Nomen,待机模式,Der Fernseher verbraucht auch im Stand-by-Modus Strom.,电视在待机模式下也耗电。,旧词库,2026-12-11,used,ep28
+die Stromrechnung,"die, -en",Nomen,电费账单,Die Stromrechnung kommt einmal im Monat.,电费账单每月来一次。,旧词库,2026-12-11,used,ep28
+der Ökostrom,"der, ohne Plural",Nomen,绿色电力,Wir beziehen nur noch Ökostrom.,我们现在只用绿色电力。,旧词库,2026-12-11,used,ep28
+Energie sparen,sparte · hat gespart,Ausdruck,节约能源,Mit LED-Lampen kann man Energie sparen.,用 LED 灯可以节约能源。,旧词库,2026-12-11,used,ep28
+Ressourcen sparen,die Ressource · -n,Ausdruck,节约资源,"Wer weniger druckt, spart Ressourcen.",少打印就能节约资源。,旧词库,2026-12-11,used,ep28
+Ressourcen verschwenden,verschwendete · hat verschwendet,Ausdruck,浪费资源,Wir dürfen keine Ressourcen verschwenden.,我们不能浪费资源。,旧词库,2026-12-11,used,ep28
+die Umwelt schützen,die,Nomen,保护环境,"Jeder kann etwas tun, um die Umwelt zu schützen.",每个人都能为保护环境做点事。,旧词库,2026-12-11,used,ep28
+der Umweltschutz,"der, ohne Plural",Nomen,环境保护,Umweltschutz ist ein wichtiges Thema.,环保是一个重要的话题。,旧词库,2026-12-11,used,ep28
+die Umweltverschmutzung reduzieren,die,Nomen,减少环境污染,Die Stadt will die Umweltverschmutzung reduzieren.,市里想减少环境污染。,旧词库,2026-12-11,used,ep28
+das Abgas · schädliche Abgase messen,"das, -e",Nomen,废气 · 测量有害废气,An dieser Straße werden schädliche Abgase gemessen.,这条街上会测量有害废气。,旧词库,2026-12-11,used,ep28
+die Ursache · Ursachen erforschen,"die, -n",Nomen,原因 · 研究原因,Die Wissenschaftler erforschen die Ursachen der Krankheit.,科学家们在研究这种病的成因。,旧词库,2026-12-11,used,ep28
+die Maßnahme · Maßnahmen ergreifen,"die, -n",Nomen,措施 · 采取措施,Die Regierung muss schnell Maßnahmen ergreifen.,政府必须迅速采取措施。,旧词库,2026-12-11,used,ep28
+der Fortschritt · Fortschritte machen,"der, -e",Nomen,进步 · 取得进步,Du machst große Fortschritte im Deutschen!,你的德语进步很大！,旧词库,2026-12-11,used,ep28
+die ökologische Landwirtschaft fördern,die,Nomen,促进生态农业,Die EU fördert die ökologische Landwirtschaft.,欧盟促进生态农业的发展。,旧词库,2026-12-11,used,ep28
+die Ernte,"die, -n",Nomen,收成，收获,Die Ernte war dieses Jahr sehr gut.,今年收成很好。,旧词库,2026-12-11,used,ep28
+die Klimaerwärmung,"die, ohne Plural",Nomen,全球变暖,Die Klimaerwärmung ist ein globales Problem.,全球变暖是一个全球性问题。,旧词库,2026-12-11,used,ep28
+der Klimawandel,"der, ohne Plural",Nomen,气候变化,Der Klimawandel betrifft uns alle.,气候变化影响着我们所有人。,旧词库,2026-12-11,used,ep28
+schädlich,,Adjektiv,有害的,Rauchen ist schädlich für die Gesundheit.,吸烟有害健康。,旧词库,2026-12-11,used,ep28
+Kontakt aufnehmen,mit + Dat. · nahm auf · hat aufgenommen,Ausdruck,（和某人）取得联系,Wir sollten schnell mit der Agentur Kontakt aufnehmen.,我们应该尽快和那家公司取得联系。,旧词库,2026-12-11,used,ep29
+Kontakte knüpfen,knüpfte · hat geknüpft,Ausdruck,建立联系，结交人脉,Auf Messen kann man gut Kontakte knüpfen.,在展会上很容易结交人脉。,旧词库,2026-12-11,used,ep29
+kontaktieren,kontaktierte · hat kontaktiert · + Akk.,Verb,联系（某人）,Bitte kontaktieren Sie mich per E-Mail.,请通过电子邮件联系我。,旧词库,2026-12-11,used,ep29
+die Begegnung,"die, -en",Nomen,相遇，（偶然的）碰面,Das war eine schöne Begegnung im Zug.,那是火车上一次愉快的偶遇。,旧词库,2026-12-11,used,ep29
+die Werbeagentur,"die, -en",Nomen,广告公司,Die Werbeagentur plant unsere neue Kampagne.,这家广告公司负责策划我们的新广告活动。,旧词库,2026-12-11,used,ep29
+von Vorteil sein,war · ist gewesen,Ausdruck,有好处，是优势,Gute Englischkenntnisse sind von Vorteil.,英语好是个优势。,旧词库,2026-12-11,used,ep29
+profitieren von,profitierte · hat profitiert,Ausdruck,从……中获益,Beide Firmen profitieren von der Zusammenarbeit.,两家公司都从合作中获益。,旧词库,2026-12-11,used,ep29
+jemanden etwas wissen lassen,ließ · hat wissen lassen,Ausdruck,告诉某人，通知某人,"Lassen Sie mich bitte wissen, ob Sie kommen.",请告诉我您来不来。,旧词库,2026-12-11,used,ep29
+kurzfristig,,Adjektiv / Adverb,短期的；临时，在短时间内,Der Termin wurde kurzfristig abgesagt.,约会临时被取消了。,旧词库,2026-12-11,used,ep29
+vorläufig,,Adjektiv / Adverb,暂时的，临时的,Das ist nur ein vorläufiger Plan.,这只是一个暂定的计划。,旧词库,2026-12-11,used,ep29
+vormerken,merkte vor · hat vorgemerkt,Verb,预先记下，预留,Ich merke mir den Termin vor.,我先把这个时间记下来。,旧词库,2026-12-11,used,ep29
+vorgesehen sein für,war · ist vorgesehen gewesen,Ausdruck,被安排给，预定用于,Der Raum ist für das Meeting vorgesehen.,这个房间预定用来开会。,旧词库,2026-12-11,used,ep29
+ein Ziel vor Augen haben,hatte · hat gehabt,Ausdruck,心中有明确目标,"Wer ein Ziel vor Augen hat, gibt nicht so schnell auf.",心中有目标的人不会轻易放弃。,旧词库,2026-12-11,used,ep29
+einen gemeinsamen Nenner finden,der Nenner = 分母,Ausdruck,找到共同点，达成一致,Nach langer Diskussion fanden wir einen gemeinsamen Nenner.,讨论了很久，我们终于达成了一致。,旧词库,2026-12-11,used,ep29
+Aufträge an Land ziehen,zog · hat gezogen · 口语,Ausdruck,拿下订单，揽到生意,Jonas will neue Aufträge an Land ziehen.,Jonas 想拿下新订单。,旧词库,2026-12-11,used,ep29
+einen Termin (neu) vereinbaren,≠ sich verabreden（私下约朋友）,Ausdruck,（重新）约定时间（正式、工作）,Leider müssen wir den Termin neu vereinbaren.,很遗憾，我们得重新约时间。,旧词库,2026-12-11,used,ep29
+Geht es bei Ihnen um …?,,Frage,您……点方便吗？,Geht es bei Ihnen um vierzehn Uhr?,您下午两点方便吗？,旧词库,2026-12-11,used,ep29
+Wie wäre es mit …?,Vorschlag,Ausdruck,……怎么样？,"Wie wäre es mit Dienstag, dem dritten August?",八月三号周二怎么样？,旧词库,2026-12-11,used,ep29
+Das passt mir sehr gut.,Zusage,Ausdruck,这个时间我很合适。,"Ja, Freitag passt mir sehr gut.",好的，周五我很合适。,旧词库,2026-12-11,used,ep29
+Ich muss meine Termine prüfen.,… und melde mich dann bei Ihnen.,Ausdruck,我得查一下我的日程。,Ich muss meine Termine prüfen und melde mich dann bei Ihnen.,我得查一下日程，然后再联系您。,旧词库,2026-12-11,used,ep29
+anbieten,bietet an · bot an · hat angeboten,Verb,提供,Die Firma bietet Kurse für Mitarbeiter an.,这家公司为员工提供课程。,旧词库,2026-12-11,used,ep30
+das Seminar,"das, -e",Nomen,研讨班，培训课,Ich habe ein Seminar zum Thema Kundenkontakt besucht.,我参加了一个关于客户联系的培训。,旧词库,2026-12-11,used,ep30
+der Schwerpunkt,"der, -e",Nomen,重点,Der Schwerpunkt des Kurses ist die Kommunikation.,这门课的重点是沟通。,旧词库,2026-12-11,used,ep30
+sich beziehen auf,bezog sich · hat sich bezogen · + Akk.,Verb,涉及，针对,Meine Frage bezieht sich auf Ihr Angebot.,我的问题是关于您的报价的。,旧词库,2026-12-11,used,ep30
+die Kontaktaufnahme,"die, -n",Nomen,建立联系（Kontakt aufnehmen 的名词）,Die erste Kontaktaufnahme ist oft schwierig.,第一次联系往往最难。,旧词库,2026-12-11,used,ep30
+dankbar sein für,war · ist gewesen · + Akk.,Ausdruck,对……心怀感激,Ich bin Ihnen für Ihre Hilfe sehr dankbar.,非常感谢您的帮助。,旧词库,2026-12-11,used,ep30
+berichten,berichtete · hat berichtet · über + Akk. / dass …,Verb,讲述，报告,"Sie berichtet, dass das Seminar sehr hilfreich war.",她说那次培训非常有帮助。,旧词库,2026-12-11,used,ep30
+erfolgreich,,Adjektiv,成功的,Nach dem Kurs war er viel erfolgreicher.,上完课以后，他成功多了。,旧词库,2026-12-11,used,ep30
+das Kontakteknüpfen,"das, 名词化动词",Nomen,结交人脉（Kontakte knüpfen 的名词）,Beim Kontakteknüpfen hilft ein Lächeln.,结交人脉时，微笑很有帮助。,旧词库,2026-12-11,used,ep30
+grundsätzlich,,Adverb,原则上，基本上,Grundsätzlich bin ich einverstanden.,原则上我同意。,旧词库,2026-12-11,used,ep30
+ein Gespräch durchführen,führte durch · hat durchgeführt,Ausdruck,进行谈话,Wir führen das Gespräch persönlich durch.,我们当面进行这次谈话。,旧词库,2026-12-11,used,ep30
+persönlich,,Adjektiv / Adverb,亲自，当面；个人的,Ich möchte Sie gern persönlich kennenlernen.,我很想当面认识您。,旧词库,2026-12-11,used,ep30
+sorgen für,sorgte · hat gesorgt · + Akk.,Ausdruck,带来，确保,Gute Musik sorgt für gute Stimmung.,好音乐能带来好气氛。,旧词库,2026-12-11,used,ep30
+die Zusammenarbeit,"die, ohne Plural",Nomen,合作,Vielen Dank für die gute Zusammenarbeit!,感谢良好的合作！,旧词库,2026-12-11,used,ep30
+umgehen mit,geht um · ging um · ist umgegangen · + Dat.,Ausdruck,对待，应对,Er kann gut mit schwierigen Kunden umgehen.,他很会应对难缠的客户。,旧词库,2026-12-11,used,ep30
+vorbeikommen,kommt vorbei · kam vorbei · ist vorbeigekommen,Verb,顺路来访，过来一趟,Kommen Sie doch morgen kurz vorbei!,您明天过来一趟吧！,旧词库,2026-12-11,used,ep30
+raten zu,rät · riet · hat geraten,Ausdruck,建议,Der Arzt rät mir zu mehr Bewegung.,医生建议我多运动。,旧词库,2026-12-11,used,ep30
+die Tageszeit,"die, -en",Nomen,一天中的时段,Zu welcher Tageszeit haben Sie am meisten Energie?,您一天中什么时候精力最好？,旧词库,2026-12-11,used,ep30
+im besten Fall,,Ausdruck,最好的情况下,Im besten Fall sind wir morgen fertig.,最好的情况是我们明天就能完成。,旧词库,2026-12-11,used,ep30
+auf jeden Fall,,Ausdruck,无论如何，一定,Ich rufe Sie auf jeden Fall heute noch an.,我今天一定给您打电话。,旧词库,2026-12-11,used,ep30
+das Eis brechen,das,Nomen,打破僵局，破冰,Ein kleiner Witz kann das Eis brechen.,一个小玩笑就能打破僵局。,旧词库,2026-12-11,used,ep31
+Herzlich willkommen!,Begrüßung,Ausdruck,热烈欢迎！,Herzlich willkommen in Köln!,热烈欢迎来到科隆！,旧词库,2026-12-11,used,ep31
+Ich möchte Sie recht herzlich zu … begrüßen.,begrüßen · begrüßte · hat begrüßt,Ausdruck,我谨热烈欢迎您参加……,Ich möchte Sie recht herzlich zu unserem Workshop begrüßen.,我谨热烈欢迎各位参加我们的研讨会。,旧词库,2026-12-11,used,ep31
+die Begrüßung,"die, -en",Nomen,问候，欢迎（词）,Nach der Begrüßung gibt es Kaffee.,欢迎仪式之后有咖啡。,旧词库,2026-12-11,used,ep31
+die Bekanntschaft,"die, -en",Nomen,结识；熟人,Wir haben im Urlaub eine nette Bekanntschaft gemacht.,我们度假时认识了一个很好的人。,旧词库,2026-12-11,used,ep31
+"Es freut mich sehr, Ihre Bekanntschaft zu machen.",正式,Ausdruck,很高兴认识您。,"Herr Tanaka, es freut mich sehr, Ihre Bekanntschaft zu machen.",Tanaka 先生，很高兴认识您。,旧词库,2026-12-11,used,ep31
+Die Freude ist ganz meinerseits.,Antwort · 正式,Ausdruck,彼此彼此，我也很荣幸。,"„Schön, Sie kennenzulernen.“ – „Die Freude ist ganz meinerseits.“",「很高兴认识您。」「我也很荣幸。」,旧词库,2026-12-11,used,ep31
+jederzeit,,Adverb,随时,Sie können mich jederzeit anrufen.,您随时可以给我打电话。,旧词库,2026-12-11,used,ep31
+die Situation,"die, -en",Nomen,情况，场合,Das war eine peinliche Situation.,那是个很尴尬的场面。,旧词库,2026-12-11,used,ep31
+Es kommt auf die Situation an.,ankommen auf + Akk.,Ausdruck,要看情况。,Duzen oder siezen? Es kommt auf die Situation an.,用 du 还是 Sie？要看场合。,旧词库,2026-12-11,used,ep31
+sich an die Situation anpassen,passte an · hat angepasst,Verb,适应情况，随机应变,Im Ausland muss man sich an die Situation anpassen.,在国外得学会入乡随俗。,旧词库,2026-12-11,used,ep31
+angemessen,,Adjektiv,恰当的，合适的,Ist meine Kleidung angemessen?,我的穿着合适吗？,旧词库,2026-12-11,used,ep31
+unpassend,,Adjektiv,不合时宜的，不合适的,Das war ein unpassender Witz.,那是个不合时宜的玩笑。,旧词库,2026-12-11,used,ep31
+jemanden warten lassen,ließ warten · hat warten lassen,Ausdruck,让某人等,"Entschuldigung, dass ich Sie warten lasse!",抱歉让您久等了！,旧词库,2026-12-11,used,ep31
+der Unterschied,"der, -e",Nomen,区别，差异,Gibt es einen Unterschied zwischen Deutschland und Japan?,德国和日本之间有区别吗？,旧词库,2026-12-11,used,ep31
+jemandem die Hand schütteln,schüttelte · hat geschüttelt,Ausdruck,与某人握手,In Deutschland schüttelt man sich oft die Hand.,在德国，人们常常握手。,旧词库,2026-12-11,used,ep31
+die Gastfreundschaft,"die, ohne Plural",Nomen,好客，热情款待,Vielen Dank für Ihre Gastfreundschaft!,非常感谢您的热情款待！,旧词库,2026-12-11,used,ep31
+gastfreundlich,,Adjektiv,热情好客的,Die Menschen dort sind sehr gastfreundlich.,那里的人非常好客。,旧词库,2026-12-11,used,ep31
+zuvorkommend,,Adjektiv,殷勤的，周到的,Das Personal im Hotel war sehr zuvorkommend.,酒店的员工非常周到。,旧词库,2026-12-11,used,ep31
+die Terminbestätigung,"die, -en",Nomen,预约确认,"Sobald ich eine Terminbestätigung habe, lasse ich es Sie wissen.",一拿到预约确认，我就通知您。,旧词库,2026-12-11,used,ep31
+das Update,"das, -s",Nomen,（软件）更新,Das Update dauert nur zehn Minuten.,这个更新只需要十分钟。,旧词库,2026-12-11,used,ep32
+aktualisieren,aktualisierte · hat aktualisiert,Verb,更新，升级,Bitte aktualisieren Sie Ihr System.,请更新您的系统。,旧词库,2026-12-11,used,ep32
+das Betriebssystem,"das, -e",Nomen,操作系统,Das Betriebssystem ist veraltet.,这个操作系统已经过时了。,旧词库,2026-12-11,used,ep32
+die Benachrichtigung,"die, -en",Nomen,通知，提醒,Ich bekomme ständig Benachrichtigungen.,我老是收到通知。,旧词库,2026-12-11,used,ep32
+wegklicken,klickte weg · hat weggeklickt,Verb,（把弹窗）点掉,Ich habe die Meldung einfach weggeklickt.,我直接把提示点掉了。,旧词库,2026-12-11,used,ep32
+ignorieren,ignorierte · hat ignoriert,Verb,忽视，不理会,Man sollte Warnungen nicht ignorieren.,不应该无视警告。,旧词库,2026-12-11,used,ep32
+sperren,sperrte · hat gesperrt,Verb,锁定，封锁,Nach drei falschen Passwörtern wird das Konto gesperrt.,密码输错三次，账户就会被锁定。,旧词库,2026-12-11,used,ep32
+die Sicherheitslücke,"die, -n",Nomen,安全漏洞,Das Update schließt eine Sicherheitslücke.,这个更新修补了一个安全漏洞。,旧词库,2026-12-11,used,ep32
+die IT-Abteilung,"die, -en",Nomen,IT 部门,Rufen Sie bitte die IT-Abteilung an.,请给 IT 部门打电话。,旧词库,2026-12-11,used,ep32
+ein Ticket aufmachen,machte auf · hat aufgemacht,Ausdruck,（在支持系统里）提交工单,Für jedes Problem machen Sie bitte ein Ticket auf.,每个问题请提交一张工单。,旧词库,2026-12-11,used,ep32
+das Passwort zurücksetzen,das,Nomen,重置密码,Ich habe mein Passwort vergessen. Können Sie es zurücksetzen?,我忘了密码。您能帮我重置吗？,旧词库,2026-12-11,used,ep32
+neu starten,startete neu · hat neu gestartet,Ausdruck,重启,Haben Sie den Computer schon neu gestartet?,您已经重启电脑了吗？,旧词库,2026-12-11,used,ep32
+installieren,installierte · hat installiert,Verb,安装,Ich installiere das Programm heute Abend.,我今晚安装这个程序。,旧词库,2026-12-11,used,ep32
+speichern,speicherte · hat gespeichert,Verb,保存，存储,"Vergiss nicht, die Datei zu speichern!",别忘了保存文件！,旧词库,2026-12-11,used,ep32
+die Datei,"die, -en",Nomen,文件,Ich schicke Ihnen die Datei per E-Mail.,我把文件通过电子邮件发给您。,旧词库,2026-12-11,used,ep32
+sichern,sicherte · hat gesichert · die Sicherung,Verb,备份；保护,Sichern Sie Ihre Daten regelmäßig!,请定期备份您的数据！,旧词库,2026-12-11,used,ep32
+die Fehlermeldung,"die, -en",Nomen,错误提示,Auf dem Bildschirm steht eine Fehlermeldung.,屏幕上显示一条错误提示。,旧词库,2026-12-11,used,ep32
+der Zugriff auf,"der, -e",Nomen,访问权限，访问,Ich habe keinen Zugriff auf meine E-Mails.,我登不进我的邮箱。,旧词库,2026-12-11,used,ep32
+überlesen,überliest · überlas · hat überlesen,Verb,（看的时候）漏看,Diesen Satz habe ich wohl überlesen.,这句话我大概看漏了。,旧词库,2026-12-11,used,ep32
+Ich kümmere mich darum.,sich kümmern um + Akk.,Ausdruck,这事我来处理。,"Keine Sorge, ich kümmere mich darum.",别担心，这事我来处理。,旧词库,2026-12-11,used,ep32
+der Onlinehandel,"der, ohne Plural",Nomen,电子商务，网上零售,Der Onlinehandel wächst jedes Jahr.,网上零售每年都在增长。,旧词库,2026-12-11,used,ep35
+der Marktplatz,"der, ¨-e",Nomen,（网上）商城平台,Wir verkaufen über einen großen Online-Marktplatz.,我们通过一个大型网上商城销售。,旧词库,2026-12-11,used,ep35
+die Gebühr,"die, -en",Nomen,费用，佣金,Die Plattform verlangt eine Gebühr pro Verkauf.,平台每笔销售都收一笔佣金。,旧词库,2026-12-11,used,ep35
+die Konkurrenz,"die, ohne Plural",Nomen,竞争；竞争对手,Die Konkurrenz ist schon lange online.,竞争对手早就上线了。,旧词库,2026-12-11,used,ep35
+die Nachfrage,"die, -n",Nomen,需求,Die Nachfrage nach Smart-Home-Produkten steigt.,智能家居产品的需求在上升。,旧词库,2026-12-11,used,ep35
+die Produktbeschreibung,"die, -en",Nomen,商品描述,Die Produktbeschreibung muss klar und kurz sein.,商品描述要清楚简短。,旧词库,2026-12-11,used,ep35
+der Warenkorb,"der, ¨-e",Nomen,购物车,Die Lampe liegt schon im Warenkorb.,台灯已经在购物车里了。,旧词库,2026-12-11,used,ep35
+die Zahlungsmethode,"die, -n",Nomen,支付方式,Wir bieten vier Zahlungsmethoden an.,我们提供四种支付方式。,旧词库,2026-12-11,used,ep35
+die Bestellung,"die, -en",Nomen,订单,Wir haben heute zweihundert Bestellungen bekommen.,我们今天收到了两百个订单。,旧词库,2026-12-11,used,ep35
+der Lagerbestand,"der, ¨-e",Nomen,库存,Der Lagerbestand ist fast leer.,库存快空了。,旧词库,2026-12-11,used,ep35
+ausverkauft,,Adjektiv,售罄的,Die Lampe ist leider ausverkauft.,这款台灯很遗憾已经卖完了。,旧词库,2026-12-11,used,ep35
+der Versand,"der, ohne Plural",Nomen,发货，寄送,Der Versand dauert zwei Tage.,发货需要两天。,旧词库,2026-12-11,used,ep35
+die Versandkosten,"die, Plural",Nomen,运费,Ab fünfzig Euro gibt es keine Versandkosten.,满五十欧免运费。,旧词库,2026-12-11,used,ep35
+die Lieferzeit,"die, -en",Nomen,配送时间，交货期,Die Lieferzeit beträgt drei bis fünf Werktage.,配送时间为三到五个工作日。,旧词库,2026-12-11,used,ep35
+die Sendungsverfolgung,"die, -en",Nomen,物流跟踪,"Mit der Sendungsverfolgung sehen Sie, wo Ihr Paket ist.",通过物流跟踪您能看到包裹在哪儿。,旧词库,2026-12-11,used,ep35
+die Retoure,"die, -n",Nomen,退货,Viele Retouren kosten viel Geld.,大量退货很费钱。,旧词库,2026-12-11,used,ep35
+das Widerrufsrecht,"das, ohne Plural",Nomen,（网购）撤销权，无理由退货权,Kunden haben ein Widerrufsrecht von vierzehn Tagen.,顾客有十四天的无理由退货权。,旧词库,2026-12-11,used,ep35
+die Kundenbewertung,"die, -en",Nomen,顾客评价,Gute Kundenbewertungen bringen neue Kunden.,好评会带来新顾客。,旧词库,2026-12-11,used,ep35
+die Sichtbarkeit,"die, ohne Plural",Nomen,曝光度，可见度,Mit mehr Werbung steigt die Sichtbarkeit.,广告越多，曝光度越高。,旧词库,2026-12-11,used,ep35
+der Gutschein,"der, -e",Nomen,优惠券，代金券,Mit dem Gutschein bekommen Sie zehn Prozent Rabatt.,用这张优惠券可以打九折。,旧词库,2026-12-11,used,ep35
+die Neugründung,"die, -en",Nomen,新成立的公司,,,Netzwerk 第5课,2026-12-11,used,nw5a
+die Geschäftsidee,"die, -n",Nomen,商业点子,,,Netzwerk 第5课,2026-12-11,used,nw5a
+nachhaltig,,Adjektiv,可持续的,,,Netzwerk 第5课,2026-12-11,used,nw5a
+wegwerfen,wirft weg · warf weg · hat weggeworfen,Verb,扔掉,,,Netzwerk 第5课,2026-12-11,used,nw5a
+kämpfen gegen,kämpfte · hat gekämpft,Ausdruck,与……作斗争,,,Netzwerk 第5课,2026-12-11,used,nw5a
+die Verschwendung,"die, ohne Plural",Nomen,浪费,,,Netzwerk 第5课,2026-12-11,used,nw5a
+haltbar,,Adjektiv,可保存的，保质期内的,,,Netzwerk 第5课,2026-12-11,used,nw5a
+krumm,,Adjektiv,弯的，歪的,,,Netzwerk 第5课,2026-12-11,used,nw5a
+beschädigt,,Adjektiv,损坏的,,,Netzwerk 第5课,2026-12-11,used,nw5a
+erhältlich,,Adjektiv,可买到的,,,Netzwerk 第5课,2026-12-11,used,nw5a
+das Solarpanel,"das, -e",Nomen,太阳能板,,,Netzwerk 第5课,2026-12-11,used,nw5a
+den Akku aufladen,lädt auf · lud auf · hat aufgeladen,Ausdruck,给电池充电,,,Netzwerk 第5课,2026-12-11,used,nw5a
+die Gegend,"die, -en",Nomen,地区，一带,,,Netzwerk 第5课,2026-12-11,used,nw5a
+die Wanderung,"die, -en",Nomen,徒步旅行,,,Netzwerk 第5课,2026-12-11,used,nw5a
+landen,landete · ist gelandet,Verb,落到，降落,,,Netzwerk 第5课,2026-12-11,used,nw5a
+entstehen,entstand · ist entstanden,Verb,产生，形成,,,Netzwerk 第5课,2026-12-11,used,nw5a
+das Pfand,"das, ohne Plural",Nomen,押金,,,Netzwerk 第5课,2026-12-11,used,nw5a
+recycelbar,,Adjektiv,可回收的,,,Netzwerk 第5课,2026-12-11,used,nw5a
+der Kunststoff,"der, -e",Nomen,塑料,,,Netzwerk 第5课,2026-12-11,used,nw5a
+vermeiden,vermied · hat vermieden,Verb,避免,,,Netzwerk 第5课,2026-12-11,used,nw5a
+"Ich bin der Meinung, dass …",,Ausdruck,我认为……,,,Netzwerk 第5课,2026-12-11,used,nw5b
+"Ich stehe auf dem Standpunkt, dass …",,Ausdruck,我的立场是……,,,Netzwerk 第5课,2026-12-11,used,nw5b
+"Ich bin davon überzeugt, dass …",,Ausdruck,我确信……,,,Netzwerk 第5课,2026-12-11,used,nw5b
+Das sehe ich auch so.,,Ausdruck,我也这么看。,,,Netzwerk 第5课,2026-12-11,used,nw5b
+Da hast du völlig recht.,,Ausdruck,你说得完全对。,,,Netzwerk 第5课,2026-12-11,used,nw5b
+Dieser Ansicht bin ich auch.,,Ausdruck,我也持这个观点。,,,Netzwerk 第5课,2026-12-11,used,nw5b
+Das stimmt meiner Meinung nach nicht.,,Ausdruck,我觉得这不对。,,,Netzwerk 第5课,2026-12-11,used,nw5b
+Da muss ich dir leider widersprechen.,,Ausdruck,这点我只好反驳你。,,,Netzwerk 第5课,2026-12-11,used,nw5b
+Ich sehe das etwas anders.,,Ausdruck,我的看法有点不同。,,,Netzwerk 第5课,2026-12-11,used,nw5b
+In diesem Punkt hast du nicht recht.,,Ausdruck,在这一点上你说得不对。,,,Netzwerk 第5课,2026-12-11,used,nw5b
+Wasser sparen,Verb + Nomen,Ausdruck,节约用水,,,Netzwerk 第5课,2026-12-11,used,nw5b
+die Luft verschmutzen,die,Nomen,污染空气,,,Netzwerk 第5课,2026-12-11,used,nw5b
+Papier verschwenden,verschwendete · hat verschwendet,Ausdruck,浪费纸,,,Netzwerk 第5课,2026-12-11,used,nw5b
+Geräte richtig ausschalten,schaltet aus · hat ausgeschaltet,Ausdruck,正确关掉电器,,,Netzwerk 第5课,2026-12-11,used,nw5b
+die öffentlichen Verkehrsmittel,"die, Plural",Nomen,公共交通,,,Netzwerk 第5课,2026-12-11,used,nw5b
+umsonst,,Adverb,免费；白白地,,,Netzwerk 第5课,2026-12-11,used,nw5b
+vegetarisch,,Adjektiv,素食的,,,Netzwerk 第5课,2026-12-11,used,nw5b
+der Einkaufszettel,"der, -",Nomen,购物清单,,,Netzwerk 第5课,2026-12-11,used,nw5b
+ohne Verpackung,Präposition + Nomen,Ausdruck,无包装,,,Netzwerk 第5课,2026-12-11,used,nw5b
+der Aktivurlaub,der,Nomen,活动型假期，运动度假,,,Quizlet,2026-12-11,unused,
+der Badeurlaub,der,Nomen,海滨度假，游泳度假,,,Quizlet,2026-12-11,unused,
+die Berghütte,"die, -n",Nomen,山间小屋,,,Quizlet,2026-12-11,unused,
+das Tal,das,Nomen,山谷,,,Quizlet,2026-12-11,unused,
+die Küste,"die, die Küsten",Nomen,海岸，海滨,,,Quizlet,2026-12-11,unused,
+das Zelt,"das, die Zelte",Nomen,帐篷,,,Quizlet,2026-12-11,unused,
+faulenzen,,Verb,动词：偷懒、悠闲地什么也不做,,,Quizlet,2026-12-11,unused,
+sich ausruhen,,Verb,可分反身动词：休息、恢复精力,,,Quizlet,2026-12-11,unused,
+sich erholen,,Verb,好好休息、恢复精力,,,Quizlet,2026-12-11,unused,
+am Strand liegen,,Ausdruck,躺在沙滩上,,,Quizlet,2026-12-11,unused,
+etwas Neues erleben,,Ausdruck,体验一些新事物,,,Quizlet,2026-12-11,unused,
+das Abenteuer,"das, die Abenteuer",Nomen,冒险，冒险经历,,,Quizlet,2026-12-11,unused,
+abenteuerlich,,Adjektiv / Adverb,充满冒险的，惊险的,,,Quizlet,2026-12-11,unused,
+entspannt,,Adjektiv / Adverb,形容词：放松的、轻松的,,,Quizlet,2026-12-11,unused,
+genießen,,Verb,享受,,,Quizlet,2026-12-11,unused,
+eine Stadt besichtigen,,Ausdruck,参观、游览一座城市,,,Quizlet,2026-12-11,unused,
+freinehmen,,Verb,如果我可以休假一年的话......,,,Quizlet,2026-12-11,unused,
+sich etwas leisten können,,Ausdruck,负担得起某物,,,Quizlet,2026-12-11,unused,
+die Überraschung,"die, die Überraschungen",Nomen,惊喜，意外之喜,,,Quizlet,2026-12-11,unused,
+die Hütte,"die, -n",Nomen,小屋,,,Quizlet,2026-12-11,unused,
+ortsungebunden,,Verb,不受地点限制的,,,Quizlet,2026-12-11,unused,
+das Klischee,"das, die Klischees",Nomen,刻板印象，陈词滥调,,,Quizlet,2026-12-11,unused,
+sogenannt,,Adjektiv / Adverb,所谓的，被称为......的,,,Quizlet,2026-12-11,unused,
+gegenseitig,,Adjektiv / Adverb,相互的，彼此的，互相,,,Quizlet,2026-12-11,unused,
+die Arbeitsumgebung,die,Nomen,工作环境,,,Quizlet,2026-12-11,unused,
+sich wohlfühlen,,Verb,感到舒服；自在,,,Quizlet,2026-12-11,unused,
+die Herausforderung,"die, -en",Nomen,挑战,,,Quizlet,2026-12-11,unused,
+die monotone Tätigkeit,die,Nomen,单调重复的工作,,,Quizlet,2026-12-11,unused,
+die Bedingung,"die, -en",Nomen,条件,,,Quizlet,2026-12-11,unused,
+der/die Angestellte,der/die,Nomen,受雇员工,,,Quizlet,2026-12-11,unused,
+allerdings,,Adjektiv / Adverb,不过；然而,,,Quizlet,2026-12-11,unused,
+tatsächlich,,Adjektiv / Adverb,实际上，事实上，确实,,,Quizlet,2026-12-11,unused,
+der/die Vorgesetzte,der/die,Nomen,名词：上司、主管,,,Quizlet,2026-12-11,unused,
+bestehend,,Adjektiv / Adverb,现有的，已经存在的,,,Quizlet,2026-12-11,unused,
+angegliedert sein,,Ausdruck,附属于，隶属于,,,Quizlet,2026-12-11,unused,
+gebunden,,Verb,受约束的，受限制的,,,Quizlet,2026-12-11,unused,
+der Zuschuss,der,Nomen,补助金，津贴,,,Quizlet,2026-12-11,unused,
+die Bürste,"die, -n",Nomen,刷子，发刷（ü 要读圆唇）,,,生活,2026-12-10,unused,
+der Kamm,"der, ¨-e",Nomen,梳子（短 a）,,,生活,2026-12-10,unused,
+föhnen,,Verb,用吹风机吹干头发（der Föhn 吹风机；别和 fehlen 混淆）,,,生活,2026-12-10,unused,
+der Imbiss,"der, -e",Nomen,小吃店，快餐摊,,,生活,2026-12-10,unused,
+das Besteck,"das, -e",Nomen,餐具（刀、叉、勺）,,,生活,2026-12-10,unused,
+die Gaststätte,"die, -n",Nomen,饭馆，餐馆,,,生活,2026-12-10,unused,
+die Schere,"die, -n",Nomen,剪刀,,,生活,2026-12-10,unused,
+der Betrieb,"der, -e",Nomen,企业，工厂，作坊,,,生活,2026-12-10,unused,
+der Rechner,"der, -",Nomen,电脑；计算器（rechnen；die Rechnung 是账单）,,,生活,2026-12-10,unused,
+der Karton,"der, -s",Nomen,纸箱,,,生活,2026-12-10,unused,
+die Kiste,"die, -n",Nomen,箱子（木箱、塑料箱）,,,生活,2026-12-10,unused,
+innerhalb der Firma wechseln,,Ausdruck,在公司内部调岗,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+Wie ich es gehofft habe.,,Ausdruck,跟我希望的一样,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+blöd,,Adjektiv / Adverb,糟糕的，倒霉的（口语）,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+schieflaufen / schiefgehen → ist schiefgelaufen,,Ausdruck,出岔子,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+Du Armer! / Du Arme!,,Ausdruck,你真可怜（表同情）,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+etwas gut hinbekommen,,Ausdruck,搞定,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+die Technik,die,Nomen,技术设备,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+klappen,,Verb,成功，顺利（口语）,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+gestresst sein,,Ausdruck,压力大,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+in Eile sein,,Ausdruck,匆忙,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+kleckern → hat gekleckert,,Ausdruck,（吃东西时）洒、溅到,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+Stell dir vor: …,,Ausdruck,你想象一下,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+der Fleck,"der, -e",Nomen,污渍,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+etwas auswaschen,,Verb,洗掉,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+die Bluse,"die, -n",Nomen,女式衬衫,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+jemandem einfallen,,Verb,想起来,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+jemanden mit … anreden,,Ausdruck,用……称呼某人,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+das Namensgedächtnis,das,Nomen,记名字的能力,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+doof,,Adjektiv / Adverb,傻，糟糕（口语）,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+heimlich,,Adjektiv / Adverb,偷偷地,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+sich auf jemanden verlassen (können),,Ausdruck,依靠某人,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+ruhiger werden,,Verb,平静下来,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+weitermachen,,Verb,继续,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+(supernett) reagieren,,Verb,（友好地）回应,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+jemandem die Daumen drücken,,Ausdruck,祝好运,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+die Haltestelle,"die, -n",Nomen,车站,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+der Heimweg,der,Nomen,回家的路 · Einen guten Heimweg noch!,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+"Schön, dich zu sehen.",,Ausdruck,见到你真好,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+Erzähl doch mal.,,Ausdruck,说来听听,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+"Mal sehen, ob …",,Ausdruck,看看是否……,,,听力（Netzwerk 1.27）,2026-12-11,unused,
+der Vorstand,"der, ¨-e",Nomen,董事会，管理委员会（执行层）,,,工作（年终大会词库）,2026-12-11,unused,
+das Vorstandsmitglied,"das, -er",Nomen,董事会成员,,,工作（年终大会词库）,2026-12-11,unused,
+der/die CEO / der/die Vorstandsvorsitzende,der/die,Nomen,首席执行官 / 董事会主席,,,工作（年终大会词库）,2026-12-11,unused,
+die Geschäftsleitung,"die, -en",Nomen,管理层，经营管理团队,,,工作（年终大会词库）,2026-12-11,unused,
+die Führungskraft,"die, ¨-e",Nomen,管理者，领导,,,工作（年终大会词库）,2026-12-11,unused,
+"der Vorgänger / die Vorgängerin, -nen","der, -",Nomen,前任,,,工作（年终大会词库）,2026-12-11,unused,
+die Amtszeit,"die, -en",Nomen,任期,,,工作（年终大会词库）,2026-12-11,unused,
+die Stiftung,"die, -en",Nomen,基金会,,,工作（年终大会词库）,2026-12-11,unused,
+"die Gruppe / der Konzern, -e","die, -n",Nomen,集团,,,工作（年终大会词库）,2026-12-11,unused,
+die Schwesterfirma,"die, -firmen",Nomen,姊妹公司（同一集团）,,,工作（年终大会词库）,2026-12-11,unused,
+das Ressort,"das, -s",Nomen,部门，分管领域,,,工作（年终大会词库）,2026-12-11,unused,
+die Sparte,"die, -n",Nomen,业务线，事业部,,,工作（年终大会词库）,2026-12-11,unused,
+"die Abteilung / der Bereich, -e","die, -en",Nomen,部门 / 领域、部门,,,工作（年终大会词库）,2026-12-11,unused,
+der Einkauf (Sg.),der,Nomen,采购（部）,,,工作（年终大会词库）,2026-12-11,unused,
+das Personal (Sg.) / HR,das,Nomen,人事部；全体员工,,,工作（年终大会词库）,2026-12-11,unused,
+die Logistik (Sg.),die,Nomen,物流,,,工作（年终大会词库）,2026-12-11,unused,
+das Lager,"das, -",Nomen,仓库,,,工作（年终大会词库）,2026-12-11,unused,
+der Arbeitgeber,"der, -",Nomen,雇主,,,工作（年终大会词库）,2026-12-11,unused,
+die Mitarbeitenden (Pl.) / der Mitarbeiter,"die, -",Nomen,员工,,,工作（年终大会词库）,2026-12-11,unused,
+der Lieferant,"der, -en",Nomen,供应商（n 变格：den Lieferanten）,,,工作（年终大会词库）,2026-12-11,unused,
+die Lieferkette,"die, -n",Nomen,供应链,,,工作（年终大会词库）,2026-12-11,unused,
+im Privatbesitz sein / privat geführt,,Ausdruck,私人所有 / 私人经营,,,工作（年终大会词库）,2026-12-11,unused,
+das Silo,"das, -s",Nomen,部门壁垒，各自为政,,,工作（年终大会词库）,2026-12-11,unused,
+crossfunktional / bereichsübergreifend,,Ausdruck,跨职能的 / 跨部门的,,,工作（年终大会词库）,2026-12-11,unused,
+den Umsatz steigern / generieren,,Ausdruck,提高营业额 / 创造营业额,,,工作（年终大会词库）,2026-12-11,unused,
+das Geschäftsjahr (GJ),"das, -e",Nomen,财年,,,工作（年终大会词库）,2026-12-11,unused,
+ein Geschäftsjahr abschließen,,Ausdruck,结束一个财年，完成财年结算,,,工作（年终大会词库）,2026-12-11,unused,
+das Ergebnis,"das, -se",Nomen,业绩结果，利润,,,工作（年终大会词库）,2026-12-11,unused,
+die Ergebnisverantwortung (Sg.),die,Nomen,业绩责任,,,工作（年终大会词库）,2026-12-11,unused,
+die Profitabilität (Sg.),die,Nomen,盈利能力,,,工作（年终大会词库）,2026-12-11,unused,
+der Prozentpunkt,"der, -e",Nomen,百分点,,,工作（年终大会词库）,2026-12-11,unused,
+die Kennzahl / Kennziffer,"die, -en",Nomen,指标，KPI,,,工作（年终大会词库）,2026-12-11,unused,
+der Reputationsscore,"der, -s",Nomen,声誉评分,,,工作（年终大会词库）,2026-12-11,unused,
+die Kosten (Pl.),die,Nomen,成本，费用,,,工作（年终大会词库）,2026-12-11,unused,
+die Reichweite,"die, -n",Nomen,触达量，覆盖人数,,,工作（年终大会词库）,2026-12-11,unused,
+die Impression,"die, -en",Nomen,曝光次数,,,工作（年终大会词库）,2026-12-11,unused,
+der Abverkauf,"der, ¨-e",Nomen,销售，卖出（尤指促销商品）,,,工作（年终大会词库）,2026-12-11,unused,
+die Abverkaufsquote / der Abverkaufsgrad,die,Nomen,售罄率,,,工作（年终大会词库）,2026-12-11,unused,
+der Bon / der Kassenbon,"der, -s",Nomen,收银小票,,,工作（年终大会词库）,2026-12-11,unused,
+im Durchschnitt / durchschnittlich,,Ausdruck,平均,,,工作（年终大会词库）,2026-12-11,unused,
+der Planwert,"der, -e",Nomen,计划值,,,工作（年终大会词库）,2026-12-11,unused,
+die Schwelle,"die, -n",Nomen,门槛,,,工作（年终大会词库）,2026-12-11,unused,
+die Skalierung (Sg.) / skalieren,die,Nomen,规模化 / 扩大规模,,,工作（年终大会词库）,2026-12-11,unused,
+der Marktführer / die Marktführerschaft,"der, -",Nomen,市场领导者 / 市场领导地位,,,工作（年终大会词库）,2026-12-11,unused,
+der Wettbewerber,"der, -",Nomen,竞争对手,,,工作（年终大会词库）,2026-12-11,unused,
+die Strategie,"die, -n",Nomen,战略,,,工作（年终大会词库）,2026-12-11,unused,
+das Strategiefeld,"das, -er",Nomen,战略领域,,,工作（年终大会词库）,2026-12-11,unused,
+die Vision,"die, -en",Nomen,愿景,,,工作（年终大会词库）,2026-12-11,unused,
+der Nordstern (Sg.),der,Nomen,北极星，指引方向的目标,,,工作（年终大会词库）,2026-12-11,unused,
+die Erfolgsprinzipien (Pl.),die,Nomen,成功原则,,,工作（年终大会词库）,2026-12-11,unused,
+die Werte (Pl.),die,Nomen,价值观,,,工作（年终大会词库）,2026-12-11,unused,
+die Klarheit (Sg.),die,Nomen,清晰,,,工作（年终大会词库）,2026-12-11,unused,
+der Anspruch,"der, ¨-e",Nomen,要求，标准，抱负,,,工作（年终大会词库）,2026-12-11,unused,
+ambitioniert,,Adjektiv / Adverb,雄心勃勃的,,,工作（年终大会词库）,2026-12-11,unused,
+sich (D) ein Ziel setzen,,Ausdruck,给自己定目标,,,工作（年终大会词库）,2026-12-11,unused,
+langfristig denken,,Verb,长远考虑,,,工作（年终大会词库）,2026-12-11,unused,
+vorausdenken / vorausschauend handeln,,Ausdruck,提前考虑 / 提前行动,,,工作（年终大会词库）,2026-12-11,unused,
+der Vorreiter,"der, -",Nomen,先锋，开路者,,,工作（年终大会词库）,2026-12-11,unused,
+die Krise,"die, -n",Nomen,危机,,,工作（年终大会词库）,2026-12-11,unused,
+der Kulturwandel (Sg.),der,Nomen,文化变革,,,工作（年终大会词库）,2026-12-11,unused,
+die Kundenzentrierung (Sg.),die,Nomen,以客户为中心,,,工作（年终大会词库）,2026-12-11,unused,
+die Verantwortung (Sg.),die,Nomen,责任,,,工作（年终大会词库）,2026-12-11,unused,
+die Nachhaltigkeit (Sg.),die,Nomen,可持续性,,,工作（年终大会词库）,2026-12-11,unused,
+die Gegenseitigkeit (Sg.),die,Nomen,互惠,,,工作（年终大会词库）,2026-12-11,unused,
+die Digitalisierung (Sg.),die,Nomen,数字化,,,工作（年终大会词库）,2026-12-11,unused,
+"die Warenwirtschaft (Sg.), kurz: WaWi",die,Nomen,商品管理（系统）,,,工作（年终大会词库）,2026-12-11,unused,
+die Maßnahme,"die, -n",Nomen,措施,,,工作（年终大会词库）,2026-12-11,unused,
+einführen,,Verb,推出，引入（制度、产品）,,,工作（年终大会词库）,2026-12-11,unused,
+"ausrollen / der Rollout, -s",,Ausdruck,推广到各地,,,工作（年终大会词库）,2026-12-11,unused,
+überführen,,Verb,迁移，转移,,,工作（年终大会词库）,2026-12-11,unused,
+auf etw. (A) verzichten,,Ausdruck,放弃,,,工作（年终大会词库）,2026-12-11,unused,
+on track sein,,Ausdruck,在正轨上,,,工作（年终大会词库）,2026-12-11,unused,
+in der Pipeline haben,,Ausdruck,正在筹备中,,,工作（年终大会词库）,2026-12-11,unused,
+der Discounter,"der, -",Nomen,折扣零售商，折扣超市,,,工作（年终大会词库）,2026-12-11,unused,
+der Händler / der Einzelhandel (Sg.),"der, -",Nomen,零售商 / 零售业,,,工作（年终大会词库）,2026-12-11,unused,
+der Lebensmittelhändler,"der, -",Nomen,食品零售商,,,工作（年终大会词库）,2026-12-11,unused,
+Food / Non-Food / Near-Food,,Ausdruck,食品 / 非食品 / 近食品（日化等）,,,工作（年终大会词库）,2026-12-11,unused,
+die Ware,"die, -n",Nomen,商品，货物,,,工作（年终大会词库）,2026-12-11,unused,
+das Angebot,"das, -e",Nomen,产品供应；优惠,,,工作（年终大会词库）,2026-12-11,unused,
+die Eigenmarke,"die, -n",Nomen,自有品牌,,,工作（年终大会词库）,2026-12-11,unused,
+der Relaunch,"der, -es",Nomen,品牌焕新，重新推出,,,工作（年终大会词库）,2026-12-11,unused,
+der Markenbotschafter,"der, -",Nomen,品牌大使,,,工作（年终大会词库）,2026-12-11,unused,
+die Kampagne,"die, -n",Nomen,营销活动,,,工作（年终大会词库）,2026-12-11,unused,
+die Aktion,"die, -en",Nomen,促销活动，行动,,,工作（年终大会词库）,2026-12-11,unused,
+die Aktivierung,"die, -en",Nomen,营销激活（让顾客参与）,,,工作（年终大会词库）,2026-12-11,unused,
+die Bedürfniswelt,"die, -en",Nomen,按顾客需求划分的商品板块,,,工作（年终大会词库）,2026-12-11,unused,
+der Werbetermin,"der, -e",Nomen,促销档期,,,工作（年终大会词库）,2026-12-11,unused,
+"der Kunde / die Kundin, -nen","der, -n",Nomen,顾客，客户（n 变格：den Kunden）,,,工作（年终大会词库）,2026-12-11,unused,
+der Neukunde,"der, -n",Nomen,新客户,,,工作（年终大会词库）,2026-12-11,unused,
+das Kundenanliegen,"das, -",Nomen,顾客诉求,,,工作（年终大会词库）,2026-12-11,unused,
+der Omnichannel / omnikanal,der,Nomen,全渠道,,,工作（年终大会词库）,2026-12-11,unused,
+das Online-Geschäft (Sg.),das,Nomen,线上业务,,,工作（年终大会词库）,2026-12-11,unused,
+Click and Collect / E-Food,,Ausdruck,线上下单、门店自提 / 线上食品零售,,,工作（年终大会词库）,2026-12-11,unused,
+der Self-Checkout (SCO) / das Self-Scanning,der,Nomen,自助收银 / 自助扫码,,,工作（年终大会词库）,2026-12-11,unused,
+die Kasse,"die, -n",Nomen,收银台,,,工作（年终大会词库）,2026-12-11,unused,
+das Filialkonzept,"das, -e",Nomen,门店概念，门店设计方案,,,工作（年终大会词库）,2026-12-11,unused,
+die Neueröffnung / der Bestand (Sg.),"die, -en",Nomen,新开门店 / 现有门店,,,工作（年终大会词库）,2026-12-11,unused,
+der Preisführer / die Preisführerschaft,"der, -",Nomen,价格领导者 / 价格领先地位,,,工作（年终大会词库）,2026-12-11,unused,
+die Kostenführerschaft (Sg.),die,Nomen,成本领先,,,工作（年终大会词库）,2026-12-11,unused,
+der Testsieger,"der, -",Nomen,测评冠军,,,工作（年终大会词库）,2026-12-11,unused,
+die Auszeichnung,"die, -en",Nomen,奖项，表彰,,,工作（年终大会词库）,2026-12-11,unused,
+ausgezeichnet werden,,Verb,获奖，受到表彰,,,工作（年终大会词库）,2026-12-11,unused,
+der Hauptsponsor / der Namenspartner,"der, -en",Nomen,主赞助商 / 冠名合作伙伴,,,工作（年终大会词库）,2026-12-11,unused,
+die Partnerschaft,"die, -en",Nomen,合作关系,,,工作（年终大会词库）,2026-12-11,unused,
+der Launch / launchen,"der, -es",Nomen,发布，推出,,,工作（年终大会词库）,2026-12-11,unused,
+die Talkability / die Shareability,die,Nomen,话题度 / 分享度（营销行话）,,,工作（年终大会词库）,2026-12-11,unused,
+der Mitarbeiterrabatt,"der, -e",Nomen,员工折扣,,,工作（年终大会词库）,2026-12-11,unused,
+die Ausbildung,"die, -en",Nomen,职业培训（德国双元制学徒）,,,工作（年终大会词库）,2026-12-11,unused,
+"der/die Auszubildende, kurz: Azubi","der/die, -s",Nomen,学徒，受训生,,,工作（年终大会词库）,2026-12-11,unused,
+die Weiterbildung,"die, -en",Nomen,进修，继续教育,,,工作（年终大会词库）,2026-12-11,unused,
+der Berufseinstieg (Sg.),der,Nomen,职业起步，入行,,,工作（年终大会词库）,2026-12-11,unused,
+der Nachwuchs (Sg.),der,Nomen,后备人才，新人,,,工作（年终大会词库）,2026-12-11,unused,
+das Talent,"das, -e",Nomen,人才,,,工作（年终大会词库）,2026-12-11,unused,
+der Top-Arbeitgeber / Top Employer,"der, -",Nomen,杰出雇主,,,工作（年终大会词库）,2026-12-11,unused,
+das Feedback,"das, -s",Nomen,反馈,,,工作（年终大会词库）,2026-12-11,unused,
+die Wertschätzung (Sg.),die,Nomen,赏识，尊重，认可,,,工作（年终大会词库）,2026-12-11,unused,
+die Teamleistung,"die, -en",Nomen,团队成绩,,,工作（年终大会词库）,2026-12-11,unused,
+das Gemeinschaftswerk,"das, -e",Nomen,共同成果,,,工作（年终大会词库）,2026-12-11,unused,
+"die Mannschaft / das Team, -s","die, -en",Nomen,团队（口语常说 Mannschaft）,,,工作（年终大会词库）,2026-12-11,unused,
+die Beteiligten (Pl.),die,Nomen,参与者,,,工作（年终大会词库）,2026-12-11,unused,
+mitwirken (an + D),,Ausdruck,参与，出力,,,工作（年终大会词库）,2026-12-11,unused,
+der/die Freiwillige,"der/die, -n",Nomen,志愿者,,,工作（年终大会词库）,2026-12-11,unused,
+die Entlastung (Sg.),die,Nomen,减轻负担,,,工作（年终大会词库）,2026-12-11,unused,
+die Unternehmenskultur (Sg.),die,Nomen,企业文化,,,工作（年终大会词库）,2026-12-11,unused,
+die Hingabe (Sg.),die,Nomen,投入，奉献,,,工作（年终大会词库）,2026-12-11,unused,
+befähigen,,Verb,使有能力，赋能,,,工作（年终大会词库）,2026-12-11,unused,
+die Arbeitsverhältnisse (Pl.),die,Nomen,工作条件，劳动关系,,,工作（年终大会词库）,2026-12-11,unused,
+der Arbeitskräftemangel (Sg.),der,Nomen,劳动力短缺,,,工作（年终大会词库）,2026-12-11,unused,
+etw. auf die Beine stellen,,Ausdruck,把……做起来，组织起来,,,工作（年终大会词库）,2026-12-11,unused,
+etw. an den Start bringen / an den Start gehen,,Ausdruck,推出，启动 / 上线,,,工作（年终大会词库）,2026-12-11,unused,
+etw. auf die Straße bringen,,Ausdruck,把……落地实施,,,工作（年终大会词库）,2026-12-11,unused,
+etw. vorantreiben,,Verb,推动,,,工作（年终大会词库）,2026-12-11,unused,
+Gas geben,,Verb,加速，全力以赴,,,工作（年终大会词库）,2026-12-11,unused,
+die Messlatte höher legen,die,Nomen,提高标准,,,工作（年终大会词库）,2026-12-11,unused,
+einen Meilenstein erreichen,,Ausdruck,达成里程碑,,,工作（年终大会词库）,2026-12-11,unused,
+zum Erfolg bringen,,Ausdruck,使成功,,,工作（年终大会词库）,2026-12-11,unused,
+Wellen schlagen,,Verb,引起轰动,,,工作（年终大会词库）,2026-12-11,unused,
+(voll) einschlagen,,Verb,大获成功,,,工作（年终大会词库）,2026-12-11,unused,
+weggehen wie warme Semmeln,,Ausdruck,卖得飞快,,,工作（年终大会词库）,2026-12-11,unused,
+sich auf etw. (A) auswirken,,Ausdruck,对……产生影响,,,工作（年终大会词库）,2026-12-11,unused,
+sich auszahlen / sich lohnen,,Ausdruck,得到回报 / 值得,,,工作（年终大会词库）,2026-12-11,unused,
+etw. Revue passieren lassen,,Ausdruck,回顾,,,工作（年终大会词库）,2026-12-11,unused,
+etw. ins Verhältnis setzen / einordnen,,Ausdruck,把……放到参照里看,,,工作（年终大会词库）,2026-12-11,unused,
+sich (D) etw. auf der Zunge zergehen lassen,,Ausdruck,细细品味（一个数字或一句话）,,,工作（年终大会词库）,2026-12-11,unused,
+den Kunden im Fokus haben,,Ausdruck,以顾客为焦点,,,工作（年终大会词库）,2026-12-11,unused,
+am Puls sein,,Ausdruck,把握脉搏，了解一线情况,,,工作（年终大会词库）,2026-12-11,unused,
+auf der Fläche,,Ausdruck,在门店一线（零售行话）,,,工作（年终大会词库）,2026-12-11,unused,
+auf Kosten (+ G),,Ausdruck,以……为代价,,,工作（年终大会词库）,2026-12-11,unused,
+(D) gerecht werden,,Ausdruck,满足……的要求，对……负责,,,工作（年终大会词库）,2026-12-11,unused,
+hinter etw. (D) stehen,,Ausdruck,支持……,,,工作（年终大会词库）,2026-12-11,unused,
+für etw. (A) stehen,,Ausdruck,代表……,,,工作（年终大会词库）,2026-12-11,unused,
+(j-m) Dank aussprechen,,Ausdruck,向某人表示感谢,,,工作（年终大会词库）,2026-12-11,unused,
+(einen) Applaus verdienen,,Ausdruck,值得掌声,,,工作（年终大会词库）,2026-12-11,unused,
+Hut ab! / Chapeau!,,Ausdruck,致敬，佩服,,,工作（年终大会词库）,2026-12-11,unused,
+durch die Bank,,Ausdruck,全部，一律,,,工作（年终大会词库）,2026-12-11,unused,
+nicht zu unterschätzen,,Ausdruck,不容小觑,,,工作（年终大会词库）,2026-12-11,unused,
+am Ende des Tages / im Endeffekt,,Ausdruck,归根结底,,,工作（年终大会词库）,2026-12-11,unused,
+last but not least,,Ausdruck,最后但同样重要,,,工作（年终大会词库）,2026-12-11,unused,
+more to come,,Ausdruck,后面还有更多,,,工作（年终大会词库）,2026-12-11,unused,
+kein Zufall sein,,Ausdruck,不是偶然,,,工作（年终大会词库）,2026-12-11,unused,
+ein Zeichen setzen,,Ausdruck,释放信号，表明态度,,,工作（年终大会词库）,2026-12-11,unused,
+geil,,Adjektiv / Adverb,超棒（很随意，小心使用）,,,工作（年终大会词库）,2026-12-11,unused,
+mega / krass / brutal,,Ausdruck,超级 / 太夸张了 / 非常（brutal 在口语里常是好意）,,,工作（年终大会词库）,2026-12-11,unused,
+Wahnsinn! / irre,,Ausdruck,太疯狂了！/ 疯狂的（都是夸奖）,,,工作（年终大会词库）,2026-12-11,unused,
+"der Knaller / der Kracher, -","der, -",Nomen,爆款，轰动事件,,,工作（年终大会词库）,2026-12-11,unused,
+ausflippen / ausrasten / abgehen,,Ausdruck,（因兴奋）疯了，嗨翻,,,工作（年终大会词库）,2026-12-11,unused,
+durch die Decke gehen,,Ausdruck,爆火，飙升,,,工作（年终大会词库）,2026-12-11,unused,
+viral gehen,,Verb,病毒式传播,,,工作（年终大会词库）,2026-12-11,unused,
+Bock haben (auf + A),,Ausdruck,想要，有兴致,,,工作（年终大会词库）,2026-12-11,unused,
+etw. toppen,,Verb,超过，更胜一筹,,,工作（年终大会词库）,2026-12-11,unused,
+steil gehen,,Verb,超火；（人）嗨起来,,,工作（年终大会词库）,2026-12-11,unused,
+das Sommerloch (Sg.),das,Nomen,夏季淡季,,,工作（年终大会词库）,2026-12-11,unused,
+das Handzeichen,"das, -",Nomen,举手示意,,,工作（年终大会词库）,2026-12-11,unused,
+die La-Ola-Welle,"die, -n",Nomen,人浪,,,工作（年终大会词库）,2026-12-11,unused,
+der Mic-Drop-Moment,der,Nomen,“扔麦”时刻，完美收场,,,工作（年终大会词库）,2026-12-11,unused,
+Kein Druck!,,Ausdruck,没压力哦！（反话，其实很有压力）,,,工作（年终大会词库）,2026-12-11,unused,
+Spaß beiseite,,Ausdruck,玩笑归玩笑,,,工作（年终大会词库）,2026-12-11,unused,
+eine offene Rechnung haben,,Ausdruck,还有笔账没算,,,工作（年终大会词库）,2026-12-11,unused,
+Drück mir die Daumen!,,Ausdruck,祈祷我好运吧！（课本第 120 页也有）,,,工作（年终大会词库）,2026-12-11,unused,
