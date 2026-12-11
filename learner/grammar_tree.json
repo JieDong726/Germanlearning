@@ -1,0 +1,680 @@
+{
+ "branches": [
+  "1 动词与时态",
+  "2 名词与冠词",
+  "3 代词",
+  "4 形容词",
+  "5 介词",
+  "6 句子结构",
+  "7 构词"
+ ],
+ "nodes": [
+  {
+   "id": "praesens",
+   "branch": 1,
+   "level": "A1",
+   "zh": "现在时变位（含不规则）、主谓一致",
+   "de": "Präsens",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "modalverben",
+   "branch": 1,
+   "level": "A1",
+   "zh": "情态动词",
+   "de": "Modalverben",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "trennbar",
+   "branch": 1,
+   "level": "A1",
+   "zh": "可分 / 不可分动词",
+   "de": "trennbare Verben",
+   "videos": [],
+   "pages": [
+    "B1_Trennbare_Verben_Beruf.html"
+   ]
+  },
+  {
+   "id": "imperativ",
+   "branch": 1,
+   "level": "A1",
+   "zh": "命令式",
+   "de": "Imperativ",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "perfekt",
+   "branch": 1,
+   "level": "A2",
+   "zh": "完成时（haben / sein）",
+   "de": "Perfekt",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "praet-sein-modal",
+   "branch": 1,
+   "level": "A2",
+   "zh": "sein / haben / 情态动词的过去时",
+   "de": "Präteritum: sein, haben, Modalverben",
+   "videos": [
+    "22"
+   ],
+   "pages": [
+    "B1.1 grammer KonjunktivII_Modalverben_Praeteritum.html"
+   ]
+  },
+  {
+   "id": "reflexiv",
+   "branch": 1,
+   "level": "A2",
+   "zh": "反身动词",
+   "de": "reflexive Verben",
+   "videos": [
+    "02",
+    "20"
+   ],
+   "pages": [
+    "B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html"
+   ]
+  },
+  {
+   "id": "wuerde-hoeflich",
+   "branch": 1,
+   "level": "A2",
+   "zh": "würde / hätte / wäre / könnte 礼貌说法",
+   "de": "höfliche Bitten mit Konjunktiv II",
+   "videos": [
+    "07"
+   ],
+   "pages": []
+  },
+  {
+   "id": "praeteritum",
+   "branch": 1,
+   "level": "B1",
+   "zh": "过去时 Präteritum",
+   "de": "Präteritum",
+   "videos": [
+    "04"
+   ],
+   "pages": [
+    "B1_Praeteritum_Beruf_Training.html"
+   ]
+  },
+  {
+   "id": "plusquamperfekt",
+   "branch": 1,
+   "level": "B1",
+   "zh": "过去完成时",
+   "de": "Plusquamperfekt",
+   "videos": [
+    "21"
+   ],
+   "pages": []
+  },
+  {
+   "id": "futur1",
+   "branch": 1,
+   "level": "B1",
+   "zh": "将来时 Futur I",
+   "de": "Futur I",
+   "videos": [],
+   "pages": [
+    "B1.1. Grammer future 1 and Adverbs of Frequency.html"
+   ]
+  },
+  {
+   "id": "passiv-praesens",
+   "branch": 1,
+   "level": "B1",
+   "zh": "被动态现在时",
+   "de": "Passiv Präsens",
+   "videos": [
+    "03"
+   ],
+   "pages": []
+  },
+  {
+   "id": "passiv-tempora",
+   "branch": 1,
+   "level": "B1",
+   "zh": "被动态过去时 / 完成时 / 状态被动",
+   "de": "Passiv: Präteritum, Perfekt, Zustandspassiv",
+   "videos": [
+    "32"
+   ],
+   "pages": []
+  },
+  {
+   "id": "passiv-modal",
+   "branch": 1,
+   "level": "B1",
+   "zh": "带情态动词的被动态",
+   "de": "Passiv mit Modalverb",
+   "videos": [
+    "28"
+   ],
+   "pages": []
+  },
+  {
+   "id": "konjunktiv2",
+   "branch": 1,
+   "level": "B1",
+   "zh": "第二虚拟式现在时：愿望、建议、假设",
+   "de": "Konjunktiv II Gegenwart",
+   "videos": [
+    "10"
+   ],
+   "pages": [
+    "B1_KonjunktivII_Beruf_Training.html",
+    "B1.1 grammer KonjunktivII_Modalverben_Praeteritum.html"
+   ]
+  },
+  {
+   "id": "konjunktiv2-verg",
+   "branch": 1,
+   "level": "B1",
+   "zh": "第二虚拟式过去时",
+   "de": "Konjunktiv II Vergangenheit",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "lassen",
+   "branch": 1,
+   "level": "B1",
+   "zh": "lassen + 不定式",
+   "de": "lassen",
+   "videos": [
+    "20"
+   ],
+   "pages": [
+    "B1_Lassen_Konsekutivsatz_Beruf.html"
+   ]
+  },
+  {
+   "id": "brauchen-zu",
+   "branch": 1,
+   "level": "B1",
+   "zh": "nicht brauchen … zu",
+   "de": "brauchen … zu",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "praepverb",
+   "branch": 1,
+   "level": "B1",
+   "zh": "介词动词体系（sich freuen auf …）",
+   "de": "Verben mit Präpositionen",
+   "videos": [
+    "18"
+   ],
+   "pages": [
+    "B1_Pronomen_Pronominaladverbien_Beruf.html"
+   ]
+  },
+  {
+   "id": "genus-plural",
+   "branch": 2,
+   "level": "A1",
+   "zh": "名词的性与复数",
+   "de": "Genus und Plural",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "nom-akk-artikel",
+   "branch": 2,
+   "level": "A1",
+   "zh": "第一 / 四格冠词",
+   "de": "Artikel im Nominativ und Akkusativ",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "negation",
+   "branch": 2,
+   "level": "A1",
+   "zh": "kein / nicht 否定",
+   "de": "Negation",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "dativ",
+   "branch": 2,
+   "level": "A2",
+   "zh": "第三格（冠词、名词词尾）",
+   "de": "Dativ",
+   "videos": [],
+   "pages": [
+    "B1_Dativ_Beruf_Training.html"
+   ]
+  },
+  {
+   "id": "genitiv",
+   "branch": 2,
+   "level": "B1",
+   "zh": "第二格",
+   "de": "Genitiv",
+   "videos": [],
+   "pages": [
+    "B1.1. Grammer.Genitive.html"
+   ]
+  },
+  {
+   "id": "n-deklination",
+   "branch": 2,
+   "level": "B1",
+   "zh": "n-变格（der Kollege → den Kollegen）",
+   "de": "n-Deklination",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "personalpron",
+   "branch": 3,
+   "level": "A1",
+   "zh": "人称代词（一 / 四格）",
+   "de": "Personalpronomen Nom./Akk.",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "possessiv",
+   "branch": 3,
+   "level": "A1",
+   "zh": "物主代词",
+   "de": "Possessivartikel",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "personalpron-dat",
+   "branch": 3,
+   "level": "A2",
+   "zh": "人称代词第三格",
+   "de": "Personalpronomen Dativ",
+   "videos": [],
+   "pages": [
+    "B1_Pronomen_Pronominaladverbien_Beruf.html"
+   ]
+  },
+  {
+   "id": "reflexivpron",
+   "branch": 3,
+   "level": "A2",
+   "zh": "反身代词（四格 / 三格）",
+   "de": "Reflexivpronomen Akk./Dat.",
+   "videos": [
+    "20"
+   ],
+   "pages": [
+    "B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html"
+   ]
+  },
+  {
+   "id": "indefinit",
+   "branch": 3,
+   "level": "A2",
+   "zh": "man / jemand / niemand / etwas / nichts",
+   "de": "Indefinitpronomen",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "da-wo-woerter",
+   "branch": 3,
+   "level": "B1",
+   "zh": "da(r)- / wo(r)- 与「介词 + 人称代词」",
+   "de": "Pronominaladverbien",
+   "videos": [
+    "18"
+   ],
+   "pages": [
+    "B1_Pronomen_Pronominaladverbien_Beruf.html"
+   ]
+  },
+  {
+   "id": "relativpron",
+   "branch": 3,
+   "level": "B1",
+   "zh": "关系代词（含带介词、derjenige, der）",
+   "de": "Relativpronomen",
+   "videos": [
+    "01",
+    "23"
+   ],
+   "pages": [
+    "B1_Relativsaetze_Beruf_Training.html"
+   ]
+  },
+  {
+   "id": "adj-praedikativ",
+   "branch": 4,
+   "level": "A1",
+   "zh": "形容词作表语（Das ist gut.）",
+   "de": "prädikative Adjektive",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "adj-deklination",
+   "branch": 4,
+   "level": "A2",
+   "zh": "形容词变格（定冠词 / 不定冠词 / 无冠词）",
+   "de": "Adjektivdeklination",
+   "videos": [
+    "08",
+    "19"
+   ],
+   "pages": []
+  },
+  {
+   "id": "komparativ",
+   "branch": 4,
+   "level": "A2",
+   "zh": "比较级和最高级",
+   "de": "Komparativ und Superlativ",
+   "videos": [
+    "15"
+   ],
+   "pages": []
+  },
+  {
+   "id": "vergleich",
+   "branch": 4,
+   "level": "B1",
+   "zh": "als / wie / genauso … wie",
+   "de": "Vergleichssätze",
+   "videos": [
+    "27"
+   ],
+   "pages": []
+  },
+  {
+   "id": "partizip-adj",
+   "branch": 4,
+   "level": "B1",
+   "zh": "分词作形容词（interessant / interessiert）",
+   "de": "Partizipien als Adjektive",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "adj-nominal",
+   "branch": 4,
+   "level": "B1",
+   "zh": "名词化形容词（der Angestellte）",
+   "de": "substantivierte Adjektive",
+   "videos": [],
+   "pages": [
+    "B1_Substantivierte_Adjektive_Beruf_Sprechen.html"
+   ]
+  },
+  {
+   "id": "praep-zeit",
+   "branch": 5,
+   "level": "A1",
+   "zh": "时间介词 am / um / im / von … bis",
+   "de": "temporale Präpositionen",
+   "videos": [
+    "29"
+   ],
+   "pages": []
+  },
+  {
+   "id": "praep-ort",
+   "branch": 5,
+   "level": "A1",
+   "zh": "地点介词 in / aus / nach / zu / bei",
+   "de": "lokale Präpositionen",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "praep-akk-dat",
+   "branch": 5,
+   "level": "A2",
+   "zh": "四格介词和三格介词",
+   "de": "Präpositionen mit Akk. / Dat.",
+   "videos": [
+    "05"
+   ],
+   "pages": []
+  },
+  {
+   "id": "wechselpraep",
+   "branch": 5,
+   "level": "A2",
+   "zh": "双向介词（stellen / stehen）",
+   "de": "Wechselpräpositionen",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "praep-genitiv",
+   "branch": 5,
+   "level": "B1",
+   "zh": "二格介词（wegen / trotz / während / innerhalb）",
+   "de": "Präpositionen mit Genitiv",
+   "videos": [
+    "17",
+    "24"
+   ],
+   "pages": [
+    "B1.1. Grammer.Genitive.html"
+   ]
+  },
+  {
+   "id": "v2-inversion",
+   "branch": 6,
+   "level": "A1",
+   "zh": "主句动词第二位与倒装",
+   "de": "Verbzweitstellung",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "fragen",
+   "branch": 6,
+   "level": "A1",
+   "zh": "W- 问句和是非问句",
+   "de": "W-Fragen und Ja/Nein-Fragen",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "konj-hauptsatz",
+   "branch": 6,
+   "level": "A2",
+   "zh": "并列连词 und / aber / oder / denn / sondern",
+   "de": "Konjunktionen (Position 0)",
+   "videos": [],
+   "pages": [
+    "B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html"
+   ]
+  },
+  {
+   "id": "nebensatz",
+   "branch": 6,
+   "level": "A2",
+   "zh": "从句语序：dass / weil / wenn / ob，动词放句末",
+   "de": "Nebensatz: Verb am Ende",
+   "videos": [
+    "30"
+   ],
+   "pages": [
+    "B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html"
+   ]
+  },
+  {
+   "id": "mittelfeld-nicht",
+   "branch": 6,
+   "level": "A2",
+   "zh": "句中词序和 nicht 的位置",
+   "de": "Satzmitte und Position von nicht",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "temporalsatz",
+   "branch": 6,
+   "level": "B1",
+   "zh": "时间从句 als / wenn / während / bevor / nachdem / seit / bis / sobald",
+   "de": "Temporalsätze",
+   "videos": [
+    "06",
+    "11",
+    "21"
+   ],
+   "pages": []
+  },
+  {
+   "id": "kausal-konsekutiv",
+   "branch": 6,
+   "level": "B1",
+   "zh": "原因和结果：weil / da / denn / deshalb / darum / sodass",
+   "de": "kausale und konsekutive Verbindungen",
+   "videos": [
+    "13"
+   ],
+   "pages": [
+    "B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html",
+    "B1_Lassen_Konsekutivsatz_Beruf.html"
+   ]
+  },
+  {
+   "id": "konzessiv",
+   "branch": 6,
+   "level": "B1",
+   "zh": "obwohl / trotzdem / trotz",
+   "de": "konzessive Verbindungen",
+   "videos": [
+    "24"
+   ],
+   "pages": [
+    "B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html"
+   ]
+  },
+  {
+   "id": "um-zu-damit",
+   "branch": 6,
+   "level": "B1",
+   "zh": "um … zu / damit",
+   "de": "Finalsätze",
+   "videos": [
+    "09"
+   ],
+   "pages": [
+    "B1_Um_Zu_Damit_Wozu_Beruf.html"
+   ]
+  },
+  {
+   "id": "dass-oder-zu",
+   "branch": 6,
+   "level": "B1",
+   "zh": "dass 从句还是 zu 不定式",
+   "de": "dass-Satz oder Infinitiv mit zu",
+   "videos": [
+    "16",
+    "30"
+   ],
+   "pages": []
+  },
+  {
+   "id": "indirekte-frage",
+   "branch": 6,
+   "level": "B1",
+   "zh": "间接疑问句",
+   "de": "indirekte Fragen",
+   "videos": [
+    "14"
+   ],
+   "pages": []
+  },
+  {
+   "id": "relativsatz",
+   "branch": 6,
+   "level": "B1",
+   "zh": "关系从句",
+   "de": "Relativsätze",
+   "videos": [
+    "01",
+    "23"
+   ],
+   "pages": [
+    "B1_Relativsaetze_Beruf_Training.html"
+   ]
+  },
+  {
+   "id": "doppelkonj",
+   "branch": 6,
+   "level": "B1",
+   "zh": "双部分连词 sowohl … als auch / weder … noch …",
+   "de": "zweiteilige Konjunktionen",
+   "videos": [
+    "12"
+   ],
+   "pages": []
+  },
+  {
+   "id": "je-desto",
+   "branch": 6,
+   "level": "B1",
+   "zh": "je … desto / umso",
+   "de": "je … desto",
+   "videos": [
+    "35"
+   ],
+   "pages": []
+  },
+  {
+   "id": "indem-ohne-statt",
+   "branch": 6,
+   "level": "B1",
+   "zh": "indem / ohne … zu / statt … zu",
+   "de": "indem, ohne … zu, statt … zu",
+   "videos": [],
+   "pages": []
+  },
+  {
+   "id": "nomen-suffix",
+   "branch": 7,
+   "level": "A2",
+   "zh": "名词后缀 -ung / -heit / -keit / -schaft",
+   "de": "Nomen mit Suffix",
+   "videos": [
+    "31"
+   ],
+   "pages": []
+  },
+  {
+   "id": "adj-affix",
+   "branch": 7,
+   "level": "A2",
+   "zh": "un- / -lich / -bar / -los",
+   "de": "Adjektive mit Präfix und Suffix",
+   "videos": [
+    "31"
+   ],
+   "pages": []
+  },
+  {
+   "id": "komposita",
+   "branch": 7,
+   "level": "B1",
+   "zh": "复合词和连接 s",
+   "de": "Komposita",
+   "videos": [],
+   "pages": []
+  }
+ ]
+}
