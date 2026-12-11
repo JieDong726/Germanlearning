@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<title>德语情景视频</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+/* Layout: one centered column — header, progress, episode list */
+:root {
+  --bg: #f4f2ee; --fg: #23212a; --muted: #6e6a76; --card: #ffffff; --line: #e3dfd8;
+  --gold: #e9a92c; --gold-ink: #9a6400; --blue: #2f6fc6; --chip: #efe9dd;
+  --font: "Inter", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #17161c; --fg: #f1eee8; --muted: #a29dab; --card: #211f28; --line: #33303b;
+  --gold: #f2b53a; --gold-ink: #f2b53a; --blue: #8fb8f5; --chip: #2c2933; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #17161c; --fg: #f1eee8; --muted: #a29dab; --card: #211f28; --line: #33303b;
+  --gold: #f2b53a; --gold-ink: #f2b53a; --blue: #8fb8f5; --chip: #2c2933; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--font); }
+.wrap { max-width: 720px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 48px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-ink); font-weight: 700; }
+h1 { font-size: 30px; margin: 6px 0 6px; text-wrap: balance; }
+.lead { color: var(--muted); font-size: 15px; line-height: 1.6; max-width: 60ch; margin: 0; }
+.progress { margin-top: 18px; display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bar { flex: 1; height: 8px; background: var(--chip); border-radius: 4px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--gold); }
+.list { margin-top: 22px; display: flex; flex-direction: column; gap: 8px; }
+.ep { display: grid; grid-template-columns: 44px 1fr auto; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.ep .n { font-weight: 800; font-size: 18px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ep.done .n { color: var(--gold-ink); }
+.ep .t { min-width: 0; }
+.ep .t b { display: block; font-size: 16px; }
+.ep .t span { font-size: 13px; color: var(--muted); }
+.ep a.play { background: var(--gold); color: #2a1c00; text-decoration: none; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 7px 14px; white-space: nowrap; }
+.ep a.play:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.ep .soon { font-size: 12px; color: var(--muted); background: var(--chip); border-radius: 999px; padding: 5px 10px; white-space: nowrap; }
+.foot { margin-top: 26px; font-size: 13px; color: var(--muted); line-height: 1.6; }
+</style>
+<div class="wrap">
+  <div class="eyebrow">B1–B2 · 职场德语</div>
+  <h1>德语情景视频</h1>
+  <p class="lead">陈芸在科隆 LumaTec 公司工作的一年。每集 20 个词、一个 B1 语法点：单词卡 → 情景对话 → 语法 → 再听一遍。每天早上更新一集；新学的词会陆续加进来。</p>
+  <div class="progress"><div class="bar"><i id="bar"></i></div><span id="count"></span></div>
+  <div class="list" id="list"></div>
+  <p class="foot">词汇来自 Quizlet 单词集；语法章节会链接到 Germanlearning 仓库里对应的练习册。</p>
+</div>
+<script>
+// EPISODES: url is filled in when an episode is published
+const EPISODES = [
+  {n:"01", t:"第一天上班", g:"关系从句", url:"ep01.html"},
+  {n:"02", t:"我的职责范围", g:"反身动词", url:"ep02.html"},
+  {n:"03", t:"LumaTec 是一家什么公司", g:"被动态 现在时", url:"ep03.html"},
+  {n:"04", t:"公司百年历史", g:"过去时 Präteritum", url:"ep04.html"},
+  {n:"05", t:"季度汇报：业绩数字", g:"数字相关介词 + steigen / sinken", url:"ep05.html"},
+  {n:"06", t:"午休 Small Talk", g:"时间从句 als / wenn / bevor", url:"ep06.html"},
+  {n:"07", t:"邀请、取消与改期", g:"第二虚拟式：礼貌请求", url:"ep07.html"},
+  {n:"08", t:"新产品线", g:"形容词变格①（弱变化）", url:"ep08.html"},
+  {n:"09", t:"说明书：怎么操作设备", g:"um … zu / damit", url:"ep09.html"},
+  {n:"10", t:"展会筹备：提建议与反对", g:"第二虚拟式：提建议", url:"ep10.html"},
+  {n:"11", t:"客户投诉电话", g:"sobald / nachdem", url:"ep11.html"},
+  {n:"12", t:"留住客户", g:"双部分连词", url:"ep12.html"},
+  {n:"13", t:"广告怎么打动人", g:"因果连接词", url:"ep13.html"},
+  {n:"14", t:"媒体与社交网络营销", g:"间接疑问句", url:"ep14.html"},
+  {n:"15", t:"客户画像与目标群体", g:"比较级 / 最高级", url:"ep15.html"},
+  {n:"16", t:"SMART 项目目标", g:"zu 不定式", url:"ep16.html"},
+  {n:"17", t:"项目进度汇报", g:"二格介词", url:"ep17.html"},
+  {n:"18", t:"准备求职材料", g:"带介词的动词 + wo(r)- / da(r)-", url:"ep18.html"},
+  {n:"19", t:"面试", g:"形容词变格②（混合变化）", url:"ep19.html"},
+  {n:"20", t:"倒霉的一天：搞错与道歉", g:"lassen + 不定式 · 三格反身代词", url:"ep20.html"},
+  {n:"21", t:"运动员的故事", g:"过去完成时 + nachdem", url:"ep21.html"},
+  {n:"22", t:"同学会", g:"情态动词过去时", url:"ep22.html"},
+  {n:"23", t:"番茄失窃案", g:"带介词的关系从句 + derjenige, der", url:"ep23.html"},
+  {n:"24", t:"智能办公试点", g:"obwohl / trotzdem / trotz", url:"ep24.html"},
+  {n:"25", t:"度假与梦想", g:"第二虚拟式：非现实愿望"},
+  {n:"26", t:"远程办公与数字游民", g:"分词作形容词"},
+  {n:"27", t:"环保大比拼：Öko-Duell", g:"比较助词 als / wie / genauso … wie", url:"ep27.html"},
+  {n:"28", t:"节能周：电费账单", g:"带情态动词的被动态", url:"ep28.html"},
+  {n:"29", t:"新合作：约个时间", g:"时间介词 am / um / im / auf / bis", url:"ep29.html"},
+  {n:"30", t:"精读：联系新客户", g:"长句拆解：从句与 zu 不定式", url:"ep30.html"},
+  {n:"31", t:"破冰：认错人了", g:"构词：un- / -lich / -schaft", url:"ep31.html"},
+  {n:"32", t:"电脑被锁了！", g:"被动态：过去时 · 完成时 · 状态", url:"ep32.html"},
+  {n:"36", t:"公司搬家", g:"双向介词 + stellen/stehen · legen/liegen"},
+  {n:"37", t:"第一次正式汇报", g:"zwar … aber"},
+  {n:"33", t:"复习①：一年后的新同事", g:"Präteritum / Perfekt 复习"},
+  {n:"34", t:"复习②：陈芸的 B1 考试", g:"B1 重点句型串讲"},
+  {n:"35", t:"网店开张", g:"je …, desto / umso", url:"ep35.html"},
+];
+const list = document.getElementById('list');
+let done = 0;
+for (const e of EPISODES) {
+  const row = document.createElement('div');
+  row.className = 'ep' + (e.url ? ' done' : '');
+  const n = document.createElement('div'); n.className = 'n'; n.textContent = e.n;
+  const t = document.createElement('div'); t.className = 't';
+  const b = document.createElement('b'); b.textContent = e.t;
+  const s = document.createElement('span'); s.textContent = '语法：' + e.g;
+  t.append(b, s);
+  let r;
+  if (e.url) { r = document.createElement('a'); r.className = 'play'; r.href = e.url; r.target = '_blank'; r.rel = 'noopener noreferrer'; r.textContent = '观看'; done++; }
+  else { r = document.createElement('span'); r.className = 'soon'; r.textContent = '待更新'; }
+  row.append(n, t, r);
+  list.append(row);
+}
+document.getElementById('count').textContent = done + ' / ' + EPISODES.length + ' 集';
+document.getElementById('bar').style.width = (done / EPISODES.length * 100) + '%';
+</script>
+
+</html>
