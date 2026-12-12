@@ -250,5 +250,46 @@
   "rule": "du：去掉 du 和 -st：du korrigierst → Korrigiere! / du sprichst → Sprich!；ihr：Korrigiert!；Sie：Korrigieren Sie!",
   "ex": "Bitte korrigiere meine Aussprache!",
   "node": "imperativ"
+ },
+ "perfekt-hilfsverb": {
+  "zh": "完成时：haben 还是 sein",
+  "cat": "语法",
+  "rule": "sein：位置移动或状态变化（gehen, umziehen, einziehen, passieren, werden, folgen, bleiben）；其余大多用 haben（leben, kündigen, bekommen, arbeiten）。",
+  "ex": "In meinem Leben ist so viel passiert. Meine Stelle habe ich gekündigt.",
+  "node": "perfekt"
+ },
+ "partizip-form": {
+  "zh": "第二分词的形式",
+  "cat": "语法",
+  "rule": "规则 ge-…-t（gelebt）；不规则 ge-…-en（begonnen, gestanden）；-ieren 和 be-/er-/ver-/ent- 不加 ge-（passiert, bekommen, erhalten）；可分动词 ge 在中间（umgezogen, abgeschlossen）。",
+  "ex": "Ich habe das Geld erhalten und bin umgezogen.",
+  "node": "perfekt"
+ },
+ "praeteritum-form": {
+  "zh": "过去式的形式",
+  "cat": "语法",
+  "rule": "规则：词干 + -te（arbeitete）；不规则要背（begann, flog, traf, schloss … ab, stand, erhielt, gab）；er/sie/es 没有词尾；可分前缀放句末。",
+  "ex": "Sie begann ein Studium und flog dann nach Australien.",
+  "node": "praeteritum"
+ },
+ "dativ-akkusativ": {
+  "zh": "两个宾语：人用第三格、物用第四格",
+  "cat": "语法",
+  "rule": "jemandem (Dat.) etwas (Akk.) anbieten / geben / zeigen / schenken：人在前用第三格，物用第四格。",
+  "ex": "Er bot ihr einen interessanten Job an.",
+  "node": "dativ"
+ },
+ "recht-richtig": {
+  "zh": "recht haben 还是 richtig sein",
+  "cat": "词汇",
+  "rule": "说人对：Du hast recht.；说答案、句子对：Das ist richtig. / A und B sind richtig.",
+  "ex": "Ich glaube, du hast recht – Antwort B ist richtig."
+ },
+ "adj-praedikativ": {
+  "zh": "sein 后的形容词不变",
+  "cat": "语法",
+  "rule": "形容词放在 sein / werden / bleiben 后面时没有词尾，也不用比较级 -er：Die Aussage ist richtig.",
+  "ex": "Zwei Aussagen können richtig sein.",
+  "node": "adj-praedikativ"
  }
 }

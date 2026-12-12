@@ -125,54 +125,6 @@
     "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html"
    },
    {
-    "tag": "nebensatz-verbende",
-    "zh": "从句里变位动词放句末",
-    "n": 3,
-    "status": "薄弱",
-    "rule": "dass / wenn / weil 从句：变位动词放最后；完成时 hat/ist 在分词之后；情态动词在不定式之后。",
-    "mistakes": [
-     {
-      "wrong": "wenn meine Chefin daran teilnehmend",
-      "right": "wenn meine Chefin daran teilnimmt"
-     },
-     {
-      "wrong": "dass ich gut Deutsch sprechen.",
-      "right": "dass ich gut Deutsch sprechen kann."
-     },
-     {
-      "wrong": "dass meine Katze hat zu viel gegessen",
-      "right": "dass meine Katze zu viel gefressen hat"
-     }
-    ],
-    "example": "…, dass das Paket gestern angekommen ist. / …, dass ich gut Deutsch sprechen kann.",
-    "node": "从句语序：dass / weil / wenn / ob，动词放句末",
-    "lecture": null
-   },
-   {
-    "tag": "modalverb-infinitiv",
-    "zh": "情态动词 + 不定式（不加 zu）",
-    "n": 3,
-    "status": "薄弱",
-    "rule": "können / müssen / sollen / wollen / dürfen / möchten：第二位变位，另一个动词用原形放句末，不加 zu，不用分词；可分动词在句末合写（aussehen, vorbereiten）。",
-    "mistakes": [
-     {
-      "wrong": "Wir können die Sätze lesen und verstanden.",
-      "right": "Wir können die Sätze lesen und verstehen."
-     },
-     {
-      "wrong": "Der Bewerber s sieht optimistisch aus.",
-      "right": "Der Bewerber soll optimistisch aussehen."
-     },
-     {
-      "wrong": "Man soll immer mit anderen oder alles vorzubereiten.",
-      "right": "Man soll sich mit anderen vorbereiten."
-     }
-    ],
-    "example": "Der Bewerber soll sich gut vorbereiten und freundlich wirken.",
-    "node": "情态动词",
-    "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html"
-   },
-   {
     "tag": "da-wort-sache",
     "zh": "事物用 da(r)+介词",
     "n": 2,
@@ -233,23 +185,55 @@
     "lecture": null
    },
    {
-    "tag": "artikel",
-    "zh": "别漏冠词",
+    "tag": "adjektivendung",
+    "zh": "形容词词尾（无冠词）",
     "n": 2,
     "status": "薄弱",
-    "rule": "可数名词单数前通常要冠词：das letzte Sommerfest。",
+    "rule": "没有冠词时形容词带出名词的性：nächstes Jahr (das)、schöne Kleidung (die)、guter Kaffee (der)。",
     "mistakes": [
      {
-      "wrong": "dass letzte Sommerfest",
-      "right": "dass das letzte Sommerfest"
+      "wrong": "nächste Jahr",
+      "right": "nächstes Jahr"
      },
      {
-      "wrong": "als Assistant in anderen Unternehmen",
-      "right": "als Assistent in einem anderen Unternehmen"
+      "wrong": "schönes Kleidung",
+      "right": "schöne Kleidung"
      }
     ],
-    "example": "Das letzte Sommerfest war lustig.",
-    "node": "第一 / 四格冠词",
+    "example": "Nächstes Jahr kaufe ich mir schöne Kleidung.",
+    "node": "形容词变格（定冠词 / 不定冠词 / 无冠词）",
+    "lecture": null
+   },
+   {
+    "tag": "zahl-schreiben",
+    "zh": "数字拼写",
+    "n": 1,
+    "status": "薄弱",
+    "rule": "neun（9）结尾有 n；neu = 新的。",
+    "mistakes": [
+     {
+      "wrong": "neu B",
+      "right": "neun B"
+     }
+    ],
+    "example": "Klasse neun b",
+    "node": "",
+    "lecture": null
+   },
+   {
+    "tag": "komparativ",
+    "zh": "比较级",
+    "n": 1,
+    "status": "薄弱",
+    "rule": "请别人放慢/大声：langsamer, lauter, deutlicher。",
+    "mistakes": [
+     {
+      "wrong": "ein bisschen langsam sprechen",
+      "right": "ein bisschen langsamer sprechen"
+     }
+    ],
+    "example": "Könnten Sie bitte etwas langsamer sprechen?",
+    "node": "比较级和最高级",
     "lecture": null
    }
   ],
@@ -282,127 +266,127 @@
     "why": "你忘过的词（2026-12-11）"
    },
    {
-    "word": "aufschreiben",
-    "article_plural": "schrieb auf, hat aufgeschrieben",
-    "pos": "Verb",
-    "chinese": "写下来，记下来",
+    "word": "der Wettkampf",
+    "article_plural": "der, ¨-e",
+    "pos": "Nomen",
+    "chinese": "比赛",
     "example_de": "",
     "example_zh": "",
     "why": "错题集里的词"
    },
    {
-    "word": "einen guten Eindruck machen",
+    "word": "neben ihrem Beruf",
+    "article_plural": "neben + Dat.",
+    "pos": "Ausdruck",
+    "chinese": "在工作之外",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "trotz ihres Unfalls",
+    "article_plural": "trotz + Gen.",
+    "pos": "Ausdruck",
+    "chinese": "尽管出了事故",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "einziehen",
+    "article_plural": "zog ein, ist eingezogen",
+    "pos": "Verb",
+    "chinese": "搬进去",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "kündigen",
+    "article_plural": "kündigte, hat gekündigt",
+    "pos": "Verb",
+    "chinese": "辞职、解约",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "selbstständig",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "独立的",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "so … wie möglich",
     "article_plural": "",
     "pos": "Ausdruck",
-    "chinese": "留下好印象",
+    "chinese": "尽可能……",
     "example_de": "",
     "example_zh": "",
     "why": "错题集里的词"
    },
    {
-    "word": "die Angst",
+    "word": "erhalten",
+    "article_plural": "erhält, erhielt, hat erhalten",
+    "pos": "Verb",
+    "chinese": "获得",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Nachwuchsschauspielerin",
+    "article_plural": "die, -nen",
+    "pos": "Nomen",
+    "chinese": "新人女演员",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die weibliche Hauptrolle",
+    "article_plural": "die, -n",
+    "pos": "Nomen",
+    "chinese": "女主角",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "berühmt",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "出名的",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "folgen",
+    "article_plural": "folgte, ist gefolgt",
+    "pos": "Verb",
+    "chinese": "跟随、接着出现（+ Dat.）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Auskunft",
     "article_plural": "die, ¨-e",
     "pos": "Nomen",
-    "chinese": "害怕，恐惧；Angst haben vor + Dat.",
+    "chinese": "信息、答复",
     "example_de": "",
     "example_zh": "",
     "why": "错题集里的词"
    },
    {
-    "word": "heilen",
-    "article_plural": "heilte, hat geheilt",
-    "pos": "Verb",
-    "chinese": "治愈（ei 读 ai）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "medizinisch",
+    "word": "keine Auskunft geben",
     "article_plural": "",
-    "pos": "Adjektiv",
-    "chinese": "医疗的，医学的（≠ die Medien 媒体）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "die Tätigkeit",
-    "article_plural": "die, -en",
-    "pos": "Nomen",
-    "chinese": "活动，工作任务（重音在前）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "widersprechen",
-    "article_plural": "widerspricht, widersprach, hat widersprochen",
-    "pos": "Verb",
-    "chinese": "反驳（+ Dat.）；≠ noch einmal sagen",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "die Aussprache",
-    "article_plural": "die, ohne Pl.",
-    "pos": "Nomen",
-    "chinese": "发音",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "die Ernährung",
-    "article_plural": "die, ohne Pl.",
-    "pos": "Nomen",
-    "chinese": "饮食，营养（≠ die Erklärung 解释）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "sich ernähren",
-    "article_plural": "ernährte, hat ernährt",
-    "pos": "Verb",
-    "chinese": "饮食，以……为食",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "achten auf",
-    "article_plural": "+ Akk.",
-    "pos": "Verb",
-    "chinese": "注意，留意",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "bewusst",
-    "article_plural": "",
-    "pos": "Adjektiv",
-    "chinese": "有意识地，特意地",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "ausschließlich",
-    "article_plural": "",
-    "pos": "Adverb",
-    "chinese": "只，完全（= nur）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "usw.",
-    "article_plural": "",
-    "pos": "Abkürzung",
-    "chinese": "und so weiter，等等",
+    "pos": "Ausdruck",
+    "chinese": "不透露信息",
     "example_de": "",
     "example_zh": "",
     "why": "错题集里的词"
@@ -842,51 +826,6 @@
   ],
   "pronunciation": [
    {
-    "de": "Stil",
-    "how": "Schtiel",
-    "hint": "St 读 scht"
-   },
-   {
-    "de": "braucht",
-    "how": "ch 像「喝」的 h",
-    "hint": ""
-   },
-   {
-    "de": "heilen",
-    "how": "hai-len",
-    "hint": "ei 读 ai"
-   },
-   {
-    "de": "Konkurrenz",
-    "how": "Kon-kur-RENZ",
-    "hint": "重音在最后"
-   },
-   {
-    "de": "Pflegekraft",
-    "how": "pf 连读",
-    "hint": "p 和 f 一起发"
-   },
-   {
-    "de": "Strafen",
-    "how": "Schtra-fen",
-    "hint": "St 读 scht；不是 Staffeln"
-   },
-   {
-    "de": "Tätigkeiten",
-    "how": "TÄ-tig-kei-ten",
-    "hint": "重音在前"
-   },
-   {
-    "de": "medizinisch",
-    "how": "me-di-ZI-nisch",
-    "hint": "z 读 ts"
-   },
-   {
-    "de": "Disziplin",
-    "how": "Dis-zi-PLIN",
-    "hint": "不要读成英语"
-   },
-   {
     "de": "Technologie",
     "how": "Tech-no-lo-GIE",
     "hint": "重音在最后"
@@ -900,6 +839,51 @@
     "de": "vegetarisch / vegan",
     "how": "v 读 w",
     "hint": "we-ge-TA-risch, we-GAN"
+   },
+   {
+    "de": "D / E（字母）",
+    "how": "De / Eh",
+    "hint": "不要读成英语 Dee / Ee"
+   },
+   {
+    "de": "vier B",
+    "how": "viir Be",
+    "hint": "ie 长音；不是 für wie"
+   },
+   {
+    "de": "der Mut",
+    "how": "Muut",
+    "hint": "长 u + 清楚的 t；不是英语 mood"
+   },
+   {
+    "de": "die Karriere",
+    "how": "Ka-rie-re",
+    "hint": ""
+   },
+   {
+    "de": "das Präteritum",
+    "how": "Prä-te-ri-tum",
+    "hint": "不是 Party…"
+   },
+   {
+    "de": "arbeitete",
+    "how": "ar-bei-te-te",
+    "hint": "四个音节"
+   },
+   {
+    "de": "erhalten / erhielt",
+    "how": "er-hal-ten, er-hielt",
+    "hint": "要发出 l；不是 hatten"
+   },
+   {
+    "de": "schrecklicher Unfall",
+    "how": "schreck-li-cher Un-fall",
+    "hint": ""
+   },
+   {
+    "de": "die Kamera",
+    "how": "Ka-me-ra",
+    "hint": ""
    }
   ],
   "speaking_topics": [
@@ -949,8 +933,8 @@
     "from": "到期弱点"
    },
    {
-    "zh": "用「从句里变位动词放句末」说 3 句关于你工作的话",
-    "de": "…, dass das Paket gestern angekommen ist. / …, dass ich gut Deutsch sprechen kann.",
+    "zh": "用「事物用 da(r)+介词」说 3 句关于你工作的话",
+    "de": "Das Training war gut. Ich habe gern daran teilgenommen.",
     "from": "到期弱点"
    }
   ]
@@ -1020,6 +1004,14 @@
     "zh": "从句语序：dass / weil / wenn / ob，动词放句末"
    },
    {
+    "id": "nom-akk-artikel",
+    "zh": "第一 / 四格冠词"
+   },
+   {
+    "id": "perfekt",
+    "zh": "完成时（haben / sein）"
+   },
+   {
     "id": "praepverb",
     "zh": "介词动词体系（sich freuen auf …）"
    },
@@ -1028,13 +1020,17 @@
     "zh": "现在时变位（含不规则）、主谓一致"
    },
    {
+    "id": "praeteritum",
+    "zh": "过去时 Präteritum"
+   },
+   {
     "id": "reflexiv",
     "zh": "反身动词"
    }
   ],
   "next_lecture": {
-   "id": "genus-plural",
-   "zh": "名词的性与复数"
+   "id": "perfekt",
+   "zh": "完成时（haben / sein）"
   }
  },
  "week": {
