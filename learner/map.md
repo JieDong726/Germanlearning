@@ -2,19 +2,19 @@
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：缺口 5，薄弱 13，未学 5，学过·未检验 29，基础·未检验 9；讲义已写 3 / 61。
+统计：缺口 6，薄弱 14，未学 5，学过·未检验 29，基础·未检验 7；讲义已写 3 / 61。
 
 ## 1 动词与时态
 
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
-| A1 | 现在时变位（含不规则）、主谓一致（Präsens） `praesens` | 薄弱 | 3 |  |  |  |
+| A1 | 现在时变位（含不规则）、主谓一致（Präsens） `praesens` | 缺口 | 4 |  |  |  |
 | A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 7 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html) |  |  |
 | A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
-| A1 | 命令式（Imperativ） `imperativ` | 基础·未检验 |  |  |  |  |
-| A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 基础·未检验 |  |  |  |  |
+| A1 | 命令式（Imperativ） `imperativ` | 薄弱 | 1 |  |  |  |
+| A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 薄弱 | 1 |  |  |  |
 | A2 | sein / haben / 情态动词的过去时（Präteritum: sein, haben, Modalverben） `praet-sein-modal` | 学过·未检验 |  |  | [ep22](https://jiedong726.github.io/Germanlearning/videos/ep22.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
-| A2 | 反身动词（reflexive Verben） `reflexiv` | 缺口 | 3 |  | [ep02](https://jiedong726.github.io/Germanlearning/videos/ep02.html) [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
+| A2 | 反身动词（reflexive Verben） `reflexiv` | 缺口 | 4 |  | [ep02](https://jiedong726.github.io/Germanlearning/videos/ep02.html) [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
 | A2 | würde / hätte / wäre / könnte 礼貌说法（höfliche Bitten mit Konjunktiv II） `wuerde-hoeflich` | 薄弱 | 1 |  | [ep07](https://jiedong726.github.io/Germanlearning/videos/ep07.html) |  |
 | B1 | 过去时 Präteritum（Präteritum） `praeteritum` | 学过·未检验 |  |  | [ep04](https://jiedong726.github.io/Germanlearning/videos/ep04.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Praeteritum_Beruf_Training.html) |
 | B1 | 过去完成时（Plusquamperfekt） `plusquamperfekt` | 学过·未检验 |  |  | [ep21](https://jiedong726.github.io/Germanlearning/videos/ep21.html) |  |
@@ -32,8 +32,8 @@
 
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
-| A1 | 名词的性与复数（Genus und Plural） `genus-plural` | 缺口 | 4 |  |  |  |
-| A1 | 第一 / 四格冠词（Artikel im Nominativ und Akkusativ） `nom-akk-artikel` | 薄弱 | 2 |  |  |  |
+| A1 | 名词的性与复数（Genus und Plural） `genus-plural` | 缺口 | 5 |  |  |  |
+| A1 | 第一 / 四格冠词（Artikel im Nominativ und Akkusativ） `nom-akk-artikel` | 薄弱 | 3 |  |  |  |
 | A1 | kein / nicht 否定（Negation） `negation` | 基础·未检验 |  |  |  |  |
 | A2 | 第三格（冠词、名词词尾）（Dativ） `dativ` | 薄弱 | 1 |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Dativ_Beruf_Training.html) |
 | B1 | 第二格（Genitiv） `genitiv` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer.Genitive.html) |
@@ -131,3 +131,6 @@
 | `praep-wahl` | `praep-ort` |
 | `verb-fehlt` | `v2-inversion` |
 | `es-adj-zu` | `dass-oder-zu` |
+| `hilfsverb-partizip` | `perfekt` |
+| `akkusativ-endung` | `nom-akk-artikel` |
+| `imperativ` | `imperativ` |

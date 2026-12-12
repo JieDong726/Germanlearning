@@ -217,5 +217,38 @@
   "rule": "评价一件事（有用、重要、难）：Es ist / Es kann … sein, … zu + 不定式。主语是 es，不是 man；可分动词 zu 在中间：aufzuschreiben。",
   "ex": "Es ist nützlich, sich Notizen zu machen.",
   "node": "dass-oder-zu"
+ },
+ "leseverstehen": {
+  "zh": "阅读理解：别只按关键词配对",
+  "cat": "阅读",
+  "rule": "选标题时先找原文里的比较（mehr / weniger / größer geworden）和否定（kein / nicht / keine Angst），关键词一样不代表意思一样。",
+  "ex": ""
+ },
+ "englisch-interferenz": {
+  "zh": "英语干扰（拼写 / 发音）",
+  "cat": "拼写",
+  "rule": "外来词按德语写和读：Technologie（-ie，重音在后）、Disziplin、Konkurrenz；v 在 vegan / vegetarisch 里读 w。",
+  "ex": "Die neue Technologie ist sehr teuer."
+ },
+ "hilfsverb-partizip": {
+  "zh": "hat / ist + 句末分词",
+  "cat": "语法",
+  "rule": "haben / sein 作助动词（完成时）时，句末必须有分词：Die Schule hat sich verändert. 如果只是「有」，用 es gibt / haben 作实义动词：Es gibt weniger Strafen.",
+  "ex": "Zum Glück hat sich viel geändert.",
+  "node": "perfekt"
+ },
+ "akkusativ-endung": {
+  "zh": "第四格阳性词尾 -en",
+  "cat": "语法",
+  "rule": "只有阳性名词在第四格变：der → den, ein → einen, kein → keinen, mein → meinen。阴性、中性、复数第四格和第一格一样。",
+  "ex": "Ich trinke keinen Kaffee und esse keinen Honig.",
+  "node": "nom-akk-artikel"
+ },
+ "imperativ": {
+  "zh": "命令式（du / ihr / Sie）",
+  "cat": "语法",
+  "rule": "du：去掉 du 和 -st：du korrigierst → Korrigiere! / du sprichst → Sprich!；ihr：Korrigiert!；Sie：Korrigieren Sie!",
+  "ex": "Bitte korrigiere meine Aussprache!",
+  "node": "imperativ"
  }
 }

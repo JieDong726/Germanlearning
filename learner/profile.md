@@ -4,23 +4,15 @@
 
 ## 今天该复习的弱点
 
-- **易混词**（错 5 次，薄弱）：essen（人）/ fressen（动物）；vermissen 想念 / überspringen 跳过；Termin 约定时间 / Training 培训。  
-  例：*Die Katze frisst, wir essen.*
 - **wir + 情态动词复数形式**（错 4 次，薄弱）：wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。  
   例：*Wir können morgen weitermachen.*  
   专题：情态动词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html)
 - **dass / zu 前面要先放 da(r)-词**（错 4 次，薄弱）：带介词的动词后面接 dass 从句或 zu 不定式时，介词变成 da(r)-词放在主句里：sich freuen auf → Ich freue mich darauf, dass … / darauf, … zu …  
   例：*Wir haben darüber gesprochen, dass das Meeting verschoben wird.*  
   专题：介词动词体系（sich freuen auf …） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html)
-- **名词的性**（错 4 次，薄弱）：词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。  
-  例：*die Besprechung, der Stil, das Gespräch*  
-  专题：名词的性与复数（讲义待写）
 - **从句里变位动词放句末**（错 3 次，薄弱）：dass / wenn / weil 从句：变位动词放最后；完成时 hat/ist 在分词之后；情态动词在不定式之后。  
   例：*…, dass das Paket gestern angekommen ist. / …, dass ich gut Deutsch sprechen kann.*  
   专题：从句语序：dass / weil / wenn / ob，动词放句末（讲义待写）
-- **别漏反身代词**（错 3 次，薄弱）：sich ärgern / sich freuen / sich erinnern / sich kümmern / sich einigen 在完成时也要带 mich/dich/uns：Ich habe mich geärgert。不是反身的动词（sprechen）不要加。  
-  例：*Ich habe mich über die Verspätung geärgert.*  
-  专题：反身动词（讲义待写）
 - **情态动词 + 不定式（不加 zu）**（错 3 次，薄弱）：können / müssen / sollen / wollen / dürfen / möchten：第二位变位，另一个动词用原形放句末，不加 zu，不用分词；可分动词在句末合写（aussehen, vorbereiten）。  
   例：*Der Bewerber soll sich gut vorbereiten und freundlich wirken.*  
   专题：情态动词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html)
@@ -36,9 +28,6 @@
 - **别漏冠词**（错 2 次，薄弱）：可数名词单数前通常要冠词：das letzte Sommerfest。  
   例：*Das letzte Sommerfest war lustig.*  
   专题：第一 / 四格冠词（讲义待写）
-- **主谓一致**（错 2 次，薄弱）：先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。  
-  例：*Ich hoffe, dass die Konferenz ein Erfolg wird.*  
-  专题：现在时变位（含不规则）、主谓一致（讲义待写）
 - **形容词词尾（无冠词）**（错 2 次，薄弱）：没有冠词时形容词带出名词的性：nächstes Jahr (das)、schöne Kleidung (die)、guter Kaffee (der)。  
   例：*Nächstes Jahr kaufe ich mir schöne Kleidung.*  
   专题：形容词变格（定冠词 / 不定冠词 / 无冠词）（讲义待写）
@@ -96,19 +85,14 @@
 
 | 弱点 | 类别 | 错误次数 | 状态 | 下次复习 |
 |---|---|---|---|---|
-| 发音 | 发音 | 16 | 薄弱 | 2026-12-12 |
-| 易混词 | 词汇 | 5 | 薄弱 | 2026-12-12 |
 | wir + 情态动词复数形式 | 语法 | 4 | 薄弱 | 2026-12-12 |
 | dass / zu 前面要先放 da(r)-词 | 语法 | 4 | 薄弱 | 2026-12-12 |
-| 名词的性 | 语法 | 4 | 薄弱 | 2026-12-12 |
 | 从句里变位动词放句末 | 语法 | 3 | 薄弱 | 2026-12-12 |
-| 别漏反身代词 | 语法 | 3 | 薄弱 | 2026-12-12 |
 | 情态动词 + 不定式（不加 zu） | 语法 | 3 | 薄弱 | 2026-12-12 |
 | 事物用 da(r)+介词 | 语法 | 2 | 薄弱 | 2026-12-12 |
 | 人用 介词+人称代词 | 语法 | 2 | 薄弱 | 2026-12-12 |
 | interessant / interessiert | 词汇 | 2 | 薄弱 | 2026-12-12 |
 | 别漏冠词 | 语法 | 2 | 薄弱 | 2026-12-12 |
-| 主谓一致 | 语法 | 2 | 薄弱 | 2026-12-12 |
 | 形容词词尾（无冠词） | 语法 | 2 | 薄弱 | 2026-12-12 |
 | 数字拼写 | 拼写 | 1 | 薄弱 | 2026-12-12 |
 | 比较级 | 语法 | 1 | 薄弱 | 2026-12-12 |
@@ -128,15 +112,26 @@
 | 介词选择（工作场景） | 语法 | 1 | 薄弱 | 2026-12-12 |
 | 句子要有变位动词 | 语法 | 1 | 薄弱 | 2026-12-12 |
 | Es ist + 形容词 + zu 不定式 | 语法 | 1 | 薄弱 | 2026-12-12 |
+| 发音 | 发音 | 26 | 薄弱 | 2026-12-13 |
+| 易混词 | 词汇 | 10 | 薄弱 | 2026-12-13 |
+| 名词的性 | 语法 | 5 | 薄弱 | 2026-12-13 |
+| 别漏反身代词 | 语法 | 4 | 薄弱 | 2026-12-13 |
+| 主谓一致 | 语法 | 3 | 薄弱 | 2026-12-13 |
+| 阅读理解：别只按关键词配对 | 阅读 | 2 | 薄弱 | 2026-12-13 |
+| 英语干扰（拼写 / 发音） | 拼写 | 1 | 薄弱 | 2026-12-13 |
+| hat / ist + 句末分词 | 语法 | 1 | 薄弱 | 2026-12-13 |
+| 第四格阳性词尾 -en | 语法 | 1 | 薄弱 | 2026-12-13 |
+| 命令式（du / ihr / Sie） | 语法 | 1 | 薄弱 | 2026-12-13 |
 
 ## 需要补的语法（错 ≥3 次且还没巩固）
 
 - wir + 情态动词复数形式：wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。
 - dass / zu 前面要先放 da(r)-词：带介词的动词后面接 dass 从句或 zu 不定式时，介词变成 da(r)-词放在主句里：sich freuen auf → Ich freue mich darauf, dass … / darauf, … zu …
-- 名词的性：词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。
 - 从句里变位动词放句末：dass / wenn / weil 从句：变位动词放最后；完成时 hat/ist 在分词之后；情态动词在不定式之后。
-- 别漏反身代词：sich ärgern / sich freuen / sich erinnern / sich kümmern / sich einigen 在完成时也要带 mich/dich/uns：Ich habe mich geärgert。不是反身的动词（sprechen）不要加。
 - 情态动词 + 不定式（不加 zu）：können / müssen / sollen / wollen / dürfen / möchten：第二位变位，另一个动词用原形放句末，不加 zu，不用分词；可分动词在句末合写（aussehen, vorbereiten）。
+- 名词的性：词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。
+- 别漏反身代词：sich ärgern / sich freuen / sich erinnern / sich kümmern / sich einigen 在完成时也要带 mich/dich/uns：Ich habe mich geärgert。不是反身的动词（sprechen）不要加。
+- 主谓一致：先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。
 
 ## 发音清单
 
@@ -158,3 +153,13 @@
 | Kleiderwahl | Klei-der-wahl | 不是 kleinen Wahl |
 | Stil | Schtiel | St 读 scht |
 | braucht | ch 像「喝」的 h |  |
+| heilen | hai-len | ei 读 ai |
+| Konkurrenz | Kon-kur-RENZ | 重音在最后 |
+| Pflegekraft | pf 连读 | p 和 f 一起发 |
+| Strafen | Schtra-fen | St 读 scht；不是 Staffeln |
+| Tätigkeiten | TÄ-tig-kei-ten | 重音在前 |
+| medizinisch | me-di-ZI-nisch | z 读 ts |
+| Disziplin | Dis-zi-PLIN | 不要读成英语 |
+| Technologie | Tech-no-lo-GIE | 重音在最后 |
+| Diät | Di-ät | 两个音节 |
+| vegetarisch / vegan | v 读 w | we-ge-TA-risch, we-GAN |
