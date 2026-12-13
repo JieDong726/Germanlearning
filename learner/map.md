@@ -1,8 +1,8 @@
-# A1–B1 语法树（自动生成，2026-12-12）
+# A1–B1 语法树（自动生成，2026-12-13）
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：缺口 9，薄弱 13，未学 5，学过·未检验 28，基础·未检验 6；讲义已写 3 / 61。
+统计：缺口 9，薄弱 13，未学 5，学过·未检验 28，基础·未检验 6；讲义已写 5 / 61。
 
 ## 1 动词与时态
 
@@ -12,8 +12,8 @@
 | A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 8 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html) |  |  |
 | A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
 | A1 | 命令式（Imperativ） `imperativ` | 薄弱 | 1 |  |  |  |
-| A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 缺口 | 11 |  |  |  |
-| A2 | sein / haben / 情态动词的过去时（Präteritum: sein, haben, Modalverben） `praet-sein-modal` | 学过·未检验 |  |  | [ep22](https://jiedong726.github.io/Germanlearning/videos/ep22.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
+| A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 缺口 | 11 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) |  |  |
+| A2 | sein / haben / 情态动词的过去时（Präteritum: sein, haben, Modalverben） `praet-sein-modal` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep22](https://jiedong726.github.io/Germanlearning/videos/ep22.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
 | A2 | 反身动词（reflexive Verben） `reflexiv` | 缺口 | 4 |  | [ep02](https://jiedong726.github.io/Germanlearning/videos/ep02.html) [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
 | A2 | würde / hätte / wäre / könnte 礼貌说法（höfliche Bitten mit Konjunktiv II） `wuerde-hoeflich` | 薄弱 | 1 |  | [ep07](https://jiedong726.github.io/Germanlearning/videos/ep07.html) |  |
 | B1 | 过去时 Präteritum（Präteritum） `praeteritum` | 缺口 | 7 |  | [ep04](https://jiedong726.github.io/Germanlearning/videos/ep04.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Praeteritum_Beruf_Training.html) |
