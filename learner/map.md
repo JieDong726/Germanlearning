@@ -1,8 +1,8 @@
-# A1–B1 语法树（自动生成，2026-12-13）
+# A1–B1 语法树（自动生成，2026-12-14）
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：缺口 9，薄弱 13，未学 5，学过·未检验 28，基础·未检验 6；讲义已写 5 / 61。
+统计：缺口 9，薄弱 13，未学 4，学过·未检验 29，基础·未检验 6；讲义已写 7 / 61。
 
 ## 1 动词与时态
 
@@ -12,11 +12,11 @@
 | A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 8 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html) |  |  |
 | A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
 | A1 | 命令式（Imperativ） `imperativ` | 薄弱 | 1 |  |  |  |
-| A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 缺口 | 11 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) |  |  |
+| A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 缺口 | 11 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep37](https://jiedong726.github.io/Germanlearning/videos/ep37.html) |  |
 | A2 | sein / haben / 情态动词的过去时（Präteritum: sein, haben, Modalverben） `praet-sein-modal` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep22](https://jiedong726.github.io/Germanlearning/videos/ep22.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
 | A2 | 反身动词（reflexive Verben） `reflexiv` | 缺口 | 4 |  | [ep02](https://jiedong726.github.io/Germanlearning/videos/ep02.html) [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
 | A2 | würde / hätte / wäre / könnte 礼貌说法（höfliche Bitten mit Konjunktiv II） `wuerde-hoeflich` | 薄弱 | 1 |  | [ep07](https://jiedong726.github.io/Germanlearning/videos/ep07.html) |  |
-| B1 | 过去时 Präteritum（Präteritum） `praeteritum` | 缺口 | 7 |  | [ep04](https://jiedong726.github.io/Germanlearning/videos/ep04.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Praeteritum_Beruf_Training.html) |
+| B1 | 过去时 Präteritum（Präteritum） `praeteritum` | 缺口 | 7 |  | [ep04](https://jiedong726.github.io/Germanlearning/videos/ep04.html) [ep37](https://jiedong726.github.io/Germanlearning/videos/ep37.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Praeteritum_Beruf_Training.html) |
 | B1 | 过去完成时（Plusquamperfekt） `plusquamperfekt` | 学过·未检验 |  |  | [ep21](https://jiedong726.github.io/Germanlearning/videos/ep21.html) |  |
 | B1 | 将来时 Futur I（Futur I） `futur1` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer%20future%201%20and%20Adverbs%20of%20Frequency.html) |
 | B1 | 被动态现在时（Passiv Präsens） `passiv-praesens` | 学过·未检验 |  |  | [ep03](https://jiedong726.github.io/Germanlearning/videos/ep03.html) |  |
@@ -25,15 +25,15 @@
 | B1 | 第二虚拟式现在时：愿望、建议、假设（Konjunktiv II Gegenwart） `konjunktiv2` | 学过·未检验 |  |  | [ep10](https://jiedong726.github.io/Germanlearning/videos/ep10.html) | [1](https://jiedong726.github.io/Germanlearning/B1_KonjunktivII_Beruf_Training.html) [2](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
 | B1 | 第二虚拟式过去时（Konjunktiv II Vergangenheit） `konjunktiv2-verg` | 未学 |  |  |  |  |
 | B1 | lassen + 不定式（lassen） `lassen` | 学过·未检验 |  |  | [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Lassen_Konsekutivsatz_Beruf.html) |
-| B1 | nicht brauchen … zu（brauchen … zu） `brauchen-zu` | 未学 |  |  |  |  |
+| B1 | nicht brauchen … zu（brauchen … zu） `brauchen-zu` | 学过·未检验 |  |  | [ep38](https://jiedong726.github.io/Germanlearning/videos/ep38.html) |  |
 | B1 | 介词动词体系（sich freuen auf …）（Verben mit Präpositionen） `praepverb` | 缺口 | 7 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html) | [ep18](https://jiedong726.github.io/Germanlearning/videos/ep18.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Pronomen_Pronominaladverbien_Beruf.html) |
 
 ## 2 名词与冠词
 
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
-| A1 | 名词的性与复数（Genus und Plural） `genus-plural` | 缺口 | 5 |  |  |  |
-| A1 | 第一 / 四格冠词（Artikel im Nominativ und Akkusativ） `nom-akk-artikel` | 缺口 | 4 |  |  |  |
+| A1 | 名词的性与复数（Genus und Plural） `genus-plural` | 缺口 | 5 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html) |  |  |
+| A1 | 第一 / 四格冠词（Artikel im Nominativ und Akkusativ） `nom-akk-artikel` | 缺口 | 4 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html) |  |  |
 | A1 | kein / nicht 否定（Negation） `negation` | 基础·未检验 |  |  |  |  |
 | A2 | 第三格（冠词、名词词尾）（Dativ） `dativ` | 薄弱 | 2 |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Dativ_Beruf_Training.html) |
 | B1 | 第二格（Genitiv） `genitiv` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer.Genitive.html) |

@@ -53,7 +53,9 @@
    "level": "A2",
    "zh": "完成时（haben / sein）",
    "de": "Perfekt",
-   "videos": [],
+   "videos": [
+    "37"
+   ],
    "pages": []
   },
   {
@@ -101,7 +103,8 @@
    "zh": "过去时 Präteritum",
    "de": "Präteritum",
    "videos": [
-    "04"
+    "04",
+    "37"
    ],
    "pages": [
     "B1_Praeteritum_Beruf_Training.html"
@@ -204,7 +207,9 @@
    "level": "B1",
    "zh": "nicht brauchen … zu",
    "de": "brauchen … zu",
-   "videos": [],
+   "videos": [
+    "38"
+   ],
    "pages": []
   },
   {
