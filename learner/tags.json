@@ -319,5 +319,19 @@
   "rule": "aus, bei, mit, nach, seit, von, zu, ab（bis zu）+ 第三格：dem / der / dem / den + -n。nach 不是双向介词。",
   "ex": "Nach den Feiertagen arbeite ich ab der nächsten Woche bis zum Wochenende.",
   "node": "praep-akk-dat"
+ },
+ "dativ-plural": {
+  "zh": "第三格复数：den + 名词加 -n",
+  "cat": "语法",
+  "rule": "第三格复数冠词 den / meinen / seinen，名词加 -n（已以 -n 或 -s 结尾的不加）：zu seinen Freunden, in den nächsten Jahren。",
+  "ex": "Am Wochenende fährt er zu seinen Freunden.",
+  "node": "dativ"
+ },
+ "wortstellung-gern": {
+  "zh": "gern 表示喜欢做某事",
+  "cat": "语法",
+  "rule": "喜欢做某事：动词变位 + gern（Ich backe gern Kuchen.）；mögen + 名词（Ich mag Kuchen.）。",
+  "ex": "Ich backe sehr gern Kuchen.",
+  "node": "v2-inversion"
  }
 }
