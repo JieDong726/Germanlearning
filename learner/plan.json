@@ -125,54 +125,6 @@
     "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html"
    },
    {
-    "tag": "artikel",
-    "zh": "别漏冠词",
-    "n": 3,
-    "status": "薄弱",
-    "rule": "可数名词单数前通常要冠词：das letzte Sommerfest。",
-    "mistakes": [
-     {
-      "wrong": "dass letzte Sommerfest",
-      "right": "dass das letzte Sommerfest"
-     },
-     {
-      "wrong": "als Assistant in anderen Unternehmen",
-      "right": "als Assistent in einem anderen Unternehmen"
-     },
-     {
-      "wrong": "Ich habe Frage.",
-      "right": "Ich habe eine Frage."
-     }
-    ],
-    "example": "Das letzte Sommerfest war lustig.",
-    "node": "第一 / 四格冠词",
-    "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html"
-   },
-   {
-    "tag": "subjekt-verb",
-    "zh": "主谓一致",
-    "n": 3,
-    "status": "薄弱",
-    "rule": "先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。",
-    "mistakes": [
-     {
-      "wrong": "die Konferenz ein Erfolg werden",
-      "right": "die Konferenz ein Erfolg wird"
-     },
-     {
-      "wrong": "Ich sagt …",
-      "right": "Ich sage …"
-     },
-     {
-      "wrong": "hatte Schule und Schülerin mehr Strafen",
-      "right": "hatten die Schülerinnen und Schüler mehr Strafen"
-     }
-    ],
-    "example": "Ich hoffe, dass die Konferenz ein Erfolg wird.",
-    "node": "现在时变位（含不规则）、主谓一致",
-    "lecture": null
-   },
-   {
     "tag": "verb-praeposition",
     "zh": "动词固定搭配的介词",
     "n": 2,
@@ -233,24 +185,64 @@
     "lecture": null
    },
    {
-    "tag": "praep-wahl",
-    "zh": "介词选择（工作场景）",
+    "tag": "leseverstehen",
+    "zh": "阅读理解：别只按关键词配对",
     "n": 2,
     "status": "薄弱",
-    "rule": "在某公司：bei + Dat.（bei einer Bank）；在某部门：in der Abteilung；担任职位：als Assistent；举例：wie + 同格。",
+    "rule": "选标题时先找原文里的比较（mehr / weniger / größer geworden）和否定（kein / nicht / keine Angst），关键词一样不代表意思一样。",
     "mistakes": [
      {
-      "wrong": "für die Unternehmen zum Beispiel Bank",
-      "right": "bei einem Unternehmen wie einer Bank"
+      "wrong": "1b A：选了「Weniger Stress bei der Arbeit」",
+      "right": "「Sind Jobs heute leichter?」"
      },
      {
-      "wrong": "Sie flog aus Australien.",
-      "right": "Sie flog nach Australien."
+      "wrong": "1b C：选了「Keine Angst vor der Schule」",
+      "right": "「Schüler können mehr entscheiden」"
      }
     ],
-    "example": "Ich arbeite als Assistent bei einer Versicherung.",
-    "node": "地点介词 in / aus / nach / zu / bei",
+    "example": "",
+    "node": "",
     "lecture": null
+   },
+   {
+    "tag": "recht-richtig",
+    "zh": "recht haben 还是 richtig sein",
+    "n": 2,
+    "status": "薄弱",
+    "rule": "说人对：Du hast recht.；说答案、句子对：Das ist richtig. / A und B sind richtig.",
+    "mistakes": [
+     {
+      "wrong": "A und B haben recht.",
+      "right": "A und B sind richtig."
+     },
+     {
+      "wrong": "Ich denke, du bist korrekt.",
+      "right": "Ich denke, du hast recht."
+     }
+    ],
+    "example": "Ich glaube, du hast recht – Antwort B ist richtig.",
+    "node": "",
+    "lecture": null
+   },
+   {
+    "tag": "da-wort-sache",
+    "zh": "事物用 da(r)+介词",
+    "n": 2,
+    "status": "薄弱",
+    "rule": "代替一件事物时用 da(r)+介词：an dem Training → daran, auf die Reisen → darauf。元音开头的介词加 r。",
+    "mistakes": [
+     {
+      "wrong": "auf sie verzichten (Geschäftsreisen)",
+      "right": "darauf verzichten"
+     },
+     {
+      "wrong": "an ihn teilgenommen (Training)",
+      "right": "daran teilgenommen"
+     }
+    ],
+    "example": "Das Training war gut. Ich habe gern daran teilgenommen.",
+    "node": "da(r)- / wo(r)- 与「介词 + 人称代词」",
+    "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html"
    }
   ],
   "words": [
@@ -318,127 +310,127 @@
     "why": "你忘过的词（2026-12-12）"
    },
    {
-    "word": "der Mut",
-    "article_plural": "der, ohne Pl.",
-    "pos": "Nomen",
-    "chinese": "勇气（长 u：Muut）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "die Wildtiere",
-    "article_plural": "das Wildtier, -e",
-    "pos": "Nomen",
-    "chinese": "野生动物",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "schrecklich",
-    "article_plural": "",
-    "pos": "Adjektiv",
-    "chinese": "可怕的",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "der Unfall",
-    "article_plural": "der, ¨-e",
-    "pos": "Nomen",
-    "chinese": "事故",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "der Wettkampf",
-    "article_plural": "der, ¨-e",
-    "pos": "Nomen",
-    "chinese": "比赛",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "neben ihrem Beruf",
-    "article_plural": "neben + Dat.",
-    "pos": "Ausdruck",
-    "chinese": "在工作之外",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "selbstständig",
-    "article_plural": "",
-    "pos": "Adjektiv",
-    "chinese": "独立的",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "so … wie möglich",
-    "article_plural": "",
-    "pos": "Ausdruck",
-    "chinese": "尽可能……",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "erhalten",
-    "article_plural": "erhält, erhielt, hat erhalten",
+    "word": "sich gewöhnen an",
+    "article_plural": "+ Akk. · gewöhnte, hat gewöhnt",
     "pos": "Verb",
-    "chinese": "获得",
+    "chinese": "习惯某事",
     "example_de": "",
     "example_zh": "",
     "why": "错题集里的词"
    },
    {
-    "word": "die Nachwuchsschauspielerin",
-    "article_plural": "die, -nen",
-    "pos": "Nomen",
-    "chinese": "新人女演员",
+    "word": "dadurch",
+    "article_plural": "",
+    "pos": "Adverb",
+    "chinese": "因此，由此",
     "example_de": "",
     "example_zh": "",
     "why": "错题集里的词"
    },
    {
-    "word": "die weibliche Hauptrolle",
-    "article_plural": "die, -n",
-    "pos": "Nomen",
-    "chinese": "女主角",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "folgen",
-    "article_plural": "folgte, ist gefolgt",
-    "pos": "Verb",
-    "chinese": "跟随、接着出现（+ Dat.）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "die Auskunft",
-    "article_plural": "die, ¨-e",
-    "pos": "Nomen",
-    "chinese": "信息、答复",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "keine Auskunft geben",
+    "word": "auf Dauer",
     "article_plural": "",
     "pos": "Ausdruck",
-    "chinese": "不透露信息",
+    "chinese": "长期（= für lange Zeit）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Beziehung",
+    "article_plural": "die, -en · soziale Beziehungen",
+    "pos": "Nomen",
+    "chinese": "关系；社会关系",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "eine Formel aufstellen",
+    "article_plural": "stellte auf, hat aufgestellt",
+    "pos": "Ausdruck",
+    "chinese": "提出一个公式",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "pflegen",
+    "article_plural": "pflegte, hat gepflegt",
+    "pos": "Verb",
+    "chinese": "维护，照顾（Freundschaften pflegen）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "Sport treiben",
+    "article_plural": "trieb, hat getrieben",
+    "pos": "Ausdruck",
+    "chinese": "做运动（= Sport machen）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "der Blick nach unten",
+    "article_plural": "",
+    "pos": "Ausdruck",
+    "chinese": "往下看：不总和比自己好的人比，知足常乐",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Feiertage",
+    "article_plural": "der Feiertag, -e",
+    "pos": "Nomen",
+    "chinese": "节假日（≠ die Freitage 星期五）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Sonnentage",
+    "article_plural": "der Sonnentag, -e",
+    "pos": "Nomen",
+    "chinese": "晴天（≠ der Sonntag 星期天）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Sprechzeiten",
+    "article_plural": "die Sprechzeit, -en",
+    "pos": "Nomen",
+    "chinese": "门诊时间，办公时间",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "einen Antrag stellen",
+    "article_plural": "stellte, hat gestellt",
+    "pos": "Ausdruck",
+    "chinese": "提交申请",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Vertretung",
+    "article_plural": "die, -en",
+    "pos": "Nomen",
+    "chinese": "代班（医生），代理人",
+    "example_de": "",
+    "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "innerhalb / außerhalb / während",
+    "article_plural": "+ Genitiv",
+    "pos": "Präposition",
+    "chinese": "在……之内 / 在……之外 / 在……期间",
     "example_de": "",
     "example_zh": "",
     "why": "错题集里的词"
@@ -985,8 +977,8 @@
     "from": "到期弱点"
    },
    {
-    "zh": "用「别漏冠词」说 3 句关于你工作的话",
-    "de": "Das letzte Sommerfest war lustig.",
+    "zh": "用「动词固定搭配的介词」说 3 句关于你工作的话",
+    "de": "Ich bereite mich auf das Gespräch vor.",
     "from": "到期弱点"
    }
   ]
@@ -1044,6 +1036,10 @@
  "grammar": {
   "gap_nodes": [
    {
+    "id": "adj-deklination",
+    "zh": "形容词变格（定冠词 / 不定冠词 / 无冠词）"
+   },
+   {
     "id": "genus-plural",
     "zh": "名词的性与复数"
    },
@@ -1062,6 +1058,14 @@
    {
     "id": "perfekt",
     "zh": "完成时（haben / sein）"
+   },
+   {
+    "id": "praep-akk-dat",
+    "zh": "四格介词和三格介词"
+   },
+   {
+    "id": "praep-ort",
+    "zh": "地点介词 in / aus / nach / zu / bei"
    },
    {
     "id": "praepverb",

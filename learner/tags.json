@@ -291,5 +291,33 @@
   "rule": "形容词放在 sein / werden / bleiben 后面时没有词尾，也不用比较级 -er：Die Aussage ist richtig.",
   "ex": "Zwei Aussagen können richtig sein.",
   "node": "adj-praedikativ"
+ },
+ "es-wetter": {
+  "zh": "天气要用 es",
+  "cat": "语法",
+  "rule": "天气动词没有真正的主语，用 es：Es regnet. In Berlin regnet es oft. Heute schneit es.",
+  "ex": "Im November regnet es in Köln sehr oft.",
+  "node": "indefinit"
+ },
+ "nebensatz-vorfeld": {
+  "zh": "从句在前 → 逗号后先放动词",
+  "cat": "语法",
+  "rule": "整个 wenn / weil / dass 从句放句首时占第一位，主句动词紧跟逗号，然后才是主语：Wenn …, gehe ich …",
+  "ex": "Wenn die Sonne scheint, gehe ich in den Park.",
+  "node": "v2-inversion"
+ },
+ "pronomen-kasus": {
+  "zh": "代词用第几格（mich / mir）",
+  "cat": "语法",
+  "rule": "etwas macht mich glücklich（第四格）；etwas macht mir Spaß（第三格）；helfen + mir（第三格）。",
+  "ex": "Sport macht mich glücklich und macht mir Spaß.",
+  "node": "personalpron-dat"
+ },
+ "dativ-praep": {
+  "zh": "永远第三格的介词",
+  "cat": "语法",
+  "rule": "aus, bei, mit, nach, seit, von, zu, ab（bis zu）+ 第三格：dem / der / dem / den + -n。nach 不是双向介词。",
+  "ex": "Nach den Feiertagen arbeite ich ab der nächsten Woche bis zum Wochenende.",
+  "node": "praep-akk-dat"
  }
 }
