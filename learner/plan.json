@@ -340,114 +340,6 @@
     "why": "你忘过的词（2026-12-14）"
    },
    {
-    "word": "die Begeisterung",
-    "article_plural": "die, Sg.",
-    "pos": "Nomen",
-    "chinese": "热情，兴奋",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "vorbei sein",
-    "article_plural": "war vorbei, ist vorbei gewesen",
-    "pos": "Ausdruck",
-    "chinese": "结束了，过去了",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "überqueren",
-    "article_plural": "überquerte, hat überquert",
-    "pos": "Verb",
-    "chinese": "穿过，越过（Straße / Grenze）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "der Staat",
-    "article_plural": "der, -en",
-    "pos": "Nomen",
-    "chinese": "国家（≠ die Stadt 城市）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "die Grenze",
-    "article_plural": "die, -n",
-    "pos": "Nomen",
-    "chinese": "边境，边界",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "das Visum",
-    "article_plural": "das, Visa",
-    "pos": "Nomen",
-    "chinese": "签证",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "die Botschaft",
-    "article_plural": "die, -en",
-    "pos": "Nomen",
-    "chinese": "大使馆",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "das Konsulat",
-    "article_plural": "das, -e",
-    "pos": "Nomen",
-    "chinese": "领事馆",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "der Zoll",
-    "article_plural": "der, Zölle",
-    "pos": "Nomen",
-    "chinese": "海关；关税（Zoll bezahlen）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "der Reisepass",
-    "article_plural": "der, -¨e",
-    "pos": "Nomen",
-    "chinese": "护照",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "das Mal",
-    "article_plural": "das, -e",
-    "pos": "Nomen",
-    "chinese": "次（zwei bis drei Mal pro Jahr）",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "die Kosten teilen",
-    "article_plural": "teilte, hat geteilt",
-    "pos": "Ausdruck",
-    "chinese": "分摊费用",
-    "example_de": "",
-    "example_zh": "",
-    "why": "错题集里的词"
-   },
-   {
     "word": "sich verlieben (in + A)",
     "article_plural": "verliebte sich, hat sich verliebt",
     "pos": "Verb",
@@ -463,6 +355,114 @@
     "chinese": "经历，体验",
     "example_de": "",
     "example_zh": "",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Gewohnheit",
+    "article_plural": "die, -en",
+    "pos": "Nomen",
+    "chinese": "习惯",
+    "example_de": "Pünktlichkeit ist in Deutschland eine wichtige Gewohnheit.",
+    "example_zh": "准时在德国是一个重要的习惯。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Umgangsformen (Pl.)",
+    "article_plural": "die Umgangsform, -en",
+    "pos": "Nomen",
+    "chinese": "礼仪，待人接物的方式",
+    "example_de": "In einem neuen Land muss man die Umgangsformen erst kennenlernen.",
+    "example_zh": "到了新国家要先了解当地礼仪。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "(jemandem) die Hand reichen",
+    "article_plural": "reichte, hat gereicht",
+    "pos": "Ausdruck",
+    "chinese": "（向某人）伸手，握手",
+    "example_de": "Zur Begrüßung reicht man sich in Deutschland oft die Hand.",
+    "example_zh": "在德国见面时常常握手。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "sich gehören",
+    "article_plural": "gehörte sich, hat sich gehört",
+    "pos": "Verb",
+    "chinese": "合乎礼节（Das gehört sich nicht.）",
+    "example_de": "Es gehört sich nicht, im Meeting ständig aufs Handy zu schauen.",
+    "example_zh": "开会时老看手机是不得体的。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "üblich",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "通常的，惯例的",
+    "example_de": "Bei uns ist es üblich, dass man sich duzt.",
+    "example_zh": "我们这儿通常互相用 du。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "respektlos",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "不尊重人的，无礼的",
+    "example_de": "Ständiges Unterbrechen wirkt respektlos.",
+    "example_zh": "老打断别人显得很无礼。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "(non)verbal",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "语言的 / 非语言的（肢体语言）",
+    "example_de": "Ein Lächeln ist nonverbale Kommunikation.",
+    "example_zh": "微笑是非语言交流。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Richtlinie",
+    "article_plural": "die, -n",
+    "pos": "Nomen",
+    "chinese": "规定，准则",
+    "example_de": "Die Firma hat neue Richtlinien für Homeoffice.",
+    "example_zh": "公司出了新的居家办公规定。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "beleidigend",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "侮辱性的，冒犯的",
+    "example_de": "Der Witz war nicht lustig, sondern beleidigend.",
+    "example_zh": "那个笑话不好笑，反而冒犯人。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "die Auswirkung (auf + A)",
+    "article_plural": "die, -en",
+    "pos": "Nomen",
+    "chinese": "影响，后果",
+    "example_de": "Der Stress hat Auswirkungen auf die Gesundheit.",
+    "example_zh": "压力会影响健康。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "vertraut sein (mit + D)",
+    "article_plural": "war vertraut",
+    "pos": "Ausdruck",
+    "chinese": "熟悉（某事）",
+    "example_de": "Mit den Richtlinien bin ich noch nicht vertraut.",
+    "example_zh": "我对这些规定还不熟悉。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "beachten",
+    "article_plural": "beachtete, hat beachtet",
+    "pos": "Verb",
+    "chinese": "注意，遵守（规则）（≠ bechaten 拼错）",
+    "example_de": "Bitte beachten Sie die neuen Richtlinien.",
+    "example_zh": "请遵守新规定。",
     "why": "错题集里的词"
    },
    {

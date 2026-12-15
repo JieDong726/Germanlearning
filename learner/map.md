@@ -2,7 +2,7 @@
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：缺口 11，薄弱 13，未学 4，学过·未检验 28，基础·未检验 4，巩固中 1；讲义已写 8 / 61。
+统计：缺口 11，薄弱 14，未学 4，学过·未检验 27，基础·未检验 4，巩固中 1；讲义已写 8 / 61。
 
 ## 1 动词与时态
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|---|
 | A1 | 现在时变位（含不规则）、主谓一致（Präsens） `praesens` | 缺口 | 6 |  |  |  |
 | A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 10 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html) |  |  |
-| A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
+| A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 薄弱 | 1 |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
 | A1 | 命令式（Imperativ） `imperativ` | 薄弱 | 2 |  |  |  |
 | A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 缺口 | 11 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep37](https://jiedong726.github.io/Germanlearning/videos/ep37.html) |  |
 | A2 | sein / haben / 情态动词的过去时（Präteritum: sein, haben, Modalverben） `praet-sein-modal` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep22](https://jiedong726.github.io/Germanlearning/videos/ep22.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
@@ -145,3 +145,4 @@
 | `dativ-praep` | `praep-akk-dat` |
 | `dativ-plural` | `dativ` |
 | `wortstellung-gern` | `v2-inversion` |
+| `rechtschreibung` | `trennbar` |

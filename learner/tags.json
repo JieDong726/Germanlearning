@@ -333,5 +333,12 @@
   "rule": "喜欢做某事：动词变位 + gern（Ich backe gern Kuchen.）；mögen + 名词（Ich mag Kuchen.）。",
   "ex": "Ich backe sehr gern Kuchen.",
   "node": "v2-inversion"
+ },
+ "rechtschreibung": {
+  "zh": "拼写：字母顺序",
+  "cat": "拼写",
+  "rule": "按「前缀 + 词干」拆开记：be-achten, ver-stehen, er-leben；不要凭发音调换字母。",
+  "ex": "Bitte beachten Sie die Regeln.",
+  "node": "trennbar"
  }
 }
