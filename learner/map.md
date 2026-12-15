@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|---|
 | A1 | 现在时变位（含不规则）、主谓一致（Präsens） `praesens` | 缺口 | 6 |  |  |  |
 | A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 10 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html) |  |  |
-| A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 薄弱 | 1 |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
+| A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 薄弱 | 6 |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
 | A1 | 命令式（Imperativ） `imperativ` | 薄弱 | 2 |  |  |  |
 | A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 缺口 | 11 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep37](https://jiedong726.github.io/Germanlearning/videos/ep37.html) |  |
 | A2 | sein / haben / 情态动词的过去时（Präteritum: sein, haben, Modalverben） `praet-sein-modal` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep22](https://jiedong726.github.io/Germanlearning/videos/ep22.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
