@@ -1,8 +1,8 @@
-# A1–B1 语法树（自动生成，2026-12-14）
+# A1–B1 语法树（自动生成，2026-12-15）
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：缺口 12，薄弱 13，未学 4，学过·未检验 27，基础·未检验 5；讲义已写 7 / 61。
+统计：缺口 11，薄弱 13，未学 4，学过·未检验 28，基础·未检验 4，巩固中 1；讲义已写 8 / 61。
 
 ## 1 动词与时态
 
@@ -16,7 +16,7 @@
 | A2 | sein / haben / 情态动词的过去时（Präteritum: sein, haben, Modalverben） `praet-sein-modal` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep22](https://jiedong726.github.io/Germanlearning/videos/ep22.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
 | A2 | 反身动词（reflexive Verben） `reflexiv` | 缺口 | 4 |  | [ep02](https://jiedong726.github.io/Germanlearning/videos/ep02.html) [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
 | A2 | würde / hätte / wäre / könnte 礼貌说法（höfliche Bitten mit Konjunktiv II） `wuerde-hoeflich` | 薄弱 | 1 |  | [ep07](https://jiedong726.github.io/Germanlearning/videos/ep07.html) |  |
-| B1 | 过去时 Präteritum（Präteritum） `praeteritum` | 缺口 | 12 |  | [ep04](https://jiedong726.github.io/Germanlearning/videos/ep04.html) [ep37](https://jiedong726.github.io/Germanlearning/videos/ep37.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Praeteritum_Beruf_Training.html) |
+| B1 | 过去时 Präteritum（Präteritum） `praeteritum` | 缺口 | 12 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praeteritum.html) | [ep04](https://jiedong726.github.io/Germanlearning/videos/ep04.html) [ep37](https://jiedong726.github.io/Germanlearning/videos/ep37.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Praeteritum_Beruf_Training.html) |
 | B1 | 过去完成时（Plusquamperfekt） `plusquamperfekt` | 学过·未检验 |  |  | [ep21](https://jiedong726.github.io/Germanlearning/videos/ep21.html) |  |
 | B1 | 将来时 Futur I（Futur I） `futur1` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer%20future%201%20and%20Adverbs%20of%20Frequency.html) |
 | B1 | 被动态现在时（Passiv Präsens） `passiv-praesens` | 学过·未检验 |  |  | [ep03](https://jiedong726.github.io/Germanlearning/videos/ep03.html) |  |
@@ -26,7 +26,7 @@
 | B1 | 第二虚拟式过去时（Konjunktiv II Vergangenheit） `konjunktiv2-verg` | 未学 |  |  |  |  |
 | B1 | lassen + 不定式（lassen） `lassen` | 学过·未检验 |  |  | [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Lassen_Konsekutivsatz_Beruf.html) |
 | B1 | nicht brauchen … zu（brauchen … zu） `brauchen-zu` | 学过·未检验 |  |  | [ep38](https://jiedong726.github.io/Germanlearning/videos/ep38.html) |  |
-| B1 | 介词动词体系（sich freuen auf …）（Verben mit Präpositionen） `praepverb` | 缺口 | 7 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html) | [ep18](https://jiedong726.github.io/Germanlearning/videos/ep18.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Pronomen_Pronominaladverbien_Beruf.html) |
+| B1 | 介词动词体系（sich freuen auf …）（Verben mit Präpositionen） `praepverb` | 薄弱 | 7 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html) | [ep18](https://jiedong726.github.io/Germanlearning/videos/ep18.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Pronomen_Pronominaladverbien_Beruf.html) |
 
 ## 2 名词与冠词
 
@@ -59,7 +59,7 @@
 | A2 | 形容词变格（定冠词 / 不定冠词 / 无冠词）（Adjektivdeklination） `adj-deklination` | 缺口 | 4 |  | [ep08](https://jiedong726.github.io/Germanlearning/videos/ep08.html) [ep19](https://jiedong726.github.io/Germanlearning/videos/ep19.html) |  |
 | A2 | 比较级和最高级（Komparativ und Superlativ） `komparativ` | 薄弱 | 1 |  | [ep15](https://jiedong726.github.io/Germanlearning/videos/ep15.html) |  |
 | B1 | als / wie / genauso … wie（Vergleichssätze） `vergleich` | 学过·未检验 |  |  | [ep27](https://jiedong726.github.io/Germanlearning/videos/ep27.html) |  |
-| B1 | 分词作形容词（interessant / interessiert）（Partizipien als Adjektive） `partizip-adj` | 薄弱 | 2 |  |  |  |
+| B1 | 分词作形容词（interessant / interessiert）（Partizipien als Adjektive） `partizip-adj` | 巩固中 | 2 |  |  |  |
 | B1 | 名词化形容词（der Angestellte）（substantivierte Adjektive） `adj-nominal` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Substantivierte_Adjektive_Beruf_Sprechen.html) |
 
 ## 5 介词
@@ -67,9 +67,9 @@
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
 | A1 | 时间介词 am / um / im / von … bis（temporale Präpositionen） `praep-zeit` | 学过·未检验 |  |  | [ep29](https://jiedong726.github.io/Germanlearning/videos/ep29.html) |  |
-| A1 | 地点介词 in / aus / nach / zu / bei（lokale Präpositionen） `praep-ort` | 缺口 | 4 |  |  |  |
+| A1 | 地点介词 in / aus / nach / zu / bei（lokale Präpositionen） `praep-ort` | 缺口 | 4 |  | [ep39](https://jiedong726.github.io/Germanlearning/videos/ep39.html) |  |
 | A2 | 四格介词和三格介词（Präpositionen mit Akk. / Dat.） `praep-akk-dat` | 缺口 | 3 |  | [ep05](https://jiedong726.github.io/Germanlearning/videos/ep05.html) |  |
-| A2 | 双向介词（stellen / stehen）（Wechselpräpositionen） `wechselpraep` | 基础·未检验 |  |  |  |  |
+| A2 | 双向介词（stellen / stehen）（Wechselpräpositionen） `wechselpraep` | 学过·未检验 |  |  | [ep39](https://jiedong726.github.io/Germanlearning/videos/ep39.html) |  |
 | B1 | 二格介词（wegen / trotz / während / innerhalb）（Präpositionen mit Genitiv） `praep-genitiv` | 学过·未检验 |  |  | [ep17](https://jiedong726.github.io/Germanlearning/videos/ep17.html) [ep24](https://jiedong726.github.io/Germanlearning/videos/ep24.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer.Genitive.html) |
 
 ## 6 句子结构
