@@ -1,32 +1,12 @@
-# 德语学习档案（自动生成，2026-12-15）
+# 德语学习档案（自动生成，2026-12-16）
 
 给 Muse / Claude：这是学习者的弱点模型。数据来自每天的错题集，按间隔重复安排复习（1→2→4→7→15→30→60 天；一错就回到第 1 天）。
 
 ## 今天该复习的弱点
 
-- **易混词**（错 23 次，薄弱）：essen（人）/ fressen（动物）；vermissen 想念 / überspringen 跳过；Termin 约定时间 / Training 培训。  
-  例：*Die Katze frisst, wir essen.*
-- **过去式的形式**（错 12 次，薄弱）：规则：词干 + -te（arbeitete）；不规则要背（begann, flog, traf, schloss … ab, stand, erhielt, gab）；er/sie/es 没有词尾；可分前缀放句末。  
-  例：*Sie begann ein Studium und flog dann nach Australien.*  
-  专题：过去时 Präteritum → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praeteritum.html)
-- **名词的性**（错 7 次，薄弱）：词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。  
-  例：*die Besprechung, der Stil, das Gespräch*  
-  专题：名词的性与复数 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html)
-- **wir + 情态动词复数形式**（错 6 次，薄弱）：wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。  
-  例：*Wir können morgen weitermachen.*  
-  专题：情态动词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html)
-- **主谓一致**（错 5 次，薄弱）：先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。  
-  例：*Ich hoffe, dass die Konferenz ein Erfolg wird.*  
-  专题：现在时变位（含不规则）、主谓一致（讲义待写）
-- **完成时：haben 还是 sein**（错 5 次，薄弱）：sein：位置移动或状态变化（gehen, umziehen, einziehen, passieren, werden, folgen, bleiben）；其余大多用 haben（leben, kündigen, bekommen, arbeiten）。  
-  例：*In meinem Leben ist so viel passiert. Meine Stelle habe ich gekündigt.*  
-  专题：完成时（haben / sein） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html)
-- **第二分词的形式**（错 5 次，薄弱）：规则 ge-…-t（gelebt）；不规则 ge-…-en（begonnen, gestanden）；-ieren 和 be-/er-/ver-/ent- 不加 ge-（passiert, bekommen, erhalten）；可分动词 ge 在中间（umgezogen, abgeschlossen）。  
-  例：*Ich habe das Geld erhalten und bin umgezogen.*  
-  专题：完成时（haben / sein） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html)
-- **从句里变位动词放句末**（错 4 次，薄弱）：dass / wenn / weil 从句：变位动词放最后；完成时 hat/ist 在分词之后；情态动词在不定式之后。  
-  例：*…, dass das Paket gestern angekommen ist. / …, dass ich gut Deutsch sprechen kann.*  
-  专题：从句语序：dass / weil / wenn / ob，动词放句末（讲义待写）
+- **拼写：字母顺序**（错 6 次，薄弱）：按「前缀 + 词干」拆开记：be-achten, ver-stehen, er-leben；不要凭发音调换字母。  
+  例：*Bitte beachten Sie die Regeln.*  
+  专题：可分 / 不可分动词（讲义待写）
 - **别漏冠词**（错 4 次，薄弱）：可数名词单数前通常要冠词：das letzte Sommerfest。  
   例：*Das letzte Sommerfest war lustig.*  
   专题：第一 / 四格冠词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html)
@@ -59,6 +39,15 @@
   例：*Zwei Aussagen können richtig sein.*  
   专题：形容词作表语（Das ist gut.）（讲义待写）
 - **praep-zeit**（错 2 次，薄弱）：
+- **动词固定搭配的介词**（错 2 次，薄弱）：介词跟动词走，要整块记：sich vorbereiten auf, sich kümmern um, sich entscheiden für, verzichten auf, sich einigen auf, sich fürchten vor + D, sich ärgern über。  
+  例：*Ich bereite mich auf das Gespräch vor.*  
+  专题：介词动词体系（sich freuen auf …） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html)
+- **间接疑问句：动词放句末**（错 2 次，薄弱）：Ich weiß nicht / Können Sie mir sagen + was / wann / wo / wie / ob …：从句里变位动词放最后，主语在疑问词后面。  
+  例：*Können Sie mir sagen, wann das Gespräch beginnt?*  
+  专题：间接疑问句（讲义待写）
+- **阅读理解：别只按关键词配对**（错 2 次，薄弱）：选标题时先找原文里的比较（mehr / weniger / größer geworden）和否定（kein / nicht / keine Angst），关键词一样不代表意思一样。
+- **recht haben 还是 richtig sein**（错 2 次，薄弱）：说人对：Du hast recht.；说答案、句子对：Das ist richtig. / A und B sind richtig.  
+  例：*Ich glaube, du hast recht – Antwort B ist richtig.*
 - **信件称呼**（错 1 次，薄弱）：Liebe + 女性名字，Lieber + 男性名字；正式：Sehr geehrte Frau …, Sehr geehrter Herr …  
   例：*Liebe Theresa, lieber Marco,*  
   专题：形容词变格（定冠词 / 不定冠词 / 无冠词）（讲义待写）
@@ -82,7 +71,7 @@
   专题：würde / hätte / wäre / könnte 礼貌说法（讲义待写）
 - **实义动词前别加 bin / ist**（错 1 次，薄弱）：一个句子只有一个变位动词：Ich interessiere mich …（不是 Ich bin interessiere）。要用 sein 就配形容词或分词：Ich bin interessiert.  
   例：*Ich arbeite hier. / Ich bin hier neu.*  
-  专题：现在时变位（含不规则）、主谓一致（讲义待写）
+  专题：现在时变位（含不规则）、主谓一致 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praesens.html)
 - **句子要有变位动词**（错 1 次，薄弱）：德语每个主句都需要一个变位动词放第二位；形容词前常用 sein：Dann sind Sie nicht so nervös.  
   例：*Dann ist man ruhiger.*  
   专题：主句动词第二位与倒装（讲义待写）
@@ -124,14 +113,7 @@
 | 弱点 | 类别 | 错误次数 | 状态 | 下次复习 |
 |---|---|---|---|---|
 | 发音 | 发音 | 35 | 薄弱 | 2026-12-13 |
-| 易混词 | 词汇 | 23 | 薄弱 | 2026-12-15 |
-| 过去式的形式 | 语法 | 12 | 薄弱 | 2026-12-15 |
-| 名词的性 | 语法 | 7 | 薄弱 | 2026-12-15 |
-| wir + 情态动词复数形式 | 语法 | 6 | 薄弱 | 2026-12-15 |
-| 主谓一致 | 语法 | 5 | 薄弱 | 2026-12-15 |
-| 完成时：haben 还是 sein | 语法 | 5 | 薄弱 | 2026-12-15 |
-| 第二分词的形式 | 语法 | 5 | 薄弱 | 2026-12-15 |
-| 从句里变位动词放句末 | 语法 | 4 | 薄弱 | 2026-12-15 |
+| 拼写：字母顺序 | 拼写 | 6 | 薄弱 | 2026-12-16 |
 | 别漏冠词 | 语法 | 4 | 薄弱 | 2026-12-15 |
 | 别漏反身代词 | 语法 | 4 | 薄弱 | 2026-12-15 |
 | 情态动词 + 不定式（不加 zu） | 语法 | 4 | 薄弱 | 2026-12-15 |
@@ -144,6 +126,10 @@
 | 命令式（du / ihr / Sie） | 语法 | 2 | 薄弱 | 2026-12-15 |
 | sein 后的形容词不变 | 语法 | 2 | 薄弱 | 2026-12-15 |
 | praep-zeit |  | 2 | 薄弱 | 2026-12-15 |
+| 动词固定搭配的介词 | 语法 | 2 | 薄弱 | 2026-12-16 |
+| 间接疑问句：动词放句末 | 语法 | 2 | 薄弱 | 2026-12-16 |
+| 阅读理解：别只按关键词配对 | 阅读 | 2 | 薄弱 | 2026-12-16 |
+| recht haben 还是 richtig sein | 词汇 | 2 | 薄弱 | 2026-12-16 |
 | 信件称呼 | 语法 | 1 | 薄弱 | 2026-12-12 |
 | 介词后的格 | 语法 | 1 | 薄弱 | 2026-12-12 |
 | wo(r)-问句 | 语法 | 1 | 薄弱 | 2026-12-12 |
@@ -165,31 +151,31 @@
 | 代词用第几格（mich / mir） | 语法 | 1 | 薄弱 | 2026-12-15 |
 | 第三格复数：den + 名词加 -n | 语法 | 1 | 薄弱 | 2026-12-15 |
 | gern 表示喜欢做某事 | 语法 | 1 | 薄弱 | 2026-12-15 |
-| 拼写：字母顺序 | 拼写 | 6 | 薄弱 | 2026-12-16 |
+| 易混词 | 词汇 | 23 | 薄弱 | 2026-12-17 |
+| 过去式的形式 | 语法 | 12 | 薄弱 | 2026-12-17 |
+| 名词的性 | 语法 | 7 | 薄弱 | 2026-12-17 |
+| wir + 情态动词复数形式 | 语法 | 6 | 薄弱 | 2026-12-17 |
+| 主谓一致 | 语法 | 5 | 薄弱 | 2026-12-17 |
+| 完成时：haben 还是 sein | 语法 | 5 | 巩固中 | 2026-12-19 |
+| 第二分词的形式 | 语法 | 5 | 巩固中 | 2026-12-19 |
 | dass / zu 前面要先放 da(r)-词 | 语法 | 4 | 巩固中 | 2026-12-18 |
-| 动词固定搭配的介词 | 语法 | 2 | 薄弱 | 2026-12-16 |
-| 间接疑问句：动词放句末 | 语法 | 2 | 薄弱 | 2026-12-16 |
-| 阅读理解：别只按关键词配对 | 阅读 | 2 | 薄弱 | 2026-12-16 |
-| recht haben 还是 richtig sein | 词汇 | 2 | 薄弱 | 2026-12-16 |
+| 从句里变位动词放句末 | 语法 | 4 | 巩固中 | 2026-12-19 |
 | 事物用 da(r)+介词 | 语法 | 2 | 巩固中 | 2026-12-18 |
 | 人用 介词+人称代词 | 语法 | 2 | 巩固中 | 2026-12-18 |
 | interessant / interessiert | 词汇 | 2 | 巩固中 | 2026-12-18 |
 
 ## 需要补的语法（错 ≥3 次且还没巩固）
 
-- 过去式的形式：规则：词干 + -te（arbeitete）；不规则要背（begann, flog, traf, schloss … ab, stand, erhielt, gab）；er/sie/es 没有词尾；可分前缀放句末。
-- 名词的性：词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。
-- wir + 情态动词复数形式：wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。
-- 主谓一致：先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。
-- 完成时：haben 还是 sein：sein：位置移动或状态变化（gehen, umziehen, einziehen, passieren, werden, folgen, bleiben）；其余大多用 haben（leben, kündigen, bekommen, arbeiten）。
-- 第二分词的形式：规则 ge-…-t（gelebt）；不规则 ge-…-en（begonnen, gestanden）；-ieren 和 be-/er-/ver-/ent- 不加 ge-（passiert, bekommen, erhalten）；可分动词 ge 在中间（umgezogen, abgeschlossen）。
-- 从句里变位动词放句末：dass / wenn / weil 从句：变位动词放最后；完成时 hat/ist 在分词之后；情态动词在不定式之后。
 - 别漏冠词：可数名词单数前通常要冠词：das letzte Sommerfest。
 - 别漏反身代词：sich ärgern / sich freuen / sich erinnern / sich kümmern / sich einigen 在完成时也要带 mich/dich/uns：Ich habe mich geärgert。不是反身的动词（sprechen）不要加。
 - 情态动词 + 不定式（不加 zu）：können / müssen / sollen / wollen / dürfen / möchten：第二位变位，另一个动词用原形放句末，不加 zu，不用分词；可分动词在句末合写（aussehen, vorbereiten）。
 - 介词选择（工作场景）：在某公司：bei + Dat.（bei einer Bank）；在某部门：in der Abteilung；担任职位：als Assistent；举例：wie + 同格。
 - 形容词词尾（无冠词）：没有冠词时形容词带出名词的性：nächstes Jahr (das)、schöne Kleidung (die)、guter Kaffee (der)。
 - 永远第三格的介词：aus, bei, mit, nach, seit, von, zu, ab（bis zu）+ 第三格：dem / der / dem / den + -n。nach 不是双向介词。
+- 过去式的形式：规则：词干 + -te（arbeitete）；不规则要背（begann, flog, traf, schloss … ab, stand, erhielt, gab）；er/sie/es 没有词尾；可分前缀放句末。
+- 名词的性：词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。
+- wir + 情态动词复数形式：wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。
+- 主谓一致：先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。
 
 ## 发音清单
 

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "generated_by": "Claude（每天早上 7 点前）",
  "note": "唯一的学习计划。Muse 只读这个文件来排今天的任务，不自己另排进度；完成情况和错题按 learner/inbox/README.md 交回。",
  "links": {
@@ -26,16 +26,16 @@
     "id": "episode",
     "minutes": 35,
     "kind": "episode",
-    "title": "第 39 集 · 妈妈要来科隆",
-    "url": "https://jiedong726.github.io/Germanlearning/videos/ep39.html",
+    "title": "第 40 集 · 新楼里的规矩",
+    "url": "https://jiedong726.github.io/Germanlearning/videos/ep40.html",
     "detail": "视频两遍（第二遍关中文）+ 语法册互动练习"
    },
    {
     "id": "lecture",
     "minutes": 25,
     "kind": "lecture",
-    "title": "专题讲义：过去时 Präteritum",
-    "url": "https://jiedong726.github.io/Germanlearning/grammatik/thema/praeteritum.html",
+    "title": "专题讲义：现在时变位（含不规则）、主谓一致",
+    "url": "https://jiedong726.github.io/Germanlearning/grammatik/thema/praesens.html",
     "detail": "读讲义 → 自检问题 → 练习"
    },
    {
@@ -56,270 +56,294 @@
    }
   ],
   "episode": {
-   "n": "39",
-   "title": "妈妈要来科隆",
-   "grammar": "静三动四：Wechselpräpositionen",
-   "video": "https://jiedong726.github.io/Germanlearning/videos/ep39.html",
-   "workbook": "https://jiedong726.github.io/Germanlearning/grammatik/ep39.html"
+   "n": "40",
+   "title": "新楼里的规矩",
+   "grammar": "情态动词：nicht müssen ≠ nicht dürfen",
+   "video": "https://jiedong726.github.io/Germanlearning/videos/ep40.html",
+   "workbook": "https://jiedong726.github.io/Germanlearning/grammatik/ep40.html"
   },
   "lecture": {
-   "id": "praeteritum",
-   "title": "过去时 Präteritum",
-   "url": "https://jiedong726.github.io/Germanlearning/grammatik/thema/praeteritum.html"
+   "id": "praesens",
+   "title": "现在时变位（含不规则）、主谓一致",
+   "url": "https://jiedong726.github.io/Germanlearning/grammatik/thema/praesens.html"
   },
   "weak_points": [
    {
-    "tag": "wortwahl",
-    "zh": "易混词",
-    "n": 23,
+    "tag": "rechtschreibung",
+    "zh": "拼写：字母顺序",
+    "n": 6,
     "status": "薄弱",
-    "rule": "essen（人）/ fressen（动物）；vermissen 想念 / überspringen 跳过；Termin 约定时间 / Training 培训。",
+    "rule": "按「前缀 + 词干」拆开记：be-achten, ver-stehen, er-leben；不要凭发音调换字母。",
     "mistakes": [
      {
-      "wrong": "innerhalb dieser Zeit (Praxis geschlossen)",
-      "right": "während dieser Zeit"
+      "wrong": "Geschftsführerr",
+      "right": "Geschäftsführer"
      },
      {
-      "wrong": "zwei bis drei Monate pro Jahr",
-      "right": "zwei bis drei Mal pro Jahr"
+      "wrong": "Wegbeschribeung",
+      "right": "Wegbeschreibung"
      },
      {
-      "wrong": "von einer Stadt in eine andere",
-      "right": "von einem Staat in einen anderen"
+      "wrong": "Fahrstudl",
+      "right": "Fahrstuhl"
      },
      {
-      "wrong": "man überquert ein Visum",
-      "right": "man überquert eine Grenze"
+      "wrong": "dachtrasse",
+      "right": "Dachterrasse"
      }
     ],
-    "example": "Die Katze frisst, wir essen.",
-    "node": "",
+    "example": "Bitte beachten Sie die Regeln.",
+    "node": "可分 / 不可分动词",
     "lecture": null
    },
    {
-    "tag": "praeteritum-form",
-    "zh": "过去式的形式",
-    "n": 12,
+    "tag": "artikel",
+    "zh": "别漏冠词",
+    "n": 4,
     "status": "薄弱",
-    "rule": "规则：词干 + -te（arbeitete）；不规则要背（begann, flog, traf, schloss … ab, stand, erhielt, gab）；er/sie/es 没有词尾；可分前缀放句末。",
+    "rule": "可数名词单数前通常要冠词：das letzte Sommerfest。",
     "mistakes": [
      {
-      "wrong": "er gewohnte 2017 Preis",
-      "right": "2017 gewann er den Preis."
+      "wrong": "dass letzte Sommerfest",
+      "right": "dass das letzte Sommerfest"
      },
      {
-      "wrong": "trennten er sich",
-      "right": "2014 trennte er sich von …"
+      "wrong": "als Assistant in anderen Unternehmen",
+      "right": "als Assistent in einem anderen Unternehmen"
      },
      {
-      "wrong": "Ich kannte das nicht, jetzt kannte ich das.",
-      "right": "Ich kannte das nicht, aber jetzt kenne ich es."
+      "wrong": "Ich habe Frage.",
+      "right": "Ich habe eine Frage."
      },
      {
-      "wrong": "weil er lebt und erlebten",
-      "right": "weil er lebte und erlebte"
+      "wrong": "Hast du Frage für mich?",
+      "right": "Hast du eine Frage für mich?"
      }
     ],
-    "example": "Sie begann ein Studium und flog dann nach Australien.",
-    "node": "过去时 Präteritum",
-    "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/praeteritum.html"
-   },
-   {
-    "tag": "genus",
-    "zh": "名词的性",
-    "n": 7,
-    "status": "薄弱",
-    "rule": "词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。",
-    "mistakes": [
-     {
-      "wrong": "…, wenn sie im Besprechung etwas schreiben.",
-      "right": "…, wenn man in der Besprechung / im Gespräch etwas aufschreibt."
-     },
-     {
-      "wrong": "ihre Workout",
-      "right": "ihr Workout"
-     },
-     {
-      "wrong": "ins Park",
-      "right": "in den Park"
-     },
-     {
-      "wrong": "das Zeit",
-      "right": "die Zeit"
-     }
-    ],
-    "example": "die Besprechung, der Stil, das Gespräch",
-    "node": "名词的性与复数",
+    "example": "Das letzte Sommerfest war lustig.",
+    "node": "第一 / 四格冠词",
     "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html"
    },
    {
-    "tag": "modalverb-wir",
-    "zh": "wir + 情态动词复数形式",
-    "n": 6,
+    "tag": "reflexiv",
+    "zh": "别漏反身代词",
+    "n": 4,
     "status": "薄弱",
-    "rule": "wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。",
+    "rule": "sich ärgern / sich freuen / sich erinnern / sich kümmern / sich einigen 在完成时也要带 mich/dich/uns：Ich habe mich geärgert。不是反身的动词（sprechen）不要加。",
     "mistakes": [
      {
-      "wrong": "Wir kann vermissen.",
-      "right": "Wir können sie überspringen."
+      "wrong": "Ich habe darüber geärgert",
+      "right": "Ich habe mich darüber geärgert"
      },
      {
-      "wrong": "Wir kann Wortbildung machen.",
-      "right": "Wir können Wortbildung machen."
+      "wrong": "Der Bewerber muss sehr best Vorbereitung vorbereiten.",
+      "right": "Der Bewerber muss sich gut vorbereiten."
      },
      {
-      "wrong": "wir kann machen das Fest bei mir",
-      "right": "Vielleicht können wir das Fest bei mir machen."
+      "wrong": "Man soll … vorzubereiten.",
+      "right": "Man soll sich … vorbereiten."
      },
      {
-      "wrong": "wir kann getrennt bezahlen",
-      "right": "Ich bezahle zuerst, später teilen wir die Kosten."
+      "wrong": "…, dass ich die Arbeitswelt verändert hat",
+      "right": "…, dass sich die Arbeitswelt verändert hat"
      }
     ],
-    "example": "Wir können morgen weitermachen.",
+    "example": "Ich habe mich über die Verspätung geärgert.",
+    "node": "反身动词",
+    "lecture": null
+   },
+   {
+    "tag": "modalverb-infinitiv",
+    "zh": "情态动词 + 不定式（不加 zu）",
+    "n": 4,
+    "status": "薄弱",
+    "rule": "können / müssen / sollen / wollen / dürfen / möchten：第二位变位，另一个动词用原形放句末，不加 zu，不用分词；可分动词在句末合写（aussehen, vorbereiten）。",
+    "mistakes": [
+     {
+      "wrong": "Wir können die Sätze lesen und verstanden.",
+      "right": "Wir können die Sätze lesen und verstehen."
+     },
+     {
+      "wrong": "Der Bewerber s sieht optimistisch aus.",
+      "right": "Der Bewerber soll optimistisch aussehen."
+     },
+     {
+      "wrong": "Man soll immer mit anderen oder alles vorzubereiten.",
+      "right": "Man soll sich mit anderen vorbereiten."
+     },
+     {
+      "wrong": "Jetzt kannst du 104 gesehen.",
+      "right": "Jetzt kannst du 104 sehen."
+     }
+    ],
+    "example": "Der Bewerber soll sich gut vorbereiten und freundlich wirken.",
     "node": "情态动词",
     "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html"
    },
    {
-    "tag": "subjekt-verb",
-    "zh": "主谓一致",
-    "n": 5,
+    "tag": "praep-wahl",
+    "zh": "介词选择（工作场景）",
+    "n": 4,
     "status": "薄弱",
-    "rule": "先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。",
+    "rule": "在某公司：bei + Dat.（bei einer Bank）；在某部门：in der Abteilung；担任职位：als Assistent；举例：wie + 同格。",
     "mistakes": [
      {
-      "wrong": "Ich sagt …",
-      "right": "Ich sage …"
+      "wrong": "für die Unternehmen zum Beispiel Bank",
+      "right": "bei einem Unternehmen wie einer Bank"
      },
      {
-      "wrong": "hatte Schule und Schülerin mehr Strafen",
-      "right": "hatten die Schülerinnen und Schüler mehr Strafen"
+      "wrong": "Sie flog aus Australien.",
+      "right": "Sie flog nach Australien."
      },
      {
-      "wrong": "Die Sonnentage macht glücklich.",
-      "right": "Sonnentage machen glücklich."
+      "wrong": "nach Switzerland",
+      "right": "in die Schweiz"
      },
      {
-      "wrong": "wenn ich mehr Geld verdienen",
-      "right": "wenn ich mehr Geld verdiene"
+      "wrong": "von Restaurants bestellen",
+      "right": "im Restaurant bestellen"
      }
     ],
-    "example": "Ich hoffe, dass die Konferenz ein Erfolg wird.",
-    "node": "现在时变位（含不规则）、主谓一致",
+    "example": "Ich arbeite als Assistent bei einer Versicherung.",
+    "node": "地点介词 in / aus / nach / zu / bei",
     "lecture": null
    },
    {
-    "tag": "perfekt-hilfsverb",
-    "zh": "完成时：haben 还是 sein",
-    "n": 5,
+    "tag": "adjektivendung",
+    "zh": "形容词词尾（无冠词）",
+    "n": 3,
     "status": "薄弱",
-    "rule": "sein：位置移动或状态变化（gehen, umziehen, einziehen, passieren, werden, folgen, bleiben）；其余大多用 haben（leben, kündigen, bekommen, arbeiten）。",
+    "rule": "没有冠词时形容词带出名词的性：nächstes Jahr (das)、schöne Kleidung (die)、guter Kaffee (der)。",
     "mistakes": [
      {
-      "wrong": "Ich bin immer gern in Berlin lebt.",
-      "right": "Ich habe immer gern in Berlin gelebt."
+      "wrong": "nächste Jahr",
+      "right": "nächstes Jahr"
      },
      {
-      "wrong": "… bin ich umzogen.",
-      "right": "… bin ich umgezogen."
+      "wrong": "schönes Kleidung",
+      "right": "schöne Kleidung"
      },
      {
-      "wrong": "Meine Stelle in Berlin ist gekündigt.",
-      "right": "Meine Stelle in Berlin habe ich gekündigt."
-     },
-     {
-      "wrong": "folgen, folgten, hat gefolgt",
-      "right": "folgen, folgte, ist gefolgt"
+      "wrong": "eine sauber und hell Wohnung",
+      "right": "eine saubere und helle Wohnung"
      }
     ],
-    "example": "In meinem Leben ist so viel passiert. Meine Stelle habe ich gekündigt.",
-    "node": "完成时（haben / sein）",
-    "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html"
+    "example": "Nächstes Jahr kaufe ich mir schöne Kleidung.",
+    "node": "形容词变格（定冠词 / 不定冠词 / 无冠词）",
+    "lecture": null
    },
    {
-    "tag": "partizip-form",
-    "zh": "第二分词的形式",
-    "n": 5,
+    "tag": "wortart",
+    "zh": "名词和动词分清",
+    "n": 3,
     "status": "薄弱",
-    "rule": "规则 ge-…-t（gelebt）；不规则 ge-…-en（begonnen, gestanden）；-ieren 和 be-/er-/ver-/ent- 不加 ge-（passiert, bekommen, erhalten）；可分动词 ge 在中间（umgezogen, abgeschlossen）。",
+    "rule": "arbeiten（动词）/ die Arbeit（名词）；bewerben / die Bewerbung；名词大写、带冠词。",
     "mistakes": [
      {
-      "wrong": "… einen neuen Job beginnen.",
-      "right": "… einen neuen Job begonnen."
+      "wrong": "Wann beginnt das Arbeitet?",
+      "right": "Wann beginnt die Arbeit?"
      },
      {
-      "wrong": "hat began",
-      "right": "hat begonnen"
+      "wrong": "anderes machen",
+      "right": "anders machen"
      },
      {
-      "wrong": "stehen, standen, ist standen",
-      "right": "stehen, stand, hat gestanden"
-     },
-     {
-      "wrong": "er halten, er hat",
-      "right": "erhalten, erhielt, hat erhalten"
+      "wrong": "seine Arbeiter",
+      "right": "seine Arbeit"
      }
     ],
-    "example": "Ich habe das Geld erhalten und bin umgezogen.",
-    "node": "完成时（haben / sein）",
-    "lecture": "https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html"
+    "example": "Die Arbeit beginnt um acht. Ich arbeite ab acht.",
+    "node": "",
+    "lecture": null
    },
    {
-    "tag": "nebensatz-verbende",
-    "zh": "从句里变位动词放句末",
-    "n": 4,
+    "tag": "dativ-praep",
+    "zh": "永远第三格的介词",
+    "n": 3,
     "status": "薄弱",
-    "rule": "dass / wenn / weil 从句：变位动词放最后；完成时 hat/ist 在分词之后；情态动词在不定式之后。",
+    "rule": "aus, bei, mit, nach, seit, von, zu, ab（bis zu）+ 第三格：dem / der / dem / den + -n。nach 不是双向介词。",
     "mistakes": [
      {
-      "wrong": "wenn meine Chefin daran teilnehmend",
-      "right": "wenn meine Chefin daran teilnimmt"
+      "wrong": "nach die Feiertage",
+      "right": "nach den Feiertagen"
      },
      {
-      "wrong": "dass ich gut Deutsch sprechen.",
-      "right": "dass ich gut Deutsch sprechen kann."
+      "wrong": "bis zu dir Wochenende",
+      "right": "bis zum Wochenende"
      },
      {
-      "wrong": "dass meine Katze hat zu viel gegessen",
-      "right": "dass meine Katze zu viel gefressen hat"
-     },
-     {
-      "wrong": "Wenn alles ist fertig, …",
-      "right": "Wenn alles fertig ist, …"
+      "wrong": "ab die nächste Woche",
+      "right": "ab der nächsten Woche"
      }
     ],
-    "example": "…, dass das Paket gestern angekommen ist. / …, dass ich gut Deutsch sprechen kann.",
-    "node": "从句语序：dass / weil / wenn / ob，动词放句末",
+    "example": "Nach den Feiertagen arbeite ich ab der nächsten Woche bis zum Wochenende.",
+    "node": "四格介词和三格介词",
     "lecture": null
    }
   ],
   "words": [
    {
-    "word": "streng",
+    "word": "die Disziplin",
+    "article_plural": "die, ohne Plural",
+    "pos": "Nomen",
+    "chinese": "纪律，自律",
+    "example_de": "Zum Lernen braucht man Disziplin.",
+    "example_zh": "学习需要自律。",
+    "why": "你忘过的词（2026-12-12）"
+   },
+   {
+    "word": "eine Strafe bekommen",
+    "article_plural": "bekam · hat bekommen",
+    "pos": "Ausdruck",
+    "chinese": "受到惩罚",
+    "example_de": "Wer zu spät kam, hat eine Strafe bekommen.",
+    "example_zh": "迟到的人会受罚。",
+    "why": "你忘过的词（2026-12-12）"
+   },
+   {
+    "word": "die Technologie",
+    "article_plural": "die, -n",
+    "pos": "Nomen",
+    "chinese": "技术",
+    "example_de": "Die Technologie ist neu, aber einfach.",
+    "example_zh": "这项技术很新，但用起来简单。",
+    "why": "你忘过的词（2026-12-12）"
+   },
+   {
+    "word": "Da muss ich dir leider widersprechen.",
     "article_plural": "",
-    "pos": "Adjektiv",
-    "chinese": "严格的",
-    "example_de": "Unsere Lehrerin war sehr streng.",
-    "example_zh": "我们的老师很严格。",
-    "why": "你忘过的词（2026-12-11）"
-   },
-   {
-    "word": "der Eindruck",
-    "article_plural": "der, die Eindrücke",
-    "pos": "Nomen",
-    "chinese": "印象",
-    "example_de": "Wie ist Ihr erster Eindruck?",
-    "example_zh": "您的第一印象怎么样？",
-    "why": "你忘过的词（2026-12-11）"
-   },
-   {
-    "word": "das Ergebnis",
-    "article_plural": "das, -se",
-    "pos": "Nomen",
-    "chinese": "业绩结果，利润",
+    "pos": "Ausdruck",
+    "chinese": "这点我只好反驳你。",
     "example_de": "",
     "example_zh": "",
-    "why": "你忘过的词（2026-12-11）"
+    "why": "你忘过的词（2026-12-12）"
+   },
+   {
+    "word": "Erfahrungen sammeln",
+    "article_plural": "sammelte · hat gesammelt",
+    "pos": "Ausdruck",
+    "chinese": "积累经验",
+    "example_de": "Im Praktikum habe ich viele Erfahrungen gesammelt.",
+    "example_zh": "实习时我积累了很多经验。",
+    "why": "你忘过的词（2026-12-12）"
+   },
+   {
+    "word": "zufällig",
+    "article_plural": "",
+    "pos": "Adjektiv / Adverb",
+    "chinese": "偶然的，碰巧",
+    "example_de": "Ich habe ihn zufällig im Zug getroffen.",
+    "example_zh": "我在火车上碰巧遇到了他。",
+    "why": "你忘过的词（2026-12-12）"
+   },
+   {
+    "word": "anbieten",
+    "article_plural": "bietet an · bot an · hat angeboten",
+    "pos": "Verb",
+    "chinese": "提供",
+    "example_de": "Die Firma bietet Kurse für Mitarbeiter an.",
+    "example_zh": "这家公司为员工提供课程。",
+    "why": "你忘过的词（2026-12-12）"
    },
    {
     "word": "die Stimmung",
@@ -340,139 +364,202 @@
     "why": "你忘过的词（2026-12-14）"
    },
    {
-    "word": "aufwärts / abwärts",
-    "article_plural": "",
-    "pos": "Adverb",
-    "chinese": "向上 / 向下",
-    "example_de": "Mit dem Projekt geht es endlich aufwärts.",
-    "example_zh": "项目终于有起色了。",
+    "word": "vorbeigehen an (+ D)",
+    "article_plural": "ging vorbei, ist vorbeigegangen",
+    "pos": "Verb",
+    "chinese": "从……旁边经过",
+    "example_de": "Gehen Sie an der Küche vorbei, dann sehen Sie den Fahrstuhl.",
+    "example_zh": "从厨房旁边走过去，就能看到电梯。",
     "why": "错题集里的词"
    },
    {
-    "word": "die Gestaltung",
-    "article_plural": "die, -en",
-    "pos": "Nomen",
-    "chinese": "设计，布置（die offene Gestaltung 开放式布局）",
-    "example_de": "Die offene Gestaltung des Büros gefällt mir.",
-    "example_zh": "我喜欢办公室的开放式布局。",
+    "word": "entlang",
+    "article_plural": "den Gang entlang (+ A, nachgestellt)",
+    "pos": "Präposition",
+    "chinese": "沿着",
+    "example_de": "Gehen Sie den Gang entlang bis zur letzten Tür.",
+    "example_zh": "沿着走廊走到最后一扇门。",
     "why": "错题集里的词"
    },
    {
-    "word": "der Aufenthaltsraum",
-    "article_plural": "der, -räume",
-    "pos": "Nomen",
-    "chinese": "休息室",
-    "example_de": "In der Pause sitzen wir im Aufenthaltsraum.",
-    "example_zh": "休息时我们坐在休息室。",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "der Geschäftsführer / die Geschäftsführerin",
-    "article_plural": "der, - / die, -nen",
-    "pos": "Nomen",
-    "chinese": "总经理",
-    "example_de": "Die Geschäftsführerin sitzt im fünften Stock.",
-    "example_zh": "总经理在五楼。",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "das Ass",
-    "article_plural": "das, -e",
-    "pos": "Nomen",
-    "chinese": "高手，王牌（= die Beste）",
-    "example_de": "In Excel ist Memo ein echtes Ass.",
-    "example_zh": "Memo 是 Excel 高手。",
-    "why": "错题集里的词"
-   },
-   {
-    "word": "die Koryphäe",
+    "word": "die Lebenswende",
     "article_plural": "die, -n",
     "pos": "Nomen",
-    "chinese": "权威，泰斗",
-    "example_de": "Sie ist eine Koryphäe auf ihrem Gebiet.",
-    "example_zh": "她是这个领域的权威。",
+    "chinese": "人生转折",
+    "example_de": "Der Umzug nach Deutschland war eine Lebenswende für sie.",
+    "example_zh": "搬到德国是她人生的转折。",
     "why": "错题集里的词"
    },
    {
-    "word": "ein Nickerchen machen",
-    "article_plural": "machte, hat gemacht",
-    "pos": "Ausdruck",
-    "chinese": "打个盹，小睡一会儿",
-    "example_de": "Nach dem Essen mache ich gern ein Nickerchen.",
-    "example_zh": "饭后我喜欢打个盹。",
+    "word": "der Wortschatz",
+    "article_plural": "der, Sg.",
+    "pos": "Nomen",
+    "chinese": "词汇量（der Schatz 宝藏）",
+    "example_de": "Mit den Videos wird mein Wortschatz jeden Tag größer.",
+    "example_zh": "有了这些视频，我的词汇量每天都在增加。",
     "why": "错题集里的词"
    },
    {
-    "word": "in die Gänge kommen",
-    "article_plural": "kam, ist gekommen",
-    "pos": "Ausdruck",
-    "chinese": "（人）进入状态；（事）运转起来",
-    "example_de": "Morgens komme ich nur langsam in die Gänge.",
-    "example_zh": "早上我进入状态很慢。",
+    "word": "sich entscheiden für (+ A)",
+    "article_plural": "entschied sich, hat sich entschieden",
+    "pos": "Verb",
+    "chinese": "选择，决定要",
+    "example_de": "Ich habe mich für die feste Stelle in Köln entschieden.",
+    "example_zh": "我选择了科隆的那份正式工作。",
     "why": "错题集里的词"
    },
    {
-    "word": "um den Block gehen",
-    "article_plural": "ging, ist gegangen",
-    "pos": "Ausdruck",
-    "chinese": "绕着街区走一圈",
-    "example_de": "Nach dem Mittagessen gehen wir kurz um den Block.",
-    "example_zh": "午饭后我们绕街区走一圈。",
+    "word": "begründen",
+    "article_plural": "begründete, hat begründet",
+    "pos": "Verb",
+    "chinese": "说明理由",
+    "example_de": "Bitte begründen Sie Ihre Wahl.",
+    "example_zh": "请说明您选择的理由。",
     "why": "错题集里的词"
    },
    {
-    "word": "entfernt",
+    "word": "die Wahl",
+    "article_plural": "die, -en",
+    "pos": "Nomen",
+    "chinese": "选择；选举",
+    "example_de": "Du hast die Wahl: Bus oder Fahrrad.",
+    "example_zh": "你可以选：公交还是自行车。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "entschlossen",
     "article_plural": "",
     "pos": "Adjektiv",
-    "chinese": "远的，相距……（zwei Minuten entfernt）",
-    "example_de": "Das Lager ist nur fünf Minuten entfernt.",
-    "example_zh": "仓库只有五分钟路程。",
+    "chinese": "下定决心的，果断的",
+    "example_de": "Sie war fest entschlossen, Deutsch zu lernen.",
+    "example_zh": "她下定决心要学德语。",
     "why": "错题集里的词"
    },
    {
-    "word": "die Etage",
-    "article_plural": "die, -n",
+    "word": "das Kuscheltier",
+    "article_plural": "das, -e",
     "pos": "Nomen",
-    "chinese": "楼层（auf jeder Etage）",
-    "example_de": "Auf jeder Etage gibt es eine Küche.",
-    "example_zh": "每层楼都有厨房。",
+    "chinese": "毛绒玩具",
+    "example_de": "Mein altes Kuscheltier habe ich noch heute.",
+    "example_zh": "我的旧毛绒玩具到今天还留着。",
     "why": "错题集里的词"
    },
    {
-    "word": "die Wegbeschreibung",
-    "article_plural": "die, -en",
-    "pos": "Nomen",
-    "chinese": "路线说明，指路",
-    "example_de": "Können Sie mir eine Wegbeschreibung schicken?",
-    "example_zh": "您能发我一份路线说明吗？",
+    "word": "klarstellen",
+    "article_plural": "stellte klar, hat klargestellt",
+    "pos": "Verb",
+    "chinese": "明确地说，澄清",
+    "example_de": "Ich möchte eins klarstellen: Der Termin bleibt am Freitag.",
+    "example_zh": "我想说清楚一点：日期还是周五。",
     "why": "错题集里的词"
    },
    {
-    "word": "der Fahrstuhl",
+    "word": "der Gegenstand",
     "article_plural": "der, -¨e",
     "pos": "Nomen",
-    "chinese": "电梯（= der Aufzug）",
-    "example_de": "Nehmen Sie den Fahrstuhl in den dritten Stock.",
-    "example_zh": "坐电梯到四楼（德国 dritter Stock）。",
+    "chinese": "物品，东西",
+    "example_de": "Welchen Gegenstand würdest du auf eine Reise mitnehmen?",
+    "example_zh": "旅行时你会带哪件东西？",
     "why": "错题集里的词"
    },
    {
-    "word": "die Dachterrasse",
-    "article_plural": "die, -n",
-    "pos": "Nomen",
-    "chinese": "屋顶露台",
-    "example_de": "Im Sommer essen wir auf der Dachterrasse.",
-    "example_zh": "夏天我们在屋顶露台吃饭。",
+    "word": "jemanden ansprechen",
+    "article_plural": "sprach an, hat angesprochen",
+    "pos": "Verb",
+    "chinese": "跟某人搭话；称呼某人",
+    "example_de": "Darf ich Sie kurz ansprechen?",
+    "example_zh": "我能跟您说句话吗？",
     "why": "错题集里的词"
    },
    {
-    "word": "usw.",
-    "article_plural": "",
-    "pos": "Abkürzung",
-    "chinese": "und so weiter，等等",
+    "word": "jemandem die Tür aufhalten",
+    "article_plural": "hielt auf, hat aufgehalten",
+    "pos": "Ausdruck",
+    "chinese": "给人扶着门",
+    "example_de": "Jonas hält der Kollegin die Tür auf.",
+    "example_zh": "Jonas 给同事扶着门。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "niesen / das Niesen",
+    "article_plural": "nieste, hat geniest",
+    "pos": "Verb",
+    "chinese": "打喷嚏 / 喷嚏",
+    "example_de": "Nach dem Niesen sagt man oft „Gesundheit!“.",
+    "example_zh": "别人打喷嚏后常说\"Gesundheit!\"。",
+    "why": "错题集里的词"
+   },
+   {
+    "word": "vermissen",
+    "article_plural": "vermisste, hat vermisst",
+    "pos": "Verb",
+    "chinese": "想念",
     "example_de": "",
     "example_zh": "",
-    "why": "第 38 集（隔 1 集复习）"
+    "why": "第 39 集（隔 1 集复习）"
+   },
+   {
+    "word": "die Grenze",
+    "article_plural": "die, -n",
+    "pos": "Nomen",
+    "chinese": "边境，边界",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 39 集（隔 1 集复习）"
+   },
+   {
+    "word": "obwohl",
+    "article_plural": "Verb am Ende",
+    "pos": "Konjunktion",
+    "chinese": "虽然，尽管",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 39 集（隔 1 集复习）"
+   },
+   {
+    "word": "unabhängig",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "独立的",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 39 集（隔 1 集复习）"
+   },
+   {
+    "word": "die Heimat",
+    "article_plural": "die, Sg.",
+    "pos": "Nomen",
+    "chinese": "家乡",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 39 集（隔 1 集复习）"
+   },
+   {
+    "word": "der Reisepass",
+    "article_plural": "der, -¨e",
+    "pos": "Nomen",
+    "chinese": "护照",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 39 集（隔 1 集复习）"
+   },
+   {
+    "word": "das Mal",
+    "article_plural": "das, -e",
+    "pos": "Nomen",
+    "chinese": "次（zwei bis drei Mal pro Jahr）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 39 集（隔 1 集复习）"
+   },
+   {
+    "word": "die Kosten teilen",
+    "article_plural": "teilte, hat geteilt",
+    "pos": "Ausdruck",
+    "chinese": "分摊费用",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 39 集（隔 1 集复习）"
    },
    {
     "word": "die Tätigkeit",
@@ -481,25 +568,25 @@
     "chinese": "活动，工作任务（重音在前）",
     "example_de": "",
     "example_zh": "",
-    "why": "第 38 集（隔 1 集复习）"
+    "why": "第 38 集（隔 2 集复习）"
    },
    {
-    "word": "der Mut",
-    "article_plural": "der, ohne Pl.",
+    "word": "schlecht",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "不好的，差的（≠ schrecklich 可怕的）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 38 集（隔 2 集复习）"
+   },
+   {
+    "word": "die Ernährung",
+    "article_plural": "die, ohne Pl.",
     "pos": "Nomen",
-    "chinese": "勇气（长 u：Muut）",
+    "chinese": "饮食，营养（≠ die Erklärung 解释）",
     "example_de": "",
     "example_zh": "",
-    "why": "第 38 集（隔 1 集复习）"
-   },
-   {
-    "word": "sich ernähren",
-    "article_plural": "ernährte, hat ernährt",
-    "pos": "Verb",
-    "chinese": "饮食，以……为食",
-    "example_de": "",
-    "example_zh": "",
-    "why": "第 38 集（隔 1 集复习）"
+    "why": "第 38 集（隔 2 集复习）"
    },
    {
     "word": "die Angst",
@@ -508,178 +595,142 @@
     "chinese": "害怕，恐惧；Angst haben vor + Dat.",
     "example_de": "",
     "example_zh": "",
-    "why": "第 38 集（隔 1 集复习）"
+    "why": "第 38 集（隔 2 集复习）"
    },
    {
-    "word": "nachvollziehbar",
-    "article_plural": "",
-    "pos": "Adjektiv",
-    "chinese": "可理解的；说得通的",
-    "example_de": "Das ist nachvollziehbar.",
-    "example_zh": "这可以理解。",
-    "why": "第 38 集（隔 1 集复习）"
-   },
-   {
-    "word": "bewusst",
-    "article_plural": "",
-    "pos": "Adjektiv",
-    "chinese": "有意识地，特意地",
-    "example_de": "",
-    "example_zh": "",
-    "why": "第 38 集（隔 1 集复习）"
-   },
-   {
-    "word": "die Aussprache",
-    "article_plural": "die, ohne Pl.",
-    "pos": "Nomen",
-    "chinese": "发音",
-    "example_de": "",
-    "example_zh": "",
-    "why": "第 38 集（隔 1 集复习）"
-   },
-   {
-    "word": "kündigen",
-    "article_plural": "kündigte, hat gekündigt",
+    "word": "achten auf",
+    "article_plural": "+ Akk.",
     "pos": "Verb",
-    "chinese": "辞职、解约",
+    "chinese": "注意，留意",
     "example_de": "",
     "example_zh": "",
-    "why": "第 37 集（隔 2 集复习）"
+    "why": "第 38 集（隔 2 集复习）"
    },
    {
-    "word": "jemandem Mut machen",
+    "word": "schrecklich",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "可怕的",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 38 集（隔 2 集复习）"
+   },
+   {
+    "word": "überspringen",
+    "article_plural": "übersprang, hat übersprungen",
+    "pos": "Verb",
+    "chinese": "跳过（≠ vermissen 想念）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 38 集（隔 2 集复习）"
+   },
+   {
+    "word": "ausschließlich",
+    "article_plural": "",
+    "pos": "Adverb",
+    "chinese": "只，完全（= nur）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 38 集（隔 2 集复习）"
+   },
+   {
+    "word": "aufschreiben",
+    "article_plural": "schrieb auf, hat aufgeschrieben",
+    "pos": "Verb",
+    "chinese": "写下来，记下来",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 36 集（隔 4 集复习）"
+   },
+   {
+    "word": "rechnen mit",
+    "article_plural": "+ Dat.",
+    "pos": "Verb",
+    "chinese": "预料到，估计到（≠ rechnen 计算）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 36 集（隔 4 集复习）"
+   },
+   {
+    "word": "Auf Wiederhören!",
     "article_plural": "",
     "pos": "Ausdruck",
-    "chinese": "给某人勇气、鼓励某人",
+    "chinese": "再见（打电话时用）",
     "example_de": "",
     "example_zh": "",
-    "why": "第 37 集（隔 2 集复习）"
+    "why": "第 36 集（隔 4 集复习）"
    },
    {
-    "word": "trotz ihres Unfalls",
-    "article_plural": "trotz + Gen.",
-    "pos": "Ausdruck",
-    "chinese": "尽管出了事故",
-    "example_de": "",
-    "example_zh": "",
-    "why": "第 37 集（隔 2 集复习）"
-   },
-   {
-    "word": "ein Studium abschließen",
-    "article_plural": "schloss ab, hat abgeschlossen",
-    "pos": "Ausdruck",
-    "chinese": "完成学业、毕业",
-    "example_de": "",
-    "example_zh": "",
-    "why": "第 37 集（隔 2 集复习）"
-   },
-   {
-    "word": "die Trennung",
+    "word": "die Herausforderung",
     "article_plural": "die, -en",
     "pos": "Nomen",
-    "chinese": "分开、分手（sich trennen）",
+    "chinese": "挑战",
     "example_de": "",
     "example_zh": "",
-    "why": "第 37 集（隔 2 集复习）"
+    "why": "第 36 集（隔 4 集复习）"
    },
    {
-    "word": "eigene Wege gehen",
+    "word": "der Anrufer",
+    "article_plural": "der, -",
+    "pos": "Nomen",
+    "chinese": "打电话的人，来电者",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 36 集（隔 4 集复习）"
+   },
+   {
+    "word": "sich ärgern über",
+    "article_plural": "+ Akk.",
+    "pos": "Verb",
+    "chinese": "生气，恼火",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 36 集（隔 4 集复习）"
+   },
+   {
+    "word": "die Redemittel",
+    "article_plural": "Pl.",
+    "pos": "Nomen",
+    "chinese": "常用表达（重音 RE-de-mit-tel）",
+    "example_de": "",
+    "example_zh": "",
+    "why": "第 36 集（隔 4 集复习）"
+   },
+   {
+    "word": "nützlich",
     "article_plural": "",
-    "pos": "Ausdruck",
-    "chinese": "各走各的路（eigen ≠ einige）",
+    "pos": "Adjektiv",
+    "chinese": "有用的",
     "example_de": "",
     "example_zh": "",
-    "why": "第 37 集（隔 2 集复习）"
+    "why": "第 36 集（隔 4 集复习）"
    },
    {
-    "word": "das Risiko",
-    "article_plural": "das, Risiken",
-    "pos": "Nomen",
-    "chinese": "风险",
-    "example_de": "",
-    "example_zh": "",
-    "why": "第 37 集（隔 2 集复习）"
-   },
-   {
-    "word": "keine Auskunft geben",
-    "article_plural": "",
-    "pos": "Ausdruck",
-    "chinese": "不透露信息",
-    "example_de": "",
-    "example_zh": "",
-    "why": "第 37 集（隔 2 集复习）"
-   },
-   {
-    "word": "der Warenkorb",
-    "article_plural": "der, ¨-e",
-    "pos": "Nomen",
-    "chinese": "购物车",
-    "example_de": "Die Lampe liegt schon im Warenkorb.",
-    "example_zh": "台灯已经在购物车里了。",
-    "why": "第 35 集（隔 4 集复习）"
-   },
-   {
-    "word": "der Gutschein",
-    "article_plural": "der, -e",
-    "pos": "Nomen",
-    "chinese": "优惠券，代金券",
-    "example_de": "Mit dem Gutschein bekommen Sie zehn Prozent Rabatt.",
-    "example_zh": "用这张优惠券可以打九折。",
-    "why": "第 35 集（隔 4 集复习）"
-   },
-   {
-    "word": "die Bestellung",
+    "word": "die Datei",
     "article_plural": "die, -en",
     "pos": "Nomen",
-    "chinese": "订单",
-    "example_de": "Wir haben heute zweihundert Bestellungen bekommen.",
-    "example_zh": "我们今天收到了两百个订单。",
-    "why": "第 35 集（隔 4 集复习）"
+    "chinese": "文件",
+    "example_de": "Ich schicke Ihnen die Datei per E-Mail.",
+    "example_zh": "我把文件通过电子邮件发给您。",
+    "why": "第 32 集（隔 7 集复习）"
    },
    {
-    "word": "die Sendungsverfolgung",
+    "word": "die IT-Abteilung",
     "article_plural": "die, -en",
     "pos": "Nomen",
-    "chinese": "物流跟踪",
-    "example_de": "Mit der Sendungsverfolgung sehen Sie, wo Ihr Paket ist.",
-    "example_zh": "通过物流跟踪您能看到包裹在哪儿。",
-    "why": "第 35 集（隔 4 集复习）"
+    "chinese": "IT 部门",
+    "example_de": "Rufen Sie bitte die IT-Abteilung an.",
+    "example_zh": "请给 IT 部门打电话。",
+    "why": "第 32 集（隔 7 集复习）"
    },
    {
-    "word": "das Widerrufsrecht",
-    "article_plural": "das, ohne Plural",
-    "pos": "Nomen",
-    "chinese": "（网购）撤销权，无理由退货权",
-    "example_de": "Kunden haben ein Widerrufsrecht von vierzehn Tagen.",
-    "example_zh": "顾客有十四天的无理由退货权。",
-    "why": "第 35 集（隔 4 集复习）"
-   },
-   {
-    "word": "der Versand",
-    "article_plural": "der, ohne Plural",
-    "pos": "Nomen",
-    "chinese": "发货，寄送",
-    "example_de": "Der Versand dauert zwei Tage.",
-    "example_zh": "发货需要两天。",
-    "why": "第 35 集（隔 4 集复习）"
-   },
-   {
-    "word": "die Lieferzeit",
+    "word": "die Fehlermeldung",
     "article_plural": "die, -en",
     "pos": "Nomen",
-    "chinese": "配送时间，交货期",
-    "example_de": "Die Lieferzeit beträgt drei bis fünf Werktage.",
-    "example_zh": "配送时间为三到五个工作日。",
-    "why": "第 35 集（隔 4 集复习）"
-   },
-   {
-    "word": "die Kundenbewertung",
-    "article_plural": "die, -en",
-    "pos": "Nomen",
-    "chinese": "顾客评价",
-    "example_de": "Gute Kundenbewertungen bringen neue Kunden.",
-    "example_zh": "好评会带来新顾客。",
-    "why": "第 35 集（隔 4 集复习）"
+    "chinese": "错误提示",
+    "example_de": "Auf dem Bildschirm steht eine Fehlermeldung.",
+    "example_zh": "屏幕上显示一条错误提示。",
+    "why": "第 32 集（隔 7 集复习）"
    },
    {
     "word": "ein Ticket aufmachen",
@@ -691,30 +742,30 @@
     "why": "第 32 集（隔 7 集复习）"
    },
    {
-    "word": "aktualisieren",
-    "article_plural": "aktualisierte · hat aktualisiert",
+    "word": "ignorieren",
+    "article_plural": "ignorierte · hat ignoriert",
     "pos": "Verb",
-    "chinese": "更新，升级",
-    "example_de": "Bitte aktualisieren Sie Ihr System.",
-    "example_zh": "请更新您的系统。",
+    "chinese": "忽视，不理会",
+    "example_de": "Man sollte Warnungen nicht ignorieren.",
+    "example_zh": "不应该无视警告。",
     "why": "第 32 集（隔 7 集复习）"
    },
    {
-    "word": "der Zugriff auf",
-    "article_plural": "der, -e",
-    "pos": "Nomen",
-    "chinese": "访问权限，访问",
-    "example_de": "Ich habe keinen Zugriff auf meine E-Mails.",
-    "example_zh": "我登不进我的邮箱。",
+    "word": "installieren",
+    "article_plural": "installierte · hat installiert",
+    "pos": "Verb",
+    "chinese": "安装",
+    "example_de": "Ich installiere das Programm heute Abend.",
+    "example_zh": "我今晚安装这个程序。",
     "why": "第 32 集（隔 7 集复习）"
    },
    {
-    "word": "die Benachrichtigung",
-    "article_plural": "die, -en",
+    "word": "das Update",
+    "article_plural": "das, -s",
     "pos": "Nomen",
-    "chinese": "通知，提醒",
-    "example_de": "Ich bekomme ständig Benachrichtigungen.",
-    "example_zh": "我老是收到通知。",
+    "chinese": "（软件）更新",
+    "example_de": "Das Update dauert nur zehn Minuten.",
+    "example_zh": "这个更新只需要十分钟。",
     "why": "第 32 集（隔 7 集复习）"
    },
    {
@@ -727,75 +778,12 @@
     "why": "第 32 集（隔 7 集复习）"
    },
    {
-    "word": "überlesen",
-    "article_plural": "überliest · überlas · hat überlesen",
-    "pos": "Verb",
-    "chinese": "（看的时候）漏看",
-    "example_de": "Diesen Satz habe ich wohl überlesen.",
-    "example_zh": "这句话我大概看漏了。",
-    "why": "第 32 集（隔 7 集复习）"
-   },
-   {
-    "word": "Ich kümmere mich darum.",
-    "article_plural": "sich kümmern um + Akk.",
-    "pos": "Ausdruck",
-    "chinese": "这事我来处理。",
-    "example_de": "Keine Sorge, ich kümmere mich darum.",
-    "example_zh": "别担心，这事我来处理。",
-    "why": "第 32 集（隔 7 集复习）"
-   },
-   {
-    "word": "die Datei",
-    "article_plural": "die, -en",
+    "word": "der Tagesablauf",
+    "article_plural": "der, ¨-e",
     "pos": "Nomen",
-    "chinese": "文件",
-    "example_de": "Ich schicke Ihnen die Datei per E-Mail.",
-    "example_zh": "我把文件通过电子邮件发给您。",
-    "why": "第 32 集（隔 7 集复习）"
-   },
-   {
-    "word": "stattfinden",
-    "article_plural": "findet statt · fand statt · hat stattgefunden",
-    "pos": "Verb",
-    "chinese": "举行，进行",
-    "example_de": "Das Meeting findet am Donnerstag statt.",
-    "example_zh": "会议周四举行。",
-    "why": "第 24 集（隔 15 集复习）"
-   },
-   {
-    "word": "sparsam",
-    "article_plural": "",
-    "pos": "Adjektiv",
-    "chinese": "节约的，省的",
-    "example_de": "Das Gerät ist sehr sparsam.",
-    "example_zh": "这台设备很省电。",
-    "why": "第 24 集（隔 15 集复习）"
-   },
-   {
-    "word": "der Staubsauger",
-    "article_plural": "der, -",
-    "pos": "Nomen",
-    "chinese": "吸尘器",
-    "example_de": "Der Staubsauger fährt jeden Abend durchs Büro.",
-    "example_zh": "吸尘器每天晚上在办公室里转一圈。",
-    "why": "第 24 集（隔 15 集复习）"
-   },
-   {
-    "word": "der Strom",
-    "article_plural": "der, ohne Plural",
-    "pos": "Nomen",
-    "chinese": "电，电力",
-    "example_de": "Das System spart viel Strom.",
-    "example_zh": "这个系统很省电。",
-    "why": "第 24 集（隔 15 集复习）"
-   },
-   {
-    "word": "auffallen",
-    "article_plural": "fällt auf · fiel auf · ist aufgefallen",
-    "pos": "Verb",
-    "chinese": "引人注意，被注意到",
-    "example_de": "Mir ist aufgefallen, dass es leiser ist.",
-    "example_zh": "我注意到这里安静了。",
+    "chinese": "日常作息",
+    "example_de": "Das System lernt unseren Tagesablauf.",
+    "example_zh": "系统会学习我们的作息。",
     "why": "第 24 集（隔 15 集复习）"
    },
    {
@@ -808,94 +796,130 @@
     "why": "第 24 集（隔 15 集复习）"
    },
    {
-    "word": "keine Ausnahme",
-    "article_plural": ", die Ausnahme, -n",
-    "pos": "Nomen",
-    "chinese": "没有例外",
-    "example_de": "Das gilt für alle, keine Ausnahme.",
-    "example_zh": "这对所有人都适用，没有例外。",
+    "word": "kontrollieren",
+    "article_plural": "kontrollierte · hat kontrolliert",
+    "pos": "Verb",
+    "chinese": "控制；检查",
+    "example_de": "Die App kontrolliert Licht und Heizung.",
+    "example_zh": "这个应用控制灯光和暖气。",
     "why": "第 24 集（隔 15 集复习）"
    },
    {
-    "word": "der Tagesablauf",
-    "article_plural": "der, ¨-e",
+    "word": "der Staubsauger",
+    "article_plural": "der, -",
     "pos": "Nomen",
-    "chinese": "日常作息",
-    "example_de": "Das System lernt unseren Tagesablauf.",
-    "example_zh": "系统会学习我们的作息。",
+    "chinese": "吸尘器",
+    "example_de": "Der Staubsauger fährt jeden Abend durchs Büro.",
+    "example_zh": "吸尘器每天晚上在办公室里转一圈。",
     "why": "第 24 集（隔 15 集复习）"
    },
    {
-    "word": "stumm schalten",
-    "article_plural": "schaltete · hat geschaltet",
+    "word": "wegen der hohen Kosten",
+    "article_plural": "wegen + Genitiv",
     "pos": "Ausdruck",
-    "chinese": "调成静音",
-    "example_de": "Bitte schalten Sie Ihr Handy stumm.",
-    "example_zh": "请把手机调成静音。",
-    "why": "第 9 集（隔 30 集复习）"
+    "chinese": "由于成本高",
+    "example_de": "Wegen der hohen Kosten warten wir noch.",
+    "example_zh": "由于成本高，我们再等等。",
+    "why": "第 24 集（隔 15 集复习）"
    },
    {
-    "word": "stecken",
-    "article_plural": "steckte · hat gesteckt",
+    "word": "der Austausch",
+    "article_plural": "der, ohne Plural",
+    "pos": "Nomen",
+    "chinese": "交流",
+    "example_de": "Der Austausch mit dem Hersteller war hilfreich.",
+    "example_zh": "和厂家的交流很有帮助。",
+    "why": "第 24 集（隔 15 集复习）"
+   },
+   {
+    "word": "anpassen (an + Akk.)",
+    "article_plural": "passt an · passte an · hat angepasst",
+    "pos": "Ausdruck",
+    "chinese": "使适应，调整",
+    "example_de": "Das Licht passt sich an das Wetter an.",
+    "example_zh": "灯光会根据天气自动调节。",
+    "why": "第 24 集（隔 15 集复习）"
+   },
+   {
+    "word": "bemerken",
+    "article_plural": "bemerkte · hat bemerkt",
     "pos": "Verb",
-    "chinese": "插入，放进",
-    "example_de": "Steck das Kabel in die Steckdose.",
-    "example_zh": "把线插进插座。",
-    "why": "第 9 集（隔 30 集复习）"
+    "chinese": "注意到，察觉",
+    "example_de": "Die Kamera bemerkt jede Bewegung.",
+    "example_zh": "摄像头能察觉每一个动作。",
+    "why": "第 24 集（隔 15 集复习）"
    },
    {
-    "word": "die Batterie aufladen",
-    "article_plural": "die",
+    "word": "das Preisausschreiben",
+    "article_plural": "das, -",
     "pos": "Nomen",
-    "chinese": "给电池充电",
-    "example_de": "Ich muss die Batterie über Nacht aufladen.",
-    "example_zh": "我得整晚给电池充电。",
-    "why": "第 9 集（隔 30 集复习）"
+    "chinese": "有奖竞赛",
+    "example_de": "Machen Sie mit bei unserem Preisausschreiben!",
+    "example_zh": "来参加我们的有奖竞赛吧！",
+    "why": "第 10 集（隔 30 集复习）"
    },
    {
-    "word": "der Schalter",
-    "article_plural": "der, -",
-    "pos": "Nomen",
-    "chinese": "开关",
-    "example_de": "Der Schalter ist an der Seite.",
-    "example_zh": "开关在侧面。",
-    "why": "第 9 集（隔 30 集复习）"
-   },
-   {
-    "word": "der Stecker",
-    "article_plural": "der, -",
-    "pos": "Nomen",
-    "chinese": "插头",
-    "example_de": "Zieh den Stecker, bevor du das Gerät reinigst.",
-    "example_zh": "清洁设备前先拔插头。",
-    "why": "第 9 集（隔 30 集复习）"
-   },
-   {
-    "word": "einstellen",
-    "article_plural": "stellte ein · hat eingestellt",
+    "word": "zustimmen",
+    "article_plural": "+ Dat. · stimmte zu · hat zugestimmt",
     "pos": "Verb",
-    "chinese": "调节，设置",
-    "example_de": "Ich stelle die Temperatur auf zwanzig Grad ein.",
-    "example_zh": "我把温度调到二十度。",
-    "why": "第 9 集（隔 30 集复习）"
+    "chinese": "同意，赞成",
+    "example_de": "Ich stimme Ihnen völlig zu.",
+    "example_zh": "我完全同意您的看法。",
+    "why": "第 10 集（隔 30 集复习）"
    },
    {
-    "word": "der Lautsprecher",
-    "article_plural": "der, -",
+    "word": "meiner Meinung nach",
+    "article_plural": "",
+    "pos": "Ausdruck",
+    "chinese": "依我看",
+    "example_de": "Meiner Meinung nach ist das zu teuer.",
+    "example_zh": "依我看，这太贵了。",
+    "why": "第 10 集（隔 30 集复习）"
+   },
+   {
+    "word": "lösungsorientiert",
+    "article_plural": "",
+    "pos": "Adjektiv",
+    "chinese": "以解决问题为导向的",
+    "example_de": "Wir müssen lösungsorientiert denken.",
+    "example_zh": "我们得着眼于解决问题。",
+    "why": "第 10 集（隔 30 集复习）"
+   },
+   {
+    "word": "die Messe",
+    "article_plural": "die, -n",
     "pos": "Nomen",
-    "chinese": "扬声器，音箱",
-    "example_de": "Der Lautsprecher ist zu laut.",
-    "example_zh": "喇叭声音太大了。",
-    "why": "第 9 集（隔 30 集复习）"
+    "chinese": "展会，博览会",
+    "example_de": "Auf der Messe zeigen wir unsere neuen Produkte.",
+    "example_zh": "我们在展会上展示新产品。",
+    "why": "第 10 集（隔 30 集复习）"
    },
    {
-    "word": "anschließen",
-    "article_plural": "an + Akk. · schloss an · hat angeschlossen",
+    "word": "die Verlosung",
+    "article_plural": "die, -en",
+    "pos": "Nomen",
+    "chinese": "抽奖",
+    "example_de": "Bei der Verlosung kann man ein Fahrrad gewinnen.",
+    "example_zh": "抽奖可以赢一辆自行车。",
+    "why": "第 10 集（隔 30 集复习）"
+   },
+   {
+    "word": "statt",
+    "article_plural": "+ Gen.",
     "pos": "Verb",
-    "chinese": "连接，接上",
-    "example_de": "Ich schließe den Drucker an den Computer an.",
-    "example_zh": "我把打印机接到电脑上。",
-    "why": "第 9 集（隔 30 集复习）"
+    "chinese": "代替，而不是",
+    "example_de": "Statt eines Autos kaufe ich ein Fahrrad.",
+    "example_zh": "我不买汽车，买一辆自行车。",
+    "why": "第 10 集（隔 30 集复习）"
+   },
+   {
+    "word": "verlosen",
+    "article_plural": "verloste · hat verlost",
+    "pos": "Verb",
+    "chinese": "以抽奖方式送出",
+    "example_de": "Wir verlosen drei Kinokarten.",
+    "example_zh": "我们抽奖送出三张电影票。",
+    "why": "第 10 集（隔 30 集复习）"
    }
   ],
   "pronunciation": [
@@ -962,103 +986,103 @@
   ],
   "speaking_topics": [
    {
-    "zh": "同事问你为什么不开心，你说你想家了。",
-    "de": "Ich vermisse meine Heimat. Ich war schon zwei Jahre nicht mehr bei meiner Familie.",
-    "from": "第 39 集"
+    "zh": "第一天在新楼迷路了，向同事求助。",
+    "de": "Ich habe mich heute schon zweimal verlaufen. Kannst du mir sagen, wie ich zum Aufenthaltsraum komme?",
+    "from": "第 40 集"
    },
    {
-    "zh": "讲一讲家人来德国要办的手续。",
-    "de": "Meine Mutter braucht ein Visum. Sie muss den Antrag beim Konsulat stellen und ihren Reisepass mitbringen.",
-    "from": "第 39 集"
+    "zh": "给新同事指路，去楼上的休息室。",
+    "de": "Nimm den Fahrstuhl in die vierte Etage und geh dann geradeaus bis zum Ende. Dort ist der Aufenthaltsraum.",
+    "from": "第 40 集"
    },
    {
-    "zh": "礼貌地向领导请一周假。",
-    "de": "Hätten Sie kurz Zeit? Ich möchte im Januar eine Woche Urlaub beantragen, weil meine Mutter zu Besuch kommt.",
-    "from": "第 39 集"
+    "zh": "向新同事介绍新楼的规定：什么可以、什么禁止、什么不必。",
+    "de": "Auf der Dachterrasse darf man essen, aber man darf dort nicht rauchen. Und man muss nicht mehr zur Kantine laufen.",
+    "from": "第 40 集"
    },
    {
-    "zh": "领导问证明放哪儿了，你说明一下。",
-    "de": "Ich habe die Bescheinigung heute Morgen in Ihr Fach gelegt. Vielleicht liegt sie unter der Post.",
-    "from": "第 39 集"
+    "zh": "问同事：新老板该用 Du 还是 Sie 称呼？",
+    "de": "Wie soll ich den neuen Chef ansprechen – mit Du oder mit Sie? Ich möchte nicht respektlos wirken.",
+    "from": "第 40 集"
    },
    {
-    "zh": "新同事问你怎么来到 LumaTec 的（聊天 → Perfekt）。",
-    "de": "Ich bin vor zwei Jahren nach Köln gezogen und habe hier eine feste Stelle gefunden.",
-    "from": "讲义：过去时 Präteritum"
+    "zh": "会议时间到了，事情还没讨论完。你建议明天继续。",
+    "de": "Ich sage mal so: Die Zeit ist um, aber wir können morgen weitermachen.",
+    "from": "讲义：现在时变位（含不规则）、主谓一致"
    },
    {
-    "zh": "你解释昨天为什么没来开会（情态动词和 haben 说话也用过去时）。",
-    "de": "Tut mir leid, ich konnte gestern nicht kommen – ich hatte einen Arzttermin.",
-    "from": "讲义：过去时 Präteritum"
+    "zh": "新同事问你在 LumaTec 工作多久了、在科隆住多久了。",
+    "de": "Ich arbeite seit zwei Jahren bei LumaTec und wohne seit drei Jahren in Köln.",
+    "from": "讲义：现在时变位（含不规则）、主谓一致"
    },
    {
-    "zh": "同事说会议改期了，你之前不知道。",
-    "de": "Das wusste ich nicht. Ich dachte, das Meeting ist erst morgen.",
-    "from": "讲义：过去时 Präteritum"
+    "zh": "你想找 Wagner 先生谈数据（用 Sie）。",
+    "de": "Herr Wagner, haben Sie morgen kurz Zeit? Ich möchte Ihnen die neuen Zahlen zeigen.",
+    "from": "讲义：现在时变位（含不规则）、主谓一致"
    },
    {
-    "zh": "用「易混词」说 3 句关于你工作的话",
-    "de": "Die Katze frisst, wir essen.",
+    "zh": "用「拼写：字母顺序」说 3 句关于你工作的话",
+    "de": "Bitte beachten Sie die Regeln.",
     "from": "到期弱点"
    },
    {
-    "zh": "用「过去式的形式」说 3 句关于你工作的话",
-    "de": "Sie begann ein Studium und flog dann nach Australien.",
+    "zh": "用「别漏冠词」说 3 句关于你工作的话",
+    "de": "Das letzte Sommerfest war lustig.",
     "from": "到期弱点"
    },
    {
-    "zh": "用「名词的性」说 3 句关于你工作的话",
-    "de": "die Besprechung, der Stil, das Gespräch",
+    "zh": "用「别漏反身代词」说 3 句关于你工作的话",
+    "de": "Ich habe mich über die Verspätung geärgert.",
     "from": "到期弱点"
    }
   ]
  },
  "episode_review": [
   {
+   "n": "39",
+   "title": "妈妈要来科隆",
+   "grammar": "静三动四：Wechselpräpositionen",
+   "video": "https://jiedong726.github.io/Germanlearning/videos/ep39.html",
+   "workbook": "https://jiedong726.github.io/Germanlearning/grammatik/ep39.html",
+   "why": "隔 1 集复习"
+  },
+  {
    "n": "38",
    "title": "公司健康周",
    "grammar": "nicht brauchen … zu",
    "video": "https://jiedong726.github.io/Germanlearning/videos/ep38.html",
    "workbook": "https://jiedong726.github.io/Germanlearning/grammatik/ep38.html",
-   "why": "隔 1 集复习"
-  },
-  {
-   "n": "37",
-   "title": "人生转折点",
-   "grammar": "讲经历：Perfekt / Präteritum",
-   "video": "https://jiedong726.github.io/Germanlearning/videos/ep37.html",
-   "workbook": "https://jiedong726.github.io/Germanlearning/grammatik/ep37.html",
    "why": "隔 2 集复习"
   },
   {
-   "n": "35",
-   "title": "网店开张",
-   "grammar": "je …, desto / umso",
-   "video": "https://jiedong726.github.io/Germanlearning/videos/ep35.html",
-   "workbook": "https://jiedong726.github.io/Germanlearning/grammatik/ep35.html",
+   "n": "36",
+   "title": "招个新助理",
+   "grammar": "da(r)-词 + dass / zu",
+   "video": "https://jiedong726.github.io/Germanlearning/videos/ep36.html",
+   "workbook": "https://jiedong726.github.io/Germanlearning/grammatik/ep36.html",
    "why": "隔 4 集复习"
   },
   {
-   "n": "30",
-   "title": "精读：联系新客户",
-   "grammar": "长句拆解：从句与 zu 不定式",
-   "video": "https://jiedong726.github.io/Germanlearning/videos/ep30.html",
+   "n": "31",
+   "title": "破冰：认错人了",
+   "grammar": "构词：un- / -lich / -schaft",
+   "video": "https://jiedong726.github.io/Germanlearning/videos/ep31.html",
    "workbook": null,
    "why": "隔 7 集复习"
   },
   {
-   "n": "20",
-   "title": "倒霉的一天：搞错与道歉",
-   "grammar": "lassen + 不定式 · 三格反身代词",
-   "video": "https://jiedong726.github.io/Germanlearning/videos/ep20.html",
+   "n": "21",
+   "title": "运动员的故事",
+   "grammar": "过去完成时 + nachdem",
+   "video": "https://jiedong726.github.io/Germanlearning/videos/ep21.html",
    "workbook": null,
    "why": "隔 15 集复习"
   },
   {
-   "n": "05",
-   "title": "季度汇报：业绩数字",
-   "grammar": "数字相关介词 + steigen / sinken",
-   "video": "https://jiedong726.github.io/Germanlearning/videos/ep05.html",
+   "n": "06",
+   "title": "午休 Small Talk",
+   "grammar": "时间从句 als / wenn / bevor",
+   "video": "https://jiedong726.github.io/Germanlearning/videos/ep06.html",
    "workbook": null,
    "why": "隔 30 集复习"
   }
@@ -1078,16 +1102,8 @@
     "zh": "情态动词"
    },
    {
-    "id": "nebensatz",
-    "zh": "从句语序：dass / weil / wenn / ob，动词放句末"
-   },
-   {
     "id": "nom-akk-artikel",
     "zh": "第一 / 四格冠词"
-   },
-   {
-    "id": "perfekt",
-    "zh": "完成时（haben / sein）"
    },
    {
     "id": "praep-akk-dat",
@@ -1111,8 +1127,8 @@
    }
   ],
   "next_lecture": {
-   "id": "praesens",
-   "zh": "现在时变位（含不规则）、主谓一致"
+   "id": "praep-ort",
+   "zh": "地点介词 in / aus / nach / zu / bei"
   }
  },
  "week": {
