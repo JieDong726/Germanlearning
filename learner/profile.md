@@ -32,9 +32,6 @@
   专题：第三格（冠词、名词词尾）（讲义待写）
 - **英语干扰（拼写 / 发音）**（错 2 次，薄弱）：外来词按德语写和读：Technologie（-ie，重音在后）、Disziplin、Konkurrenz；v 在 vegan / vegetarisch 里读 w。  
   例：*Die neue Technologie ist sehr teuer.*
-- **命令式（du / ihr / Sie）**（错 2 次，薄弱）：du：去掉 du 和 -st：du korrigierst → Korrigiere! / du sprichst → Sprich!；ihr：Korrigiert!；Sie：Korrigieren Sie!  
-  例：*Bitte korrigiere meine Aussprache!*  
-  专题：命令式（讲义待写）
 - **sein 后的形容词不变**（错 2 次，薄弱）：形容词放在 sein / werden / bleiben 后面时没有词尾，也不用比较级 -er：Die Aussage ist richtig.  
   例：*Zwei Aussagen können richtig sein.*  
   专题：形容词作表语（Das ist gut.）（讲义待写）
@@ -123,7 +120,6 @@
 | 永远第三格的介词 | 语法 | 3 | 薄弱 | 2026-12-15 |
 | 第三格单数名词不加 -s | 语法 | 2 | 薄弱 | 2026-12-15 |
 | 英语干扰（拼写 / 发音） | 拼写 | 2 | 薄弱 | 2026-12-15 |
-| 命令式（du / ihr / Sie） | 语法 | 2 | 薄弱 | 2026-12-15 |
 | sein 后的形容词不变 | 语法 | 2 | 薄弱 | 2026-12-15 |
 | praep-zeit |  | 2 | 薄弱 | 2026-12-15 |
 | 动词固定搭配的介词 | 语法 | 2 | 薄弱 | 2026-12-16 |
@@ -160,6 +156,7 @@
 | 第二分词的形式 | 语法 | 5 | 巩固中 | 2026-12-19 |
 | dass / zu 前面要先放 da(r)-词 | 语法 | 4 | 巩固中 | 2026-12-18 |
 | 从句里变位动词放句末 | 语法 | 4 | 巩固中 | 2026-12-19 |
+| 命令式（du / ihr / Sie） | 语法 | 3 | 薄弱 | 2026-12-17 |
 | 事物用 da(r)+介词 | 语法 | 2 | 巩固中 | 2026-12-18 |
 | 人用 介词+人称代词 | 语法 | 2 | 巩固中 | 2026-12-18 |
 | interessant / interessiert | 词汇 | 2 | 巩固中 | 2026-12-18 |
@@ -176,6 +173,7 @@
 - 名词的性：词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。
 - wir + 情态动词复数形式：wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。
 - 主谓一致：先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。
+- 命令式（du / ihr / Sie）：du：去掉 du 和 -st：du korrigierst → Korrigiere! / du sprichst → Sprich!；ihr：Korrigiert!；Sie：Korrigieren Sie!
 
 ## 发音清单
 
