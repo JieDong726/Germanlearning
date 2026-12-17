@@ -1,8 +1,8 @@
-# A1–B1 语法树（自动生成，2026-12-16）
+# A1–B1 语法树（自动生成，2026-12-17）
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：缺口 10，薄弱 14，未学 4，学过·未检验 27，基础·未检验 4，巩固中 2；讲义已写 9 / 61。
+统计：缺口 9，薄弱 14，未学 4，学过·未检验 27，基础·未检验 4，巩固中 3；讲义已写 11 / 61。
 
 ## 1 动词与时态
 
@@ -11,10 +11,10 @@
 | A1 | 现在时变位（含不规则）、主谓一致（Präsens） `praesens` | 缺口 | 6 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praesens.html) |  |  |
 | A1 | 情态动词（Modalverben） `modalverben` | 缺口 | 10 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html) | [ep40](https://jiedong726.github.io/Germanlearning/videos/ep40.html) |  |
 | A1 | 可分 / 不可分动词（trennbare Verben） `trennbar` | 薄弱 | 6 |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Trennbare_Verben_Beruf.html) |
-| A1 | 命令式（Imperativ） `imperativ` | 缺口 | 3 |  |  |  |
+| A1 | 命令式（Imperativ） `imperativ` | 缺口 | 3 |  | [ep41](https://jiedong726.github.io/Germanlearning/videos/ep41.html) |  |
 | A2 | 完成时（haben / sein）（Perfekt） `perfekt` | 薄弱 | 11 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep37](https://jiedong726.github.io/Germanlearning/videos/ep37.html) |  |
 | A2 | sein / haben / 情态动词的过去时（Präteritum: sein, haben, Modalverben） `praet-sein-modal` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html) | [ep22](https://jiedong726.github.io/Germanlearning/videos/ep22.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
-| A2 | 反身动词（reflexive Verben） `reflexiv` | 缺口 | 4 |  | [ep02](https://jiedong726.github.io/Germanlearning/videos/ep02.html) [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
+| A2 | 反身动词（reflexive Verben） `reflexiv` | 巩固中 | 4 |  | [ep02](https://jiedong726.github.io/Germanlearning/videos/ep02.html) [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
 | A2 | würde / hätte / wäre / könnte 礼貌说法（höfliche Bitten mit Konjunktiv II） `wuerde-hoeflich` | 薄弱 | 1 |  | [ep07](https://jiedong726.github.io/Germanlearning/videos/ep07.html) |  |
 | B1 | 过去时 Präteritum（Präteritum） `praeteritum` | 缺口 | 12 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praeteritum.html) | [ep04](https://jiedong726.github.io/Germanlearning/videos/ep04.html) [ep37](https://jiedong726.github.io/Germanlearning/videos/ep37.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Praeteritum_Beruf_Training.html) |
 | B1 | 过去完成时（Plusquamperfekt） `plusquamperfekt` | 学过·未检验 |  |  | [ep21](https://jiedong726.github.io/Germanlearning/videos/ep21.html) |  |
@@ -67,8 +67,8 @@
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
 | A1 | 时间介词 am / um / im / von … bis（temporale Präpositionen） `praep-zeit` | 学过·未检验 |  |  | [ep29](https://jiedong726.github.io/Germanlearning/videos/ep29.html) |  |
-| A1 | 地点介词 in / aus / nach / zu / bei（lokale Präpositionen） `praep-ort` | 缺口 | 4 |  | [ep39](https://jiedong726.github.io/Germanlearning/videos/ep39.html) |  |
-| A2 | 四格介词和三格介词（Präpositionen mit Akk. / Dat.） `praep-akk-dat` | 缺口 | 3 |  | [ep05](https://jiedong726.github.io/Germanlearning/videos/ep05.html) |  |
+| A1 | 地点介词 in / aus / nach / zu / bei（lokale Präpositionen） `praep-ort` | 缺口 | 4 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praep-ort.html) | [ep39](https://jiedong726.github.io/Germanlearning/videos/ep39.html) |  |
+| A2 | 四格介词和三格介词（Präpositionen mit Akk. / Dat.） `praep-akk-dat` | 缺口 | 3 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praep-ort.html) | [ep05](https://jiedong726.github.io/Germanlearning/videos/ep05.html) |  |
 | A2 | 双向介词（stellen / stehen）（Wechselpräpositionen） `wechselpraep` | 学过·未检验 |  |  | [ep39](https://jiedong726.github.io/Germanlearning/videos/ep39.html) |  |
 | B1 | 二格介词（wegen / trotz / während / innerhalb）（Präpositionen mit Genitiv） `praep-genitiv` | 学过·未检验 |  |  | [ep17](https://jiedong726.github.io/Germanlearning/videos/ep17.html) [ep24](https://jiedong726.github.io/Germanlearning/videos/ep24.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer.Genitive.html) |
 
