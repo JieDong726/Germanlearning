@@ -1,29 +1,15 @@
-# 德语学习档案（自动生成，2026-12-19）
+# 德语学习档案（自动生成，2026-12-20）
 
 给 Muse / Claude：这是学习者的弱点模型。数据来自每天的错题集，按间隔重复安排复习（1→2→4→7→15→30→60 天；一错就回到第 1 天）。
 
 ## 今天该复习的弱点
 
-- **完成时：haben 还是 sein**（错 5 次，巩固中）：sein：位置移动或状态变化（gehen, umziehen, einziehen, passieren, werden, folgen, bleiben）；其余大多用 haben（leben, kündigen, bekommen, arbeiten）。  
-  例：*In meinem Leben ist so viel passiert. Meine Stelle habe ich gekündigt.*  
-  专题：完成时（haben / sein） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html)
-- **第二分词的形式**（错 5 次，巩固中）：规则 ge-…-t（gelebt）；不规则 ge-…-en（begonnen, gestanden）；-ieren 和 be-/er-/ver-/ent- 不加 ge-（passiert, bekommen, erhalten）；可分动词 ge 在中间（umgezogen, abgeschlossen）。  
-  例：*Ich habe das Geld erhalten und bin umgezogen.*  
-  专题：完成时（haben / sein） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html)
-- **从句里变位动词放句末**（错 4 次，巩固中）：dass / wenn / weil 从句：变位动词放最后；完成时 hat/ist 在分词之后；情态动词在不定式之后。  
-  例：*…, dass das Paket gestern angekommen ist. / …, dass ich gut Deutsch sprechen kann.*  
-  专题：从句语序：dass / weil / wenn / ob，动词放句末（讲义待写）
-- **命令式（du / ihr / Sie）**（错 3 次，薄弱）：du：去掉 du 和 -st：du korrigierst → Korrigiere! / du sprichst → Sprich!；ihr：Korrigiert!；Sie：Korrigieren Sie!  
-  例：*Bitte korrigiere meine Aussprache!*  
-  专题：命令式 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/imperativ.html)
-- **praep-zeit**（错 2 次，薄弱）：
-- **动词固定搭配的介词**（错 2 次，薄弱）：介词跟动词走，要整块记：sich vorbereiten auf, sich kümmern um, sich entscheiden für, verzichten auf, sich einigen auf, sich fürchten vor + D, sich ärgern über。  
-  例：*Ich bereite mich auf das Gespräch vor.*  
-  专题：介词动词体系（sich freuen auf …） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html)
-- **间接疑问句：动词放句末**（错 2 次，薄弱）：Ich weiß nicht / Können Sie mir sagen + was / wann / wo / wie / ob …：从句里变位动词放最后，主语在疑问词后面。  
-  例：*Können Sie mir sagen, wann das Gespräch beginnt?*  
-  专题：间接疑问句（讲义待写）
-- **阅读理解：别只按关键词配对**（错 2 次，薄弱）：选标题时先找原文里的比较（mehr / weniger / größer geworden）和否定（kein / nicht / keine Angst），关键词一样不代表意思一样。
+- **别漏反身代词**（错 4 次，巩固中）：sich ärgern / sich freuen / sich erinnern / sich kümmern / sich einigen 在完成时也要带 mich/dich/uns：Ich habe mich geärgert。不是反身的动词（sprechen）不要加。  
+  例：*Ich habe mich über die Verspätung geärgert.*  
+  专题：反身动词（讲义待写）
+- **情态动词 + 不定式（不加 zu）**（错 4 次，巩固中）：können / müssen / sollen / wollen / dürfen / möchten：第二位变位，另一个动词用原形放句末，不加 zu，不用分词；可分动词在句末合写（aussehen, vorbereiten）。  
+  例：*Der Bewerber soll sich gut vorbereiten und freundlich wirken.*  
+  专题：情态动词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html)
 - **recht haben 还是 richtig sein**（错 2 次，薄弱）：说人对：Du hast recht.；说答案、句子对：Das ist richtig. / A und B sind richtig.  
   例：*Ich glaube, du hast recht – Antwort B ist richtig.*
 - **事物用 da(r)+介词**（错 2 次，巩固中）：代替一件事物时用 da(r)+介词：an dem Training → daran, auf die Reisen → darauf。元音开头的介词加 r。  
@@ -37,9 +23,12 @@
   专题：分词作形容词（interessant / interessiert）（讲义待写）
 - **第三格单数名词不加 -s**（错 2 次，薄弱）：von meinem Training（单数），-s 只在复数或第二格（des Trainings）。  
   例：*Ich erzähle dir von meinem Bewerbungstraining.*  
-  专题：第三格（冠词、名词词尾）（讲义待写）
+  专题：第三格（冠词、名词词尾） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dativ.html)
 - **英语干扰（拼写 / 发音）**（错 2 次，薄弱）：外来词按德语写和读：Technologie（-ie，重音在后）、Disziplin、Konkurrenz；v 在 vegan / vegetarisch 里读 w。  
   例：*Die neue Technologie ist sehr teuer.*
+- **sein 后的形容词不变**（错 2 次，薄弱）：形容词放在 sein / werden / bleiben 后面时没有词尾，也不用比较级 -er：Die Aussage ist richtig.  
+  例：*Zwei Aussagen können richtig sein.*  
+  专题：形容词作表语（Das ist gut.） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html)
 - **信件称呼**（错 1 次，薄弱）：Liebe + 女性名字，Lieber + 男性名字；正式：Sehr geehrte Frau …, Sehr geehrter Herr …  
   例：*Liebe Theresa, lieber Marco,*  
   专题：形容词变格（定冠词 / 不定冠词 / 无冠词） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html)
@@ -78,7 +67,7 @@
   专题：第一 / 四格冠词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html)
 - **两个宾语：人用第三格、物用第四格**（错 1 次，薄弱）：jemandem (Dat.) etwas (Akk.) anbieten / geben / zeigen / schenken：人在前用第三格，物用第四格。  
   例：*Er bot ihr einen interessanten Job an.*  
-  专题：第三格（冠词、名词词尾）（讲义待写）
+  专题：第三格（冠词、名词词尾） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dativ.html)
 - **数字拼写**（错 1 次，薄弱）：neun（9）结尾有 n；neu = 新的。  
   例：*Klasse neun b*
 - **比较级**（错 1 次，薄弱）：请别人放慢/大声：langsamer, lauter, deutlicher。  
@@ -92,10 +81,10 @@
   专题：主句动词第二位与倒装（讲义待写）
 - **代词用第几格（mich / mir）**（错 1 次，薄弱）：etwas macht mich glücklich（第四格）；etwas macht mir Spaß（第三格）；helfen + mir（第三格）。  
   例：*Sport macht mich glücklich und macht mir Spaß.*  
-  专题：人称代词第三格（讲义待写）
+  专题：人称代词第三格 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dativ.html)
 - **第三格复数：den + 名词加 -n**（错 1 次，薄弱）：第三格复数冠词 den / meinen / seinen，名词加 -n（已以 -n 或 -s 结尾的不加）：zu seinen Freunden, in den nächsten Jahren。  
   例：*Am Wochenende fährt er zu seinen Freunden.*  
-  专题：第三格（冠词、名词词尾）（讲义待写）
+  专题：第三格（冠词、名词词尾） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dativ.html)
 - **gern 表示喜欢做某事**（错 1 次，薄弱）：喜欢做某事：动词变位 + gern（Ich backe gern Kuchen.）；mögen + 名词（Ich mag Kuchen.）。  
   例：*Ich backe sehr gern Kuchen.*  
   专题：主句动词第二位与倒装（讲义待写）
@@ -105,20 +94,15 @@
 | 弱点 | 类别 | 错误次数 | 状态 | 下次复习 |
 |---|---|---|---|---|
 | 发音 | 发音 | 35 | 薄弱 | 2026-12-13 |
-| 完成时：haben 还是 sein | 语法 | 5 | 巩固中 | 2026-12-19 |
-| 第二分词的形式 | 语法 | 5 | 巩固中 | 2026-12-19 |
-| 从句里变位动词放句末 | 语法 | 4 | 巩固中 | 2026-12-19 |
-| 命令式（du / ihr / Sie） | 语法 | 3 | 薄弱 | 2026-12-19 |
-| praep-zeit |  | 2 | 薄弱 | 2026-12-15 |
-| 动词固定搭配的介词 | 语法 | 2 | 薄弱 | 2026-12-16 |
-| 间接疑问句：动词放句末 | 语法 | 2 | 薄弱 | 2026-12-16 |
-| 阅读理解：别只按关键词配对 | 阅读 | 2 | 薄弱 | 2026-12-16 |
+| 别漏反身代词 | 语法 | 4 | 巩固中 | 2026-12-20 |
+| 情态动词 + 不定式（不加 zu） | 语法 | 4 | 巩固中 | 2026-12-20 |
 | recht haben 还是 richtig sein | 词汇 | 2 | 薄弱 | 2026-12-16 |
 | 事物用 da(r)+介词 | 语法 | 2 | 巩固中 | 2026-12-18 |
 | 人用 介词+人称代词 | 语法 | 2 | 巩固中 | 2026-12-18 |
 | interessant / interessiert | 词汇 | 2 | 巩固中 | 2026-12-18 |
 | 第三格单数名词不加 -s | 语法 | 2 | 薄弱 | 2026-12-19 |
 | 英语干扰（拼写 / 发音） | 拼写 | 2 | 薄弱 | 2026-12-19 |
+| sein 后的形容词不变 | 语法 | 2 | 薄弱 | 2026-12-20 |
 | 信件称呼 | 语法 | 1 | 薄弱 | 2026-12-12 |
 | 介词后的格 | 语法 | 1 | 薄弱 | 2026-12-12 |
 | wo(r)-问句 | 语法 | 1 | 薄弱 | 2026-12-12 |
@@ -146,19 +130,20 @@
 | wir + 情态动词复数形式 | 语法 | 6 | 巩固中 | 2026-12-21 |
 | 拼写：字母顺序 | 拼写 | 6 | 巩固中 | 2026-12-22 |
 | 主谓一致 | 语法 | 5 | 巩固中 | 2026-12-21 |
-| 别漏反身代词 | 语法 | 4 | 巩固中 | 2026-12-20 |
-| 情态动词 + 不定式（不加 zu） | 语法 | 4 | 巩固中 | 2026-12-20 |
+| 完成时：haben 还是 sein | 语法 | 5 | 巩固中 | 2026-12-26 |
+| 第二分词的形式 | 语法 | 5 | 巩固中 | 2026-12-26 |
 | 别漏冠词 | 语法 | 4 | 巩固中 | 2026-12-22 |
 | 介词选择（工作场景） | 语法 | 4 | 巩固中 | 2026-12-22 |
 | dass / zu 前面要先放 da(r)-词 | 语法 | 4 | 巩固中 | 2026-12-25 |
+| 从句里变位动词放句末 | 语法 | 4 | 巩固中 | 2026-12-26 |
 | 形容词词尾（无冠词） | 语法 | 3 | 巩固中 | 2026-12-22 |
 | 名词和动词分清 | 词汇 | 3 | 巩固中 | 2026-12-22 |
 | 永远第三格的介词 | 语法 | 3 | 巩固中 | 2026-12-22 |
-| sein 后的形容词不变 | 语法 | 2 | 薄弱 | 2026-12-20 |
-
-## 需要补的语法（错 ≥3 次且还没巩固）
-
-- 命令式（du / ihr / Sie）：du：去掉 du 和 -st：du korrigierst → Korrigiere! / du sprichst → Sprich!；ihr：Korrigiert!；Sie：Korrigieren Sie!
+| 命令式（du / ihr / Sie） | 语法 | 3 | 巩固中 | 2026-12-23 |
+| praep-zeit |  | 2 | 薄弱 | 2026-12-21 |
+| 动词固定搭配的介词 | 语法 | 2 | 巩固中 | 2026-12-23 |
+| 间接疑问句：动词放句末 | 语法 | 2 | 巩固中 | 2026-12-23 |
+| 阅读理解：别只按关键词配对 | 阅读 | 2 | 巩固中 | 2026-12-23 |
 
 ## 发音清单
 

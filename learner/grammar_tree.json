@@ -275,7 +275,9 @@
    "level": "B1",
    "zh": "第二格",
    "de": "Genitiv",
-   "videos": [],
+   "videos": [
+    "44"
+   ],
    "pages": [
     "B1.1. Grammer.Genitive.html"
    ]
@@ -482,7 +484,8 @@
    "de": "Präpositionen mit Genitiv",
    "videos": [
     "17",
-    "24"
+    "24",
+    "44"
    ],
    "pages": [
     "B1.1. Grammer.Genitive.html"
