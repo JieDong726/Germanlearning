@@ -1,34 +1,27 @@
-# 德语学习档案（自动生成，2026-12-20）
+# 德语学习档案（自动生成，2026-12-21）
 
 给 Muse / Claude：这是学习者的弱点模型。数据来自每天的错题集，按间隔重复安排复习（1→2→4→7→15→30→60 天；一错就回到第 1 天）。
 
 ## 今天该复习的弱点
 
-- **别漏反身代词**（错 4 次，巩固中）：sich ärgern / sich freuen / sich erinnern / sich kümmern / sich einigen 在完成时也要带 mich/dich/uns：Ich habe mich geärgert。不是反身的动词（sprechen）不要加。  
-  例：*Ich habe mich über die Verspätung geärgert.*  
-  专题：反身动词（讲义待写）
-- **情态动词 + 不定式（不加 zu）**（错 4 次，巩固中）：können / müssen / sollen / wollen / dürfen / möchten：第二位变位，另一个动词用原形放句末，不加 zu，不用分词；可分动词在句末合写（aussehen, vorbereiten）。  
-  例：*Der Bewerber soll sich gut vorbereiten und freundlich wirken.*  
+- **易混词**（错 23 次，巩固中）：essen（人）/ fressen（动物）；vermissen 想念 / überspringen 跳过；Termin 约定时间 / Training 培训。  
+  例：*Die Katze frisst, wir essen.*
+- **过去式的形式**（错 12 次，巩固中）：规则：词干 + -te（arbeitete）；不规则要背（begann, flog, traf, schloss … ab, stand, erhielt, gab）；er/sie/es 没有词尾；可分前缀放句末。  
+  例：*Sie begann ein Studium und flog dann nach Australien.*  
+  专题：过去时 Präteritum → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praeteritum.html)
+- **名词的性**（错 7 次，巩固中）：词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。  
+  例：*die Besprechung, der Stil, das Gespräch*  
+  专题：名词的性与复数 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html)
+- **wir + 情态动词复数形式**（错 6 次，巩固中）：wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。  
+  例：*Wir können morgen weitermachen.*  
   专题：情态动词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html)
-- **recht haben 还是 richtig sein**（错 2 次，薄弱）：说人对：Du hast recht.；说答案、句子对：Das ist richtig. / A und B sind richtig.  
-  例：*Ich glaube, du hast recht – Antwort B ist richtig.*
-- **事物用 da(r)+介词**（错 2 次，巩固中）：代替一件事物时用 da(r)+介词：an dem Training → daran, auf die Reisen → darauf。元音开头的介词加 r。  
-  例：*Das Training war gut. Ich habe gern daran teilgenommen.*  
-  专题：da(r)- / wo(r)- 与「介词 + 人称代词」 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html)
-- **人用 介词+人称代词**（错 2 次，巩固中）：代替人时不用 da(r)-词，而是 介词 + 人称代词（格跟着介词走）：an Marco → an ihn, für Theresa → für sie / für dich。  
-  例：*Erinnerst du dich an Frau Brandt? – Ja, ich erinnere mich gut an sie.*  
-  专题：da(r)- / wo(r)- 与「介词 + 人称代词」 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html)
-- **interessant / interessiert**（错 2 次，巩固中）：interessant = 某事有意思；interessiert = 某人感兴趣（sich interessieren → interessiert）。  
-  例：*Der Vortrag war interessant. Er hat sich sehr für das Thema interessiert.*  
-  专题：分词作形容词（interessant / interessiert）（讲义待写）
-- **第三格单数名词不加 -s**（错 2 次，薄弱）：von meinem Training（单数），-s 只在复数或第二格（des Trainings）。  
-  例：*Ich erzähle dir von meinem Bewerbungstraining.*  
-  专题：第三格（冠词、名词词尾） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dativ.html)
-- **英语干扰（拼写 / 发音）**（错 2 次，薄弱）：外来词按德语写和读：Technologie（-ie，重音在后）、Disziplin、Konkurrenz；v 在 vegan / vegetarisch 里读 w。  
-  例：*Die neue Technologie ist sehr teuer.*
+- **主谓一致**（错 5 次，巩固中）：先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。  
+  例：*Ich hoffe, dass die Konferenz ein Erfolg wird.*  
+  专题：现在时变位（含不规则）、主谓一致 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praesens.html)
 - **sein 后的形容词不变**（错 2 次，薄弱）：形容词放在 sein / werden / bleiben 后面时没有词尾，也不用比较级 -er：Die Aussage ist richtig.  
   例：*Zwei Aussagen können richtig sein.*  
   专题：形容词作表语（Das ist gut.） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html)
+- **praep-zeit**（错 2 次，薄弱）：
 - **信件称呼**（错 1 次，薄弱）：Liebe + 女性名字，Lieber + 男性名字；正式：Sehr geehrte Frau …, Sehr geehrter Herr …  
   例：*Liebe Theresa, lieber Marco,*  
   专题：形容词变格（定冠词 / 不定冠词 / 无冠词） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html)
@@ -94,15 +87,13 @@
 | 弱点 | 类别 | 错误次数 | 状态 | 下次复习 |
 |---|---|---|---|---|
 | 发音 | 发音 | 35 | 薄弱 | 2026-12-13 |
-| 别漏反身代词 | 语法 | 4 | 巩固中 | 2026-12-20 |
-| 情态动词 + 不定式（不加 zu） | 语法 | 4 | 巩固中 | 2026-12-20 |
-| recht haben 还是 richtig sein | 词汇 | 2 | 薄弱 | 2026-12-16 |
-| 事物用 da(r)+介词 | 语法 | 2 | 巩固中 | 2026-12-18 |
-| 人用 介词+人称代词 | 语法 | 2 | 巩固中 | 2026-12-18 |
-| interessant / interessiert | 词汇 | 2 | 巩固中 | 2026-12-18 |
-| 第三格单数名词不加 -s | 语法 | 2 | 薄弱 | 2026-12-19 |
-| 英语干扰（拼写 / 发音） | 拼写 | 2 | 薄弱 | 2026-12-19 |
+| 易混词 | 词汇 | 23 | 巩固中 | 2026-12-21 |
+| 过去式的形式 | 语法 | 12 | 巩固中 | 2026-12-21 |
+| 名词的性 | 语法 | 7 | 巩固中 | 2026-12-21 |
+| wir + 情态动词复数形式 | 语法 | 6 | 巩固中 | 2026-12-21 |
+| 主谓一致 | 语法 | 5 | 巩固中 | 2026-12-21 |
 | sein 后的形容词不变 | 语法 | 2 | 薄弱 | 2026-12-20 |
+| praep-zeit |  | 2 | 薄弱 | 2026-12-21 |
 | 信件称呼 | 语法 | 1 | 薄弱 | 2026-12-12 |
 | 介词后的格 | 语法 | 1 | 薄弱 | 2026-12-12 |
 | wo(r)-问句 | 语法 | 1 | 薄弱 | 2026-12-12 |
@@ -124,26 +115,28 @@
 | 代词用第几格（mich / mir） | 语法 | 1 | 薄弱 | 2026-12-15 |
 | 第三格复数：den + 名词加 -n | 语法 | 1 | 薄弱 | 2026-12-15 |
 | gern 表示喜欢做某事 | 语法 | 1 | 薄弱 | 2026-12-15 |
-| 易混词 | 词汇 | 23 | 巩固中 | 2026-12-21 |
-| 过去式的形式 | 语法 | 12 | 巩固中 | 2026-12-21 |
-| 名词的性 | 语法 | 7 | 巩固中 | 2026-12-21 |
-| wir + 情态动词复数形式 | 语法 | 6 | 巩固中 | 2026-12-21 |
 | 拼写：字母顺序 | 拼写 | 6 | 巩固中 | 2026-12-22 |
-| 主谓一致 | 语法 | 5 | 巩固中 | 2026-12-21 |
 | 完成时：haben 还是 sein | 语法 | 5 | 巩固中 | 2026-12-26 |
 | 第二分词的形式 | 语法 | 5 | 巩固中 | 2026-12-26 |
 | 别漏冠词 | 语法 | 4 | 巩固中 | 2026-12-22 |
 | 介词选择（工作场景） | 语法 | 4 | 巩固中 | 2026-12-22 |
 | dass / zu 前面要先放 da(r)-词 | 语法 | 4 | 巩固中 | 2026-12-25 |
 | 从句里变位动词放句末 | 语法 | 4 | 巩固中 | 2026-12-26 |
+| 别漏反身代词 | 语法 | 4 | 巩固中 | 2026-12-27 |
+| 情态动词 + 不定式（不加 zu） | 语法 | 4 | 巩固中 | 2026-12-27 |
 | 形容词词尾（无冠词） | 语法 | 3 | 巩固中 | 2026-12-22 |
 | 名词和动词分清 | 词汇 | 3 | 巩固中 | 2026-12-22 |
 | 永远第三格的介词 | 语法 | 3 | 巩固中 | 2026-12-22 |
 | 命令式（du / ihr / Sie） | 语法 | 3 | 巩固中 | 2026-12-23 |
-| praep-zeit |  | 2 | 薄弱 | 2026-12-21 |
 | 动词固定搭配的介词 | 语法 | 2 | 巩固中 | 2026-12-23 |
 | 间接疑问句：动词放句末 | 语法 | 2 | 巩固中 | 2026-12-23 |
 | 阅读理解：别只按关键词配对 | 阅读 | 2 | 巩固中 | 2026-12-23 |
+| 第三格单数名词不加 -s | 语法 | 2 | 巩固中 | 2026-12-24 |
+| 英语干扰（拼写 / 发音） | 拼写 | 2 | 巩固中 | 2026-12-24 |
+| recht haben 还是 richtig sein | 词汇 | 2 | 巩固中 | 2026-12-24 |
+| 事物用 da(r)+介词 | 语法 | 2 | 巩固中 | 2026-12-27 |
+| 人用 介词+人称代词 | 语法 | 2 | 巩固中 | 2026-12-27 |
+| interessant / interessiert | 词汇 | 2 | 巩固中 | 2026-12-27 |
 
 ## 发音清单
 

@@ -738,7 +738,7 @@ Erzähl doch mal.,,Ausdruck,说来听听,,,听力（Netzwerk 1.27）,2026-12-11,
 der Vorstand,"der, ¨-e",Nomen,董事会，管理委员会（执行层）,,,工作（年终大会词库）,2026-12-11,unused,
 das Vorstandsmitglied,"das, -er",Nomen,董事会成员,,,工作（年终大会词库）,2026-12-11,unused,
 der/die CEO / der/die Vorstandsvorsitzende,der/die,Nomen,首席执行官 / 董事会主席,,,工作（年终大会词库）,2026-12-11,unused,
-die Geschäftsleitung,"die, -en",Nomen,管理层，经营管理团队,,,工作（年终大会词库）,2026-12-11,unused,
+die Geschäftsleitung,"die, -en",Nomen,管理层，经营管理团队,,,工作（年终大会词库）,2026-12-11,used,ep45
 die Führungskraft,"die, ¨-e",Nomen,管理者，领导,,,工作（年终大会词库）,2026-12-11,unused,
 "der Vorgänger / die Vorgängerin, -nen","der, -",Nomen,前任,,,工作（年终大会词库）,2026-12-11,unused,
 die Amtszeit,"die, -en",Nomen,任期,,,工作（年终大会词库）,2026-12-11,unused,
@@ -757,29 +757,29 @@ die Mitarbeitenden (Pl.) / der Mitarbeiter,"die, -",Nomen,员工,,,工作（年�
 der Lieferant,"der, -en",Nomen,供应商（n 变格：den Lieferanten）,,,工作（年终大会词库）,2026-12-11,unused,
 die Lieferkette,"die, -n",Nomen,供应链,,,工作（年终大会词库）,2026-12-11,unused,
 im Privatbesitz sein / privat geführt,,Ausdruck,私人所有 / 私人经营,,,工作（年终大会词库）,2026-12-11,unused,
-das Silo,"das, -s",Nomen,部门壁垒，各自为政,,,工作（年终大会词库）,2026-12-11,unused,
-crossfunktional / bereichsübergreifend,,Ausdruck,跨职能的 / 跨部门的,,,工作（年终大会词库）,2026-12-11,unused,
-den Umsatz steigern / generieren,,Ausdruck,提高营业额 / 创造营业额,,,工作（年终大会词库）,2026-12-11,unused,
-das Geschäftsjahr (GJ),"das, -e",Nomen,财年,,,工作（年终大会词库）,2026-12-11,unused,
-ein Geschäftsjahr abschließen,,Ausdruck,结束一个财年，完成财年结算,,,工作（年终大会词库）,2026-12-11,unused,
-das Ergebnis,"das, -se",Nomen,业绩结果，利润,,,工作（年终大会词库）,2026-12-11,unused,
+das Silo,"das, -s",Nomen,部门壁垒，各自为政,,,工作（年终大会词库）,2026-12-11,used,ep45
+crossfunktional / bereichsübergreifend,,Ausdruck,跨职能的 / 跨部门的,,,工作（年终大会词库）,2026-12-11,used,ep45
+den Umsatz steigern / generieren,,Ausdruck,提高营业额 / 创造营业额,,,工作（年终大会词库）,2026-12-11,used,ep45
+das Geschäftsjahr (GJ),"das, -e",Nomen,财年,,,工作（年终大会词库）,2026-12-11,used,ep45
+ein Geschäftsjahr abschließen,,Ausdruck,结束一个财年，完成财年结算,,,工作（年终大会词库）,2026-12-11,used,ep45
+das Ergebnis,"das, -se",Nomen,业绩结果，利润,,,工作（年终大会词库）,2026-12-11,used,ep45
 die Ergebnisverantwortung (Sg.),die,Nomen,业绩责任,,,工作（年终大会词库）,2026-12-11,unused,
-die Profitabilität (Sg.),die,Nomen,盈利能力,,,工作（年终大会词库）,2026-12-11,unused,
-der Prozentpunkt,"der, -e",Nomen,百分点,,,工作（年终大会词库）,2026-12-11,unused,
-die Kennzahl / Kennziffer,"die, -en",Nomen,指标，KPI,,,工作（年终大会词库）,2026-12-11,unused,
+die Profitabilität (Sg.),die,Nomen,盈利能力,,,工作（年终大会词库）,2026-12-11,used,ep45
+der Prozentpunkt,"der, -e",Nomen,百分点,,,工作（年终大会词库）,2026-12-11,used,ep45
+die Kennzahl / Kennziffer,"die, -en",Nomen,指标，KPI,,,工作（年终大会词库）,2026-12-11,used,ep45
 der Reputationsscore,"der, -s",Nomen,声誉评分,,,工作（年终大会词库）,2026-12-11,unused,
 die Kosten (Pl.),die,Nomen,成本，费用,,,工作（年终大会词库）,2026-12-11,unused,
-die Reichweite,"die, -n",Nomen,触达量，覆盖人数,,,工作（年终大会词库）,2026-12-11,unused,
+die Reichweite,"die, -n",Nomen,触达量，覆盖人数,,,工作（年终大会词库）,2026-12-11,used,ep45
 die Impression,"die, -en",Nomen,曝光次数,,,工作（年终大会词库）,2026-12-11,unused,
 der Abverkauf,"der, ¨-e",Nomen,销售，卖出（尤指促销商品）,,,工作（年终大会词库）,2026-12-11,unused,
-die Abverkaufsquote / der Abverkaufsgrad,die,Nomen,售罄率,,,工作（年终大会词库）,2026-12-11,unused,
+die Abverkaufsquote / der Abverkaufsgrad,die,Nomen,售罄率,,,工作（年终大会词库）,2026-12-11,used,ep45
 der Bon / der Kassenbon,"der, -s",Nomen,收银小票,,,工作（年终大会词库）,2026-12-11,unused,
-im Durchschnitt / durchschnittlich,,Ausdruck,平均,,,工作（年终大会词库）,2026-12-11,unused,
-der Planwert,"der, -e",Nomen,计划值,,,工作（年终大会词库）,2026-12-11,unused,
-die Schwelle,"die, -n",Nomen,门槛,,,工作（年终大会词库）,2026-12-11,unused,
+im Durchschnitt / durchschnittlich,,Ausdruck,平均,,,工作（年终大会词库）,2026-12-11,used,ep45
+der Planwert,"der, -e",Nomen,计划值,,,工作（年终大会词库）,2026-12-11,used,ep45
+die Schwelle,"die, -n",Nomen,门槛,,,工作（年终大会词库）,2026-12-11,used,ep45
 die Skalierung (Sg.) / skalieren,die,Nomen,规模化 / 扩大规模,,,工作（年终大会词库）,2026-12-11,unused,
 der Marktführer / die Marktführerschaft,"der, -",Nomen,市场领导者 / 市场领导地位,,,工作（年终大会词库）,2026-12-11,unused,
-der Wettbewerber,"der, -",Nomen,竞争对手,,,工作（年终大会词库）,2026-12-11,unused,
+der Wettbewerber,"der, -",Nomen,竞争对手,,,工作（年终大会词库）,2026-12-11,used,ep45
 die Strategie,"die, -n",Nomen,战略,,,工作（年终大会词库）,2026-12-11,unused,
 das Strategiefeld,"das, -er",Nomen,战略领域,,,工作（年终大会词库）,2026-12-11,unused,
 die Vision,"die, -en",Nomen,愿景,,,工作（年终大会词库）,2026-12-11,unused,
@@ -877,7 +877,7 @@ weggehen wie warme Semmeln,,Ausdruck,卖得飞快,,,工作（年终大会词库�
 sich auf etw. (A) auswirken,,Ausdruck,对……产生影响,,,工作（年终大会词库）,2026-12-11,unused,
 sich auszahlen / sich lohnen,,Ausdruck,得到回报 / 值得,,,工作（年终大会词库）,2026-12-11,unused,
 etw. Revue passieren lassen,,Ausdruck,回顾,,,工作（年终大会词库）,2026-12-11,unused,
-etw. ins Verhältnis setzen / einordnen,,Ausdruck,把……放到参照里看,,,工作（年终大会词库）,2026-12-11,unused,
+etw. ins Verhältnis setzen / einordnen,,Ausdruck,把……放到参照里看,,,工作（年终大会词库）,2026-12-11,used,ep45
 sich (D) etw. auf der Zunge zergehen lassen,,Ausdruck,细细品味（一个数字或一句话）,,,工作（年终大会词库）,2026-12-11,unused,
 den Kunden im Fokus haben,,Ausdruck,以顾客为焦点,,,工作（年终大会词库）,2026-12-11,unused,
 am Puls sein,,Ausdruck,把握脉搏，了解一线情况,,,工作（年终大会词库）,2026-12-11,unused,
@@ -891,7 +891,7 @@ für etw. (A) stehen,,Ausdruck,代表……,,,工作（年终大会词库）,202
 Hut ab! / Chapeau!,,Ausdruck,致敬，佩服,,,工作（年终大会词库）,2026-12-11,unused,
 durch die Bank,,Ausdruck,全部，一律,,,工作（年终大会词库）,2026-12-11,unused,
 nicht zu unterschätzen,,Ausdruck,不容小觑,,,工作（年终大会词库）,2026-12-11,unused,
-am Ende des Tages / im Endeffekt,,Ausdruck,归根结底,,,工作（年终大会词库）,2026-12-11,unused,
+am Ende des Tages / im Endeffekt,,Ausdruck,归根结底,,,工作（年终大会词库）,2026-12-11,used,ep45
 last but not least,,Ausdruck,最后但同样重要,,,工作（年终大会词库）,2026-12-11,unused,
 more to come,,Ausdruck,后面还有更多,,,工作（年终大会词库）,2026-12-11,unused,
 kein Zufall sein,,Ausdruck,不是偶然,,,工作（年终大会词库）,2026-12-11,unused,
@@ -1034,8 +1034,8 @@ sich verlaufen,"verläuft sich, verlief sich, hat sich verlaufen",Verb,（走路
 sich verfahren,"verfährt sich, verfuhr sich, hat sich verfahren",Verb,（开车）走错路,Ohne Navi habe ich mich verfahren.,没有导航我开错了路。,错题集,2026-12-15,used,ep43
 geradeaus,,Adverb,直走，一直往前,Gehen Sie geradeaus bis zum Fahrstuhl.,一直往前走到电梯。,错题集,2026-12-15,used,ep40
 vorwärts / rückwärts,,Adverb,向前 / 向后,Er parkt rückwärts ein.,他倒车入库。,错题集,2026-12-15,used,ep44
-seitwärts / zur Seite,,Adverb,向侧面 / 到一边,Bitte treten Sie kurz zur Seite.,请您稍微让一下。,错题集,2026-12-15,unused,
-aufwärts / abwärts,,Adverb,向上 / 向下,Mit dem Projekt geht es endlich aufwärts.,项目终于有起色了。,错题集,2026-12-15,unused,
+seitwärts / zur Seite,,Adverb,向侧面 / 到一边,Bitte treten Sie kurz zur Seite.,请您稍微让一下。,错题集,2026-12-15,used,ep45
+aufwärts / abwärts,,Adverb,向上 / 向下,Mit dem Projekt geht es endlich aufwärts.,项目终于有起色了。,错题集,2026-12-15,used,ep45
 die Gestaltung,"die, -en",Nomen,设计，布置（die offene Gestaltung 开放式布局）,Die offene Gestaltung des Büros gefällt mir.,我喜欢办公室的开放式布局。,错题集,2026-12-15,used,ep43
 der Aufenthaltsraum,"der, -räume",Nomen,休息室,In der Pause sitzen wir im Aufenthaltsraum.,休息时我们坐在休息室。,错题集,2026-12-15,used,ep40
 der Geschäftsführer / die Geschäftsführerin,"der, - / die, -nen",Nomen,总经理,Die Geschäftsführerin sitzt im fünften Stock.,总经理在五楼。,错题集,2026-12-15,used,ep43
