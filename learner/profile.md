@@ -1,30 +1,26 @@
-# 德语学习档案（自动生成，2026-12-21）
+# 德语学习档案（自动生成，2026-12-22）
 
 给 Muse / Claude：这是学习者的弱点模型。数据来自每天的错题集，按间隔重复安排复习（1→2→4→7→15→30→60 天；一错就回到第 1 天）。
 
 ## 今天该复习的弱点
 
-- **易混词**（错 23 次，巩固中）：essen（人）/ fressen（动物）；vermissen 想念 / überspringen 跳过；Termin 约定时间 / Training 培训。  
-  例：*Die Katze frisst, wir essen.*
-- **过去式的形式**（错 12 次，巩固中）：规则：词干 + -te（arbeitete）；不规则要背（begann, flog, traf, schloss … ab, stand, erhielt, gab）；er/sie/es 没有词尾；可分前缀放句末。  
-  例：*Sie begann ein Studium und flog dann nach Australien.*  
-  专题：过去时 Präteritum → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praeteritum.html)
-- **名词的性**（错 7 次，巩固中）：词尾定性：-ung / -heit / -keit / -ion → die；-er（人）、-ismus → der；复合词看最后一个词：der Ort → der Besprechungsort。生词连冠词一起记。  
-  例：*die Besprechung, der Stil, das Gespräch*  
-  专题：名词的性与复数 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html)
-- **wir + 情态动词复数形式**（错 6 次，巩固中）：wir können / müssen / wollen / dürfen / sollen / möchten —— 和 sie/Sie 同形，从不用 kann。  
-  例：*Wir können morgen weitermachen.*  
-  专题：情态动词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/modalverben.html)
-- **主谓一致**（错 5 次，巩固中）：先确定主语是谁：die Konferenz = sie → wird；单数主语用单数动词。  
-  例：*Ich hoffe, dass die Konferenz ein Erfolg wird.*  
-  专题：现在时变位（含不规则）、主谓一致 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praesens.html)
-- **sein 后的形容词不变**（错 2 次，薄弱）：形容词放在 sein / werden / bleiben 后面时没有词尾，也不用比较级 -er：Die Aussage ist richtig.  
-  例：*Zwei Aussagen können richtig sein.*  
-  专题：形容词作表语（Das ist gut.） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html)
-- **praep-zeit**（错 2 次，薄弱）：
-- **信件称呼**（错 1 次，薄弱）：Liebe + 女性名字，Lieber + 男性名字；正式：Sehr geehrte Frau …, Sehr geehrter Herr …  
-  例：*Liebe Theresa, lieber Marco,*  
+- **拼写：字母顺序**（错 6 次，巩固中）：按「前缀 + 词干」拆开记：be-achten, ver-stehen, er-leben；不要凭发音调换字母。  
+  例：*Bitte beachten Sie die Regeln.*  
+  专题：可分 / 不可分动词（讲义待写）
+- **别漏冠词**（错 4 次，巩固中）：可数名词单数前通常要冠词：das letzte Sommerfest。  
+  例：*Das letzte Sommerfest war lustig.*  
+  专题：第一 / 四格冠词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html)
+- **介词选择（工作场景）**（错 4 次，巩固中）：在某公司：bei + Dat.（bei einer Bank）；在某部门：in der Abteilung；担任职位：als Assistent；举例：wie + 同格。  
+  例：*Ich arbeite als Assistent bei einer Versicherung.*  
+  专题：地点介词 in / aus / nach / zu / bei → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praep-ort.html)
+- **形容词词尾（无冠词）**（错 3 次，巩固中）：没有冠词时形容词带出名词的性：nächstes Jahr (das)、schöne Kleidung (die)、guter Kaffee (der)。  
+  例：*Nächstes Jahr kaufe ich mir schöne Kleidung.*  
   专题：形容词变格（定冠词 / 不定冠词 / 无冠词） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html)
+- **名词和动词分清**（错 3 次，巩固中）：arbeiten（动词）/ die Arbeit（名词）；bewerben / die Bewerbung；名词大写、带冠词。  
+  例：*Die Arbeit beginnt um acht. Ich arbeite ab acht.*
+- **永远第三格的介词**（错 3 次，巩固中）：aus, bei, mit, nach, seit, von, zu, ab（bis zu）+ 第三格：dem / der / dem / den + -n。nach 不是双向介词。  
+  例：*Nach den Feiertagen arbeite ich ab der nächsten Woche bis zum Wochenende.*  
+  专题：四格介词和三格介词 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praep-ort.html)
 - **介词后的格**（错 1 次，薄弱）：auf / über 在这些动词后都接第四格：auf den Job, über den Chef。vor 在 sich fürchten vor 后接第三格。  
   例：*Ich verzichte auf den Dienstwagen.*  
   专题：介词动词体系（sich freuen auf …） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html)
@@ -33,10 +29,10 @@
   专题：da(r)- / wo(r)- 与「介词 + 人称代词」 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html)
 - **dass 从句要有主语**（错 1 次，薄弱）：dass 从句是完整的句子：dass + 主语 + … + 变位动词。不想写主语就改用 zu 不定式。  
   例：*Ich habe mich dafür entschieden, dass ich in Teilzeit arbeite. = …, in Teilzeit zu arbeiten.*  
-  专题：dass 从句还是 zu 不定式（讲义待写）
+  专题：dass 从句还是 zu 不定式 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dass-oder-zu.html)
 - **没有 dass 就要 zu**（错 1 次，薄弱）：主语相同可以去掉 dass：去掉主语，动词用原形放句末，前面加 zu（可分动词 zu 在中间：teilzunehmen）。  
   例：*Wir haben uns darauf geeinigt, das Training gemeinsam zu besuchen.*  
-  专题：dass 从句还是 zu 不定式（讲义待写）
+  专题：dass 从句还是 zu 不定式 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dass-oder-zu.html)
 - **gern 等副词的位置**（错 1 次，薄弱）：gern 放在 da(r)-词前：Ich erinnere mich gern daran.  
   例：*Ich denke gern daran.*  
   专题：句中词序和 nicht 的位置（讲义待写）
@@ -48,10 +44,10 @@
   专题：现在时变位（含不规则）、主谓一致 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praesens.html)
 - **句子要有变位动词**（错 1 次，薄弱）：德语每个主句都需要一个变位动词放第二位；形容词前常用 sein：Dann sind Sie nicht so nervös.  
   例：*Dann ist man ruhiger.*  
-  专题：主句动词第二位与倒装（讲义待写）
+  专题：主句动词第二位与倒装 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/v2-inversion.html)
 - **Es ist + 形容词 + zu 不定式**（错 1 次，薄弱）：评价一件事（有用、重要、难）：Es ist / Es kann … sein, … zu + 不定式。主语是 es，不是 man；可分动词 zu 在中间：aufzuschreiben。  
   例：*Es ist nützlich, sich Notizen zu machen.*  
-  专题：dass 从句还是 zu 不定式（讲义待写）
+  专题：dass 从句还是 zu 不定式 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dass-oder-zu.html)
 - **hat / ist + 句末分词**（错 1 次，薄弱）：haben / sein 作助动词（完成时）时，句末必须有分词：Die Schule hat sich verändert. 如果只是「有」，用 es gibt / haben 作实义动词：Es gibt weniger Strafen.  
   例：*Zum Glück hat sich viel geändert.*  
   专题：完成时（haben / sein） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/perfekt.html)
@@ -71,7 +67,7 @@
   专题：man / jemand / niemand / etwas / nichts（讲义待写）
 - **从句在前 → 逗号后先放动词**（错 1 次，薄弱）：整个 wenn / weil / dass 从句放句首时占第一位，主句动词紧跟逗号，然后才是主语：Wenn …, gehe ich …  
   例：*Wenn die Sonne scheint, gehe ich in den Park.*  
-  专题：主句动词第二位与倒装（讲义待写）
+  专题：主句动词第二位与倒装 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/v2-inversion.html)
 - **代词用第几格（mich / mir）**（错 1 次，薄弱）：etwas macht mich glücklich（第四格）；etwas macht mir Spaß（第三格）；helfen + mir（第三格）。  
   例：*Sport macht mich glücklich und macht mir Spaß.*  
   专题：人称代词第三格 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dativ.html)
@@ -80,21 +76,19 @@
   专题：第三格（冠词、名词词尾） → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dativ.html)
 - **gern 表示喜欢做某事**（错 1 次，薄弱）：喜欢做某事：动词变位 + gern（Ich backe gern Kuchen.）；mögen + 名词（Ich mag Kuchen.）。  
   例：*Ich backe sehr gern Kuchen.*  
-  专题：主句动词第二位与倒装（讲义待写）
+  专题：主句动词第二位与倒装 → [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/v2-inversion.html)
 
 ## 全部弱点排行
 
 | 弱点 | 类别 | 错误次数 | 状态 | 下次复习 |
 |---|---|---|---|---|
 | 发音 | 发音 | 35 | 薄弱 | 2026-12-13 |
-| 易混词 | 词汇 | 23 | 巩固中 | 2026-12-21 |
-| 过去式的形式 | 语法 | 12 | 巩固中 | 2026-12-21 |
-| 名词的性 | 语法 | 7 | 巩固中 | 2026-12-21 |
-| wir + 情态动词复数形式 | 语法 | 6 | 巩固中 | 2026-12-21 |
-| 主谓一致 | 语法 | 5 | 巩固中 | 2026-12-21 |
-| sein 后的形容词不变 | 语法 | 2 | 薄弱 | 2026-12-20 |
-| praep-zeit |  | 2 | 薄弱 | 2026-12-21 |
-| 信件称呼 | 语法 | 1 | 薄弱 | 2026-12-12 |
+| 拼写：字母顺序 | 拼写 | 6 | 巩固中 | 2026-12-22 |
+| 别漏冠词 | 语法 | 4 | 巩固中 | 2026-12-22 |
+| 介词选择（工作场景） | 语法 | 4 | 巩固中 | 2026-12-22 |
+| 形容词词尾（无冠词） | 语法 | 3 | 巩固中 | 2026-12-22 |
+| 名词和动词分清 | 词汇 | 3 | 巩固中 | 2026-12-22 |
+| 永远第三格的介词 | 语法 | 3 | 巩固中 | 2026-12-22 |
 | 介词后的格 | 语法 | 1 | 薄弱 | 2026-12-12 |
 | wo(r)-问句 | 语法 | 1 | 薄弱 | 2026-12-12 |
 | dass 从句要有主语 | 语法 | 1 | 薄弱 | 2026-12-12 |
@@ -115,18 +109,17 @@
 | 代词用第几格（mich / mir） | 语法 | 1 | 薄弱 | 2026-12-15 |
 | 第三格复数：den + 名词加 -n | 语法 | 1 | 薄弱 | 2026-12-15 |
 | gern 表示喜欢做某事 | 语法 | 1 | 薄弱 | 2026-12-15 |
-| 拼写：字母顺序 | 拼写 | 6 | 巩固中 | 2026-12-22 |
+| 易混词 | 词汇 | 23 | 巩固中 | 2026-12-28 |
+| 过去式的形式 | 语法 | 12 | 巩固中 | 2026-12-28 |
+| 名词的性 | 语法 | 7 | 巩固中 | 2026-12-28 |
+| wir + 情态动词复数形式 | 语法 | 6 | 巩固中 | 2026-12-28 |
 | 完成时：haben 还是 sein | 语法 | 5 | 巩固中 | 2026-12-26 |
 | 第二分词的形式 | 语法 | 5 | 巩固中 | 2026-12-26 |
-| 别漏冠词 | 语法 | 4 | 巩固中 | 2026-12-22 |
-| 介词选择（工作场景） | 语法 | 4 | 巩固中 | 2026-12-22 |
+| 主谓一致 | 语法 | 5 | 巩固中 | 2026-12-28 |
 | dass / zu 前面要先放 da(r)-词 | 语法 | 4 | 巩固中 | 2026-12-25 |
 | 从句里变位动词放句末 | 语法 | 4 | 巩固中 | 2026-12-26 |
 | 别漏反身代词 | 语法 | 4 | 巩固中 | 2026-12-27 |
 | 情态动词 + 不定式（不加 zu） | 语法 | 4 | 巩固中 | 2026-12-27 |
-| 形容词词尾（无冠词） | 语法 | 3 | 巩固中 | 2026-12-22 |
-| 名词和动词分清 | 词汇 | 3 | 巩固中 | 2026-12-22 |
-| 永远第三格的介词 | 语法 | 3 | 巩固中 | 2026-12-22 |
 | 命令式（du / ihr / Sie） | 语法 | 3 | 巩固中 | 2026-12-23 |
 | 动词固定搭配的介词 | 语法 | 2 | 巩固中 | 2026-12-23 |
 | 间接疑问句：动词放句末 | 语法 | 2 | 巩固中 | 2026-12-23 |
@@ -134,9 +127,12 @@
 | 第三格单数名词不加 -s | 语法 | 2 | 巩固中 | 2026-12-24 |
 | 英语干扰（拼写 / 发音） | 拼写 | 2 | 巩固中 | 2026-12-24 |
 | recht haben 还是 richtig sein | 词汇 | 2 | 巩固中 | 2026-12-24 |
+| sein 后的形容词不变 | 语法 | 2 | 巩固中 | 2026-12-25 |
+| praep-zeit |  | 2 | 巩固中 | 2026-12-25 |
 | 事物用 da(r)+介词 | 语法 | 2 | 巩固中 | 2026-12-27 |
 | 人用 介词+人称代词 | 语法 | 2 | 巩固中 | 2026-12-27 |
 | interessant / interessiert | 词汇 | 2 | 巩固中 | 2026-12-27 |
+| 信件称呼 | 语法 | 1 | 薄弱 | 2026-12-23 |
 
 ## 发音清单
 

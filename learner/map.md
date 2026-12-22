@@ -1,8 +1,8 @@
-# A1–B1 语法树（自动生成，2026-12-21）
+# A1–B1 语法树（自动生成，2026-12-22）
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：薄弱 15，未学 3，学过·未检验 28，基础·未检验 4，巩固中 11；讲义已写 16 / 61。
+统计：薄弱 14，未学 2，学过·未检验 30，基础·未检验 3，巩固中 12；讲义已写 20 / 61。
 
 ## 1 动词与时态
 
@@ -18,14 +18,14 @@
 | A2 | würde / hätte / wäre / könnte 礼貌说法（höfliche Bitten mit Konjunktiv II） `wuerde-hoeflich` | 薄弱 | 1 |  | [ep07](https://jiedong726.github.io/Germanlearning/videos/ep07.html) |  |
 | B1 | 过去时 Präteritum（Präteritum） `praeteritum` | 巩固中 | 12 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praeteritum.html) | [ep04](https://jiedong726.github.io/Germanlearning/videos/ep04.html) [ep37](https://jiedong726.github.io/Germanlearning/videos/ep37.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Praeteritum_Beruf_Training.html) |
 | B1 | 过去完成时（Plusquamperfekt） `plusquamperfekt` | 学过·未检验 |  |  | [ep21](https://jiedong726.github.io/Germanlearning/videos/ep21.html) |  |
-| B1 | 将来时 Futur I（Futur I） `futur1` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer%20future%201%20and%20Adverbs%20of%20Frequency.html) |
+| B1 | 将来时 Futur I（Futur I） `futur1` | 学过·未检验 |  |  | [ep45](https://jiedong726.github.io/Germanlearning/videos/ep45.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer%20future%201%20and%20Adverbs%20of%20Frequency.html) |
 | B1 | 被动态现在时（Passiv Präsens） `passiv-praesens` | 学过·未检验 |  |  | [ep03](https://jiedong726.github.io/Germanlearning/videos/ep03.html) |  |
 | B1 | 被动态过去时 / 完成时 / 状态被动（Passiv: Präteritum, Perfekt, Zustandspassiv） `passiv-tempora` | 学过·未检验 |  |  | [ep32](https://jiedong726.github.io/Germanlearning/videos/ep32.html) |  |
 | B1 | 带情态动词的被动态（Passiv mit Modalverb） `passiv-modal` | 学过·未检验 |  |  | [ep28](https://jiedong726.github.io/Germanlearning/videos/ep28.html) |  |
 | B1 | 第二虚拟式现在时：愿望、建议、假设（Konjunktiv II Gegenwart） `konjunktiv2` | 学过·未检验 |  |  | [ep10](https://jiedong726.github.io/Germanlearning/videos/ep10.html) | [1](https://jiedong726.github.io/Germanlearning/B1_KonjunktivII_Beruf_Training.html) [2](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
 | B1 | 第二虚拟式过去时（Konjunktiv II Vergangenheit） `konjunktiv2-verg` | 未学 |  |  |  |  |
 | B1 | lassen + 不定式（lassen） `lassen` | 学过·未检验 |  |  | [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Lassen_Konsekutivsatz_Beruf.html) |
-| B1 | nicht brauchen … zu（brauchen … zu） `brauchen-zu` | 学过·未检验 |  |  | [ep38](https://jiedong726.github.io/Germanlearning/videos/ep38.html) |  |
+| B1 | nicht brauchen … zu（brauchen … zu） `brauchen-zu` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dass-oder-zu.html) | [ep38](https://jiedong726.github.io/Germanlearning/videos/ep38.html) |  |
 | B1 | 介词动词体系（sich freuen auf …）（Verben mit Präpositionen） `praepverb` | 薄弱 | 7 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html) | [ep18](https://jiedong726.github.io/Germanlearning/videos/ep18.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Pronomen_Pronominaladverbien_Beruf.html) |
 
 ## 2 名词与冠词
@@ -55,7 +55,7 @@
 
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
-| A1 | 形容词作表语（Das ist gut.）（prädikative Adjektive） `adj-praedikativ` | 薄弱 | 2 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html) |  |  |
+| A1 | 形容词作表语（Das ist gut.）（prädikative Adjektive） `adj-praedikativ` | 巩固中 | 2 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html) |  |  |
 | A2 | 形容词变格（定冠词 / 不定冠词 / 无冠词）（Adjektivdeklination） `adj-deklination` | 薄弱 | 4 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html) | [ep08](https://jiedong726.github.io/Germanlearning/videos/ep08.html) [ep19](https://jiedong726.github.io/Germanlearning/videos/ep19.html) |  |
 | A2 | 比较级和最高级（Komparativ und Superlativ） `komparativ` | 薄弱 | 1 |  | [ep15](https://jiedong726.github.io/Germanlearning/videos/ep15.html) |  |
 | B1 | als / wie / genauso … wie（Vergleichssätze） `vergleich` | 学过·未检验 |  |  | [ep27](https://jiedong726.github.io/Germanlearning/videos/ep27.html) |  |
@@ -76,8 +76,8 @@
 
 | 级别 | 节点 | 状态 | 错题 | 讲义 | 视频 | 练习册 |
 |---|---|---|---|---|---|---|
-| A1 | 主句动词第二位与倒装（Verbzweitstellung） `v2-inversion` | 薄弱 | 3 |  |  |  |
-| A1 | W- 问句和是非问句（W-Fragen und Ja/Nein-Fragen） `fragen` | 基础·未检验 |  |  |  |  |
+| A1 | 主句动词第二位与倒装（Verbzweitstellung） `v2-inversion` | 薄弱 | 3 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/v2-inversion.html) |  |  |
+| A1 | W- 问句和是非问句（W-Fragen und Ja/Nein-Fragen） `fragen` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/v2-inversion.html) |  |  |
 | A2 | 并列连词 und / aber / oder / denn / sondern（Konjunktionen (Position 0)） `konj-hauptsatz` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) |
 | A2 | 从句语序：dass / weil / wenn / ob，动词放句末（Nebensatz: Verb am Ende） `nebensatz` | 巩固中 | 4 |  | [ep30](https://jiedong726.github.io/Germanlearning/videos/ep30.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) |
 | A2 | 句中词序和 nicht 的位置（Satzmitte und Position von nicht） `mittelfeld-nicht` | 薄弱 | 1 |  |  |  |
@@ -85,12 +85,12 @@
 | B1 | 原因和结果：weil / da / denn / deshalb / darum / sodass（kausale und konsekutive Verbindungen） `kausal-konsekutiv` | 学过·未检验 |  |  | [ep13](https://jiedong726.github.io/Germanlearning/videos/ep13.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) [2](https://jiedong726.github.io/Germanlearning/B1_Lassen_Konsekutivsatz_Beruf.html) |
 | B1 | obwohl / trotzdem / trotz（konzessive Verbindungen） `konzessiv` | 学过·未检验 |  |  | [ep24](https://jiedong726.github.io/Germanlearning/videos/ep24.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) |
 | B1 | um … zu / damit（Finalsätze） `um-zu-damit` | 学过·未检验 |  |  | [ep09](https://jiedong726.github.io/Germanlearning/videos/ep09.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Um_Zu_Damit_Wozu_Beruf.html) |
-| B1 | dass 从句还是 zu 不定式（dass-Satz oder Infinitiv mit zu） `dass-oder-zu` | 薄弱 | 3 |  | [ep16](https://jiedong726.github.io/Germanlearning/videos/ep16.html) [ep30](https://jiedong726.github.io/Germanlearning/videos/ep30.html) |  |
+| B1 | dass 从句还是 zu 不定式（dass-Satz oder Infinitiv mit zu） `dass-oder-zu` | 薄弱 | 3 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dass-oder-zu.html) | [ep16](https://jiedong726.github.io/Germanlearning/videos/ep16.html) [ep30](https://jiedong726.github.io/Germanlearning/videos/ep30.html) |  |
 | B1 | 间接疑问句（indirekte Fragen） `indirekte-frage` | 巩固中 | 2 |  | [ep14](https://jiedong726.github.io/Germanlearning/videos/ep14.html) |  |
 | B1 | 关系从句（Relativsätze） `relativsatz` | 学过·未检验 |  |  | [ep01](https://jiedong726.github.io/Germanlearning/videos/ep01.html) [ep23](https://jiedong726.github.io/Germanlearning/videos/ep23.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Relativsaetze_Beruf_Training.html) |
 | B1 | 双部分连词 sowohl … als auch / weder … noch …（zweiteilige Konjunktionen） `doppelkonj` | 学过·未检验 |  |  | [ep12](https://jiedong726.github.io/Germanlearning/videos/ep12.html) |  |
 | B1 | je … desto / umso（je … desto） `je-desto` | 学过·未检验 |  |  | [ep35](https://jiedong726.github.io/Germanlearning/videos/ep35.html) |  |
-| B1 | indem / ohne … zu / statt … zu（indem, ohne … zu, statt … zu） `indem-ohne-statt` | 未学 |  |  |  |  |
+| B1 | indem / ohne … zu / statt … zu（indem, ohne … zu, statt … zu） `indem-ohne-statt` | 学过·未检验 |  |  | [ep46](https://jiedong726.github.io/Germanlearning/videos/ep46.html) |  |
 
 ## 7 构词
 
