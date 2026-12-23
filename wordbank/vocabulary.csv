@@ -739,7 +739,7 @@ der Vorstand,"der, ¨-e",Nomen,董事会，管理委员会（执行层）,,,工�
 das Vorstandsmitglied,"das, -er",Nomen,董事会成员,,,工作（年终大会词库）,2026-12-11,unused,
 der/die CEO / der/die Vorstandsvorsitzende,der/die,Nomen,首席执行官 / 董事会主席,,,工作（年终大会词库）,2026-12-11,unused,
 die Geschäftsleitung,"die, -en",Nomen,管理层，经营管理团队,,,工作（年终大会词库）,2026-12-11,used,ep45
-die Führungskraft,"die, ¨-e",Nomen,管理者，领导,,,工作（年终大会词库）,2026-12-11,unused,
+die Führungskraft,"die, ¨-e",Nomen,管理者，领导,,,工作（年终大会词库）,2026-12-11,used,ep47
 "der Vorgänger / die Vorgängerin, -nen","der, -",Nomen,前任,,,工作（年终大会词库）,2026-12-11,unused,
 die Amtszeit,"die, -en",Nomen,任期,,,工作（年终大会词库）,2026-12-11,unused,
 die Stiftung,"die, -en",Nomen,基金会,,,工作（年终大会词库）,2026-12-11,unused,
@@ -749,11 +749,11 @@ das Ressort,"das, -s",Nomen,部门，分管领域,,,工作（年终大会词库�
 die Sparte,"die, -n",Nomen,业务线，事业部,,,工作（年终大会词库）,2026-12-11,unused,
 "die Abteilung / der Bereich, -e","die, -en",Nomen,部门 / 领域、部门,,,工作（年终大会词库）,2026-12-11,unused,
 der Einkauf (Sg.),der,Nomen,采购（部）,,,工作（年终大会词库）,2026-12-11,unused,
-das Personal (Sg.) / HR,das,Nomen,人事部；全体员工,,,工作（年终大会词库）,2026-12-11,unused,
+das Personal (Sg.) / HR,das,Nomen,人事部；全体员工,,,工作（年终大会词库）,2026-12-11,used,ep47
 die Logistik (Sg.),die,Nomen,物流,,,工作（年终大会词库）,2026-12-11,unused,
 das Lager,"das, -",Nomen,仓库,,,工作（年终大会词库）,2026-12-11,unused,
-der Arbeitgeber,"der, -",Nomen,雇主,,,工作（年终大会词库）,2026-12-11,unused,
-die Mitarbeitenden (Pl.) / der Mitarbeiter,"die, -",Nomen,员工,,,工作（年终大会词库）,2026-12-11,unused,
+der Arbeitgeber,"der, -",Nomen,雇主,,,工作（年终大会词库）,2026-12-11,used,ep47
+die Mitarbeitenden (Pl.) / der Mitarbeiter,"die, -",Nomen,员工,,,工作（年终大会词库）,2026-12-11,used,ep47
 der Lieferant,"der, -en",Nomen,供应商（n 变格：den Lieferanten）,,,工作（年终大会词库）,2026-12-11,unused,
 die Lieferkette,"die, -n",Nomen,供应链,,,工作（年终大会词库）,2026-12-11,unused,
 im Privatbesitz sein / privat geführt,,Ausdruck,私人所有 / 私人经营,,,工作（年终大会词库）,2026-12-11,unused,
@@ -842,27 +842,27 @@ die Partnerschaft,"die, -en",Nomen,合作关系,,,工作（年终大会词库）
 der Launch / launchen,"der, -es",Nomen,发布，推出,,,工作（年终大会词库）,2026-12-11,unused,
 die Talkability / die Shareability,die,Nomen,话题度 / 分享度（营销行话）,,,工作（年终大会词库）,2026-12-11,unused,
 der Mitarbeiterrabatt,"der, -e",Nomen,员工折扣,,,工作（年终大会词库）,2026-12-11,unused,
-die Ausbildung,"die, -en",Nomen,职业培训（德国双元制学徒）,,,工作（年终大会词库）,2026-12-11,unused,
-"der/die Auszubildende, kurz: Azubi","der/die, -s",Nomen,学徒，受训生,,,工作（年终大会词库）,2026-12-11,unused,
-die Weiterbildung,"die, -en",Nomen,进修，继续教育,,,工作（年终大会词库）,2026-12-11,unused,
-der Berufseinstieg (Sg.),der,Nomen,职业起步，入行,,,工作（年终大会词库）,2026-12-11,unused,
-der Nachwuchs (Sg.),der,Nomen,后备人才，新人,,,工作（年终大会词库）,2026-12-11,unused,
-das Talent,"das, -e",Nomen,人才,,,工作（年终大会词库）,2026-12-11,unused,
-der Top-Arbeitgeber / Top Employer,"der, -",Nomen,杰出雇主,,,工作（年终大会词库）,2026-12-11,unused,
+die Ausbildung,"die, -en",Nomen,职业培训（德国双元制学徒）,,,工作（年终大会词库）,2026-12-11,used,ep47
+"der/die Auszubildende, kurz: Azubi","der/die, -s",Nomen,学徒，受训生,,,工作（年终大会词库）,2026-12-11,used,ep47
+die Weiterbildung,"die, -en",Nomen,进修，继续教育,,,工作（年终大会词库）,2026-12-11,used,ep47
+der Berufseinstieg (Sg.),der,Nomen,职业起步，入行,,,工作（年终大会词库）,2026-12-11,used,ep47
+der Nachwuchs (Sg.),der,Nomen,后备人才，新人,,,工作（年终大会词库）,2026-12-11,used,ep47
+das Talent,"das, -e",Nomen,人才,,,工作（年终大会词库）,2026-12-11,used,ep47
+der Top-Arbeitgeber / Top Employer,"der, -",Nomen,杰出雇主,,,工作（年终大会词库）,2026-12-11,used,ep47
 das Feedback,"das, -s",Nomen,反馈,,,工作（年终大会词库）,2026-12-11,used,ep46
-die Wertschätzung (Sg.),die,Nomen,赏识，尊重，认可,,,工作（年终大会词库）,2026-12-11,unused,
-die Teamleistung,"die, -en",Nomen,团队成绩,,,工作（年终大会词库）,2026-12-11,unused,
+die Wertschätzung (Sg.),die,Nomen,赏识，尊重，认可,,,工作（年终大会词库）,2026-12-11,used,ep47
+die Teamleistung,"die, -en",Nomen,团队成绩,,,工作（年终大会词库）,2026-12-11,used,ep47
 das Gemeinschaftswerk,"das, -e",Nomen,共同成果,,,工作（年终大会词库）,2026-12-11,unused,
 "die Mannschaft / das Team, -s","die, -en",Nomen,团队（口语常说 Mannschaft）,,,工作（年终大会词库）,2026-12-11,unused,
 die Beteiligten (Pl.),die,Nomen,参与者,,,工作（年终大会词库）,2026-12-11,used,ep46
-mitwirken (an + D),,Ausdruck,参与，出力,,,工作（年终大会词库）,2026-12-11,unused,
-der/die Freiwillige,"der/die, -n",Nomen,志愿者,,,工作（年终大会词库）,2026-12-11,unused,
-die Entlastung (Sg.),die,Nomen,减轻负担,,,工作（年终大会词库）,2026-12-11,unused,
-die Unternehmenskultur (Sg.),die,Nomen,企业文化,,,工作（年终大会词库）,2026-12-11,unused,
-die Hingabe (Sg.),die,Nomen,投入，奉献,,,工作（年终大会词库）,2026-12-11,unused,
-befähigen,,Verb,使有能力，赋能,,,工作（年终大会词库）,2026-12-11,unused,
+mitwirken (an + D),,Ausdruck,参与，出力,,,工作（年终大会词库）,2026-12-11,used,ep47
+der/die Freiwillige,"der/die, -n",Nomen,志愿者,,,工作（年终大会词库）,2026-12-11,used,ep47
+die Entlastung (Sg.),die,Nomen,减轻负担,,,工作（年终大会词库）,2026-12-11,used,ep47
+die Unternehmenskultur (Sg.),die,Nomen,企业文化,,,工作（年终大会词库）,2026-12-11,used,ep47
+die Hingabe (Sg.),die,Nomen,投入，奉献,,,工作（年终大会词库）,2026-12-11,used,ep47
+befähigen,,Verb,使有能力，赋能,,,工作（年终大会词库）,2026-12-11,used,ep47
 die Arbeitsverhältnisse (Pl.),die,Nomen,工作条件，劳动关系,,,工作（年终大会词库）,2026-12-11,unused,
-der Arbeitskräftemangel (Sg.),der,Nomen,劳动力短缺,,,工作（年终大会词库）,2026-12-11,unused,
+der Arbeitskräftemangel (Sg.),der,Nomen,劳动力短缺,,,工作（年终大会词库）,2026-12-11,used,ep47
 etw. auf die Beine stellen,,Ausdruck,把……做起来，组织起来,,,工作（年终大会词库）,2026-12-11,unused,
 etw. an den Start bringen / an den Start gehen,,Ausdruck,推出，启动 / 上线,,,工作（年终大会词库）,2026-12-11,unused,
 etw. auf die Straße bringen,,Ausdruck,把……落地实施,,,工作（年终大会词库）,2026-12-11,unused,
