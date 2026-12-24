@@ -1,8 +1,8 @@
-# A1–B1 语法树（自动生成，2026-12-23）
+# A1–B1 语法树（自动生成，2026-12-24）
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：薄弱 14，未学 2，学过·未检验 30，基础·未检验 3，巩固中 12；讲义已写 21 / 61。
+统计：薄弱 14，未学 1，学过·未检验 31，基础·未检验 3，巩固中 12；讲义已写 22 / 61。
 
 ## 1 动词与时态
 
@@ -23,7 +23,7 @@
 | B1 | 被动态过去时 / 完成时 / 状态被动（Passiv: Präteritum, Perfekt, Zustandspassiv） `passiv-tempora` | 学过·未检验 |  |  | [ep32](https://jiedong726.github.io/Germanlearning/videos/ep32.html) |  |
 | B1 | 带情态动词的被动态（Passiv mit Modalverb） `passiv-modal` | 学过·未检验 |  |  | [ep28](https://jiedong726.github.io/Germanlearning/videos/ep28.html) |  |
 | B1 | 第二虚拟式现在时：愿望、建议、假设（Konjunktiv II Gegenwart） `konjunktiv2` | 学过·未检验 |  |  | [ep10](https://jiedong726.github.io/Germanlearning/videos/ep10.html) | [1](https://jiedong726.github.io/Germanlearning/B1_KonjunktivII_Beruf_Training.html) [2](https://jiedong726.github.io/Germanlearning/B1.1%20grammer%20KonjunktivII_Modalverben_Praeteritum.html) |
-| B1 | 第二虚拟式过去时（Konjunktiv II Vergangenheit） `konjunktiv2-verg` | 未学 |  |  |  |  |
+| B1 | 第二虚拟式过去时（Konjunktiv II Vergangenheit） `konjunktiv2-verg` | 学过·未检验 |  |  | [ep48](https://jiedong726.github.io/Germanlearning/videos/ep48.html) |  |
 | B1 | lassen + 不定式（lassen） `lassen` | 学过·未检验 |  |  | [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Lassen_Konsekutivsatz_Beruf.html) |
 | B1 | nicht brauchen … zu（brauchen … zu） `brauchen-zu` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dass-oder-zu.html) | [ep38](https://jiedong726.github.io/Germanlearning/videos/ep38.html) |  |
 | B1 | 介词动词体系（sich freuen auf …）（Verben mit Präpositionen） `praepverb` | 薄弱 | 7 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html) | [ep18](https://jiedong726.github.io/Germanlearning/videos/ep18.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Pronomen_Pronominaladverbien_Beruf.html) |
@@ -47,7 +47,7 @@
 | A1 | 物主代词（Possessivartikel） `possessiv` | 基础·未检验 |  |  |  |  |
 | A2 | 人称代词第三格（Personalpronomen Dativ） `personalpron-dat` | 薄弱 | 1 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dativ.html) |  | [1](https://jiedong726.github.io/Germanlearning/B1_Pronomen_Pronominaladverbien_Beruf.html) |
 | A2 | 反身代词（四格 / 三格）（Reflexivpronomen Akk./Dat.） `reflexivpron` | 学过·未检验 |  |  | [ep20](https://jiedong726.github.io/Germanlearning/videos/ep20.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Reflexive_Verben_Akkusativ_Dativ_Beruf.html) |
-| A2 | man / jemand / niemand / etwas / nichts（Indefinitpronomen） `indefinit` | 薄弱 | 1 |  |  |  |
+| A2 | man / jemand / niemand / etwas / nichts（Indefinitpronomen） `indefinit` | 薄弱 | 1 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/indefinit.html) |  |  |
 | B1 | da(r)- / wo(r)- 与「介词 + 人称代词」（Pronominaladverbien） `da-wo-woerter` | 薄弱 | 5 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/praepverb.html) | [ep18](https://jiedong726.github.io/Germanlearning/videos/ep18.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Pronomen_Pronominaladverbien_Beruf.html) |
 | B1 | 关系代词（含带介词、derjenige, der）（Relativpronomen） `relativpron` | 学过·未检验 |  |  | [ep01](https://jiedong726.github.io/Germanlearning/videos/ep01.html) [ep23](https://jiedong726.github.io/Germanlearning/videos/ep23.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Relativsaetze_Beruf_Training.html) |
 
