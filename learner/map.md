@@ -1,8 +1,8 @@
-# A1–B1 语法树（自动生成，2026-12-24）
+# A1–B1 语法树（自动生成，2026-12-25）
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：薄弱 14，未学 1，学过·未检验 31，基础·未检验 3，巩固中 12；讲义已写 22 / 61。
+统计：薄弱 14，未学 1，学过·未检验 31，基础·未检验 3，巩固中 12；讲义已写 24 / 61。
 
 ## 1 动词与时态
 
@@ -57,9 +57,9 @@
 |---|---|---|---|---|---|---|
 | A1 | 形容词作表语（Das ist gut.）（prädikative Adjektive） `adj-praedikativ` | 巩固中 | 2 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html) |  |  |
 | A2 | 形容词变格（定冠词 / 不定冠词 / 无冠词）（Adjektivdeklination） `adj-deklination` | 薄弱 | 4 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html) | [ep08](https://jiedong726.github.io/Germanlearning/videos/ep08.html) [ep19](https://jiedong726.github.io/Germanlearning/videos/ep19.html) |  |
-| A2 | 比较级和最高级（Komparativ und Superlativ） `komparativ` | 薄弱 | 1 |  | [ep15](https://jiedong726.github.io/Germanlearning/videos/ep15.html) |  |
-| B1 | als / wie / genauso … wie（Vergleichssätze） `vergleich` | 学过·未检验 |  |  | [ep27](https://jiedong726.github.io/Germanlearning/videos/ep27.html) |  |
-| B1 | 分词作形容词（interessant / interessiert）（Partizipien als Adjektive） `partizip-adj` | 巩固中 | 2 |  |  |  |
+| A2 | 比较级和最高级（Komparativ und Superlativ） `komparativ` | 薄弱 | 1 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/komparativ.html) | [ep15](https://jiedong726.github.io/Germanlearning/videos/ep15.html) |  |
+| B1 | als / wie / genauso … wie（Vergleichssätze） `vergleich` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/komparativ.html) | [ep27](https://jiedong726.github.io/Germanlearning/videos/ep27.html) |  |
+| B1 | 分词作形容词（interessant / interessiert）（Partizipien als Adjektive） `partizip-adj` | 巩固中 | 2 |  | [ep49](https://jiedong726.github.io/Germanlearning/videos/ep49.html) |  |
 | B1 | 名词化形容词（der Angestellte）（substantivierte Adjektive） `adj-nominal` | 学过·未检验 |  |  | [ep47](https://jiedong726.github.io/Germanlearning/videos/ep47.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Substantivierte_Adjektive_Beruf_Sprechen.html) |
 
 ## 5 介词
