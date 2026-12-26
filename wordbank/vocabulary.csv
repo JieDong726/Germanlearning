@@ -740,22 +740,22 @@ das Vorstandsmitglied,"das, -er",Nomen,董事会成员,,,工作（年终大会�
 der/die CEO / der/die Vorstandsvorsitzende,der/die,Nomen,首席执行官 / 董事会主席,,,工作（年终大会词库）,2026-12-11,unused,
 die Geschäftsleitung,"die, -en",Nomen,管理层，经营管理团队,,,工作（年终大会词库）,2026-12-11,used,ep45
 die Führungskraft,"die, ¨-e",Nomen,管理者，领导,,,工作（年终大会词库）,2026-12-11,used,ep47
-"der Vorgänger / die Vorgängerin, -nen","der, -",Nomen,前任,,,工作（年终大会词库）,2026-12-11,unused,
+"der Vorgänger / die Vorgängerin, -nen","der, -",Nomen,前任,,,工作（年终大会词库）,2026-12-11,used,ep50
 die Amtszeit,"die, -en",Nomen,任期,,,工作（年终大会词库）,2026-12-11,unused,
 die Stiftung,"die, -en",Nomen,基金会,,,工作（年终大会词库）,2026-12-11,unused,
-"die Gruppe / der Konzern, -e","die, -n",Nomen,集团,,,工作（年终大会词库）,2026-12-11,unused,
-die Schwesterfirma,"die, -firmen",Nomen,姊妹公司（同一集团）,,,工作（年终大会词库）,2026-12-11,unused,
+"die Gruppe / der Konzern, -e","die, -n",Nomen,集团,,,工作（年终大会词库）,2026-12-11,used,ep50
+die Schwesterfirma,"die, -firmen",Nomen,姊妹公司（同一集团）,,,工作（年终大会词库）,2026-12-11,used,ep50
 das Ressort,"das, -s",Nomen,部门，分管领域,,,工作（年终大会词库）,2026-12-11,unused,
 die Sparte,"die, -n",Nomen,业务线，事业部,,,工作（年终大会词库）,2026-12-11,unused,
-"die Abteilung / der Bereich, -e","die, -en",Nomen,部门 / 领域、部门,,,工作（年终大会词库）,2026-12-11,unused,
-der Einkauf (Sg.),der,Nomen,采购（部）,,,工作（年终大会词库）,2026-12-11,unused,
+"die Abteilung / der Bereich, -e","die, -en",Nomen,部门 / 领域、部门,,,工作（年终大会词库）,2026-12-11,used,ep50
+der Einkauf (Sg.),der,Nomen,采购（部）,,,工作（年终大会词库）,2026-12-11,used,ep50
 das Personal (Sg.) / HR,das,Nomen,人事部；全体员工,,,工作（年终大会词库）,2026-12-11,used,ep47
-die Logistik (Sg.),die,Nomen,物流,,,工作（年终大会词库）,2026-12-11,unused,
-das Lager,"das, -",Nomen,仓库,,,工作（年终大会词库）,2026-12-11,unused,
+die Logistik (Sg.),die,Nomen,物流,,,工作（年终大会词库）,2026-12-11,used,ep50
+das Lager,"das, -",Nomen,仓库,,,工作（年终大会词库）,2026-12-11,used,ep50
 der Arbeitgeber,"der, -",Nomen,雇主,,,工作（年终大会词库）,2026-12-11,used,ep47
 die Mitarbeitenden (Pl.) / der Mitarbeiter,"die, -",Nomen,员工,,,工作（年终大会词库）,2026-12-11,used,ep47
-der Lieferant,"der, -en",Nomen,供应商（n 变格：den Lieferanten）,,,工作（年终大会词库）,2026-12-11,unused,
-die Lieferkette,"die, -n",Nomen,供应链,,,工作（年终大会词库）,2026-12-11,unused,
+der Lieferant,"der, -en",Nomen,供应商（n 变格：den Lieferanten）,,,工作（年终大会词库）,2026-12-11,used,ep50
+die Lieferkette,"die, -n",Nomen,供应链,,,工作（年终大会词库）,2026-12-11,used,ep50
 im Privatbesitz sein / privat geführt,,Ausdruck,私人所有 / 私人经营,,,工作（年终大会词库）,2026-12-11,unused,
 das Silo,"das, -s",Nomen,部门壁垒，各自为政,,,工作（年终大会词库）,2026-12-11,used,ep45
 crossfunktional / bereichsübergreifend,,Ausdruck,跨职能的 / 跨部门的,,,工作（年终大会词库）,2026-12-11,used,ep45
@@ -768,7 +768,7 @@ die Profitabilität (Sg.),die,Nomen,盈利能力,,,工作（年终大会词库�
 der Prozentpunkt,"der, -e",Nomen,百分点,,,工作（年终大会词库）,2026-12-11,used,ep45
 die Kennzahl / Kennziffer,"die, -en",Nomen,指标，KPI,,,工作（年终大会词库）,2026-12-11,used,ep45
 der Reputationsscore,"der, -s",Nomen,声誉评分,,,工作（年终大会词库）,2026-12-11,unused,
-die Kosten (Pl.),die,Nomen,成本，费用,,,工作（年终大会词库）,2026-12-11,unused,
+die Kosten (Pl.),die,Nomen,成本，费用,,,工作（年终大会词库）,2026-12-11,used,ep50
 die Reichweite,"die, -n",Nomen,触达量，覆盖人数,,,工作（年终大会词库）,2026-12-11,used,ep45
 die Impression,"die, -en",Nomen,曝光次数,,,工作（年终大会词库）,2026-12-11,unused,
 der Abverkauf,"der, ¨-e",Nomen,销售，卖出（尤指促销商品）,,,工作（年终大会词库）,2026-12-11,unused,
@@ -812,8 +812,8 @@ der Discounter,"der, -",Nomen,折扣零售商，折扣超市,,,工作（年终�
 der Händler / der Einzelhandel (Sg.),"der, -",Nomen,零售商 / 零售业,,,工作（年终大会词库）,2026-12-11,unused,
 der Lebensmittelhändler,"der, -",Nomen,食品零售商,,,工作（年终大会词库）,2026-12-11,unused,
 Food / Non-Food / Near-Food,,Ausdruck,食品 / 非食品 / 近食品（日化等）,,,工作（年终大会词库）,2026-12-11,unused,
-die Ware,"die, -n",Nomen,商品，货物,,,工作（年终大会词库）,2026-12-11,unused,
-das Angebot,"das, -e",Nomen,产品供应；优惠,,,工作（年终大会词库）,2026-12-11,unused,
+die Ware,"die, -n",Nomen,商品，货物,,,工作（年终大会词库）,2026-12-11,used,ep50
+das Angebot,"das, -e",Nomen,产品供应；优惠,,,工作（年终大会词库）,2026-12-11,used,ep50
 die Eigenmarke,"die, -n",Nomen,自有品牌,,,工作（年终大会词库）,2026-12-11,unused,
 der Relaunch,"der, -es",Nomen,品牌焕新，重新推出,,,工作（年终大会词库）,2026-12-11,unused,
 der Markenbotschafter,"der, -",Nomen,品牌大使,,,工作（年终大会词库）,2026-12-11,unused,
@@ -822,9 +822,9 @@ die Aktion,"die, -en",Nomen,促销活动，行动,,,工作（年终大会词库�
 die Aktivierung,"die, -en",Nomen,营销激活（让顾客参与）,,,工作（年终大会词库）,2026-12-11,unused,
 die Bedürfniswelt,"die, -en",Nomen,按顾客需求划分的商品板块,,,工作（年终大会词库）,2026-12-11,unused,
 der Werbetermin,"der, -e",Nomen,促销档期,,,工作（年终大会词库）,2026-12-11,unused,
-"der Kunde / die Kundin, -nen","der, -n",Nomen,顾客，客户（n 变格：den Kunden）,,,工作（年终大会词库）,2026-12-11,unused,
-der Neukunde,"der, -n",Nomen,新客户,,,工作（年终大会词库）,2026-12-11,unused,
-das Kundenanliegen,"das, -",Nomen,顾客诉求,,,工作（年终大会词库）,2026-12-11,unused,
+"der Kunde / die Kundin, -nen","der, -n",Nomen,顾客，客户（n 变格：den Kunden）,,,工作（年终大会词库）,2026-12-11,used,ep50
+der Neukunde,"der, -n",Nomen,新客户,,,工作（年终大会词库）,2026-12-11,used,ep50
+das Kundenanliegen,"das, -",Nomen,顾客诉求,,,工作（年终大会词库）,2026-12-11,used,ep50
 der Omnichannel / omnikanal,der,Nomen,全渠道,,,工作（年终大会词库）,2026-12-11,unused,
 das Online-Geschäft (Sg.),das,Nomen,线上业务,,,工作（年终大会词库）,2026-12-11,unused,
 Click and Collect / E-Food,,Ausdruck,线上下单、门店自提 / 线上食品零售,,,工作（年终大会词库）,2026-12-11,unused,
@@ -866,7 +866,7 @@ der Arbeitskräftemangel (Sg.),der,Nomen,劳动力短缺,,,工作（年终大会
 etw. auf die Beine stellen,,Ausdruck,把……做起来，组织起来,,,工作（年终大会词库）,2026-12-11,unused,
 etw. an den Start bringen / an den Start gehen,,Ausdruck,推出，启动 / 上线,,,工作（年终大会词库）,2026-12-11,unused,
 etw. auf die Straße bringen,,Ausdruck,把……落地实施,,,工作（年终大会词库）,2026-12-11,unused,
-etw. vorantreiben,,Verb,推动,,,工作（年终大会词库）,2026-12-11,unused,
+etw. vorantreiben,,Verb,推动,,,工作（年终大会词库）,2026-12-11,used,ep50
 Gas geben,,Verb,加速，全力以赴,,,工作（年终大会词库）,2026-12-11,unused,
 die Messlatte höher legen,die,Nomen,提高标准,,,工作（年终大会词库）,2026-12-11,unused,
 einen Meilenstein erreichen,,Ausdruck,达成里程碑,,,工作（年终大会词库）,2026-12-11,unused,
@@ -874,7 +874,7 @@ zum Erfolg bringen,,Ausdruck,使成功,,,工作（年终大会词库）,2026-12-
 Wellen schlagen,,Verb,引起轰动,,,工作（年终大会词库）,2026-12-11,unused,
 (voll) einschlagen,,Verb,大获成功,,,工作（年终大会词库）,2026-12-11,unused,
 weggehen wie warme Semmeln,,Ausdruck,卖得飞快,,,工作（年终大会词库）,2026-12-11,unused,
-sich auf etw. (A) auswirken,,Ausdruck,对……产生影响,,,工作（年终大会词库）,2026-12-11,unused,
+sich auf etw. (A) auswirken,,Ausdruck,对……产生影响,,,工作（年终大会词库）,2026-12-11,used,ep50
 sich auszahlen / sich lohnen,,Ausdruck,得到回报 / 值得,,,工作（年终大会词库）,2026-12-11,used,ep46
 etw. Revue passieren lassen,,Ausdruck,回顾,,,工作（年终大会词库）,2026-12-11,used,ep46
 etw. ins Verhältnis setzen / einordnen,,Ausdruck,把……放到参照里看,,,工作（年终大会词库）,2026-12-11,used,ep45
@@ -913,7 +913,7 @@ der Mic-Drop-Moment,der,Nomen,“扔麦”时刻，完美收场,,,工作（年�
 Kein Druck!,,Ausdruck,没压力哦！（反话，其实很有压力）,,,工作（年终大会词库）,2026-12-11,unused,
 Spaß beiseite,,Ausdruck,玩笑归玩笑,,,工作（年终大会词库）,2026-12-11,unused,
 eine offene Rechnung haben,,Ausdruck,还有笔账没算,,,工作（年终大会词库）,2026-12-11,unused,
-Drück mir die Daumen!,,Ausdruck,祈祷我好运吧！（课本第 120 页也有）,,,工作（年终大会词库）,2026-12-11,unused,
+Drück mir die Daumen!,,Ausdruck,祈祷我好运吧！（课本第 120 页也有）,,,工作（年终大会词库）,2026-12-11,used,ep50
 recherchieren,,Verb,调查，查资料（两个 ch 都读 sch：re-scher-SCHIE-ren）,,,错题集,2026-12-11,used,ep36
 sich einigen auf,+ Akk.,Verb,达成一致，商定,,,错题集,2026-12-11,used,ep36
 sich fürchten vor,+ Dat.,Verb,害怕,,,错题集,2026-12-11,used,ep36
@@ -950,7 +950,7 @@ das Risiko,"das, Risiken",Nomen,风险,,,错题集,2026-12-12,used,ep37
 die Krisensituation,"die, -en",Nomen,危机状况,,,错题集,2026-12-12,used,ep37
 die Trennung,"die, -en",Nomen,分开、分手（sich trennen）,,,错题集,2026-12-12,used,ep37
 eigene Wege gehen,,Ausdruck,各走各的路（eigen ≠ einige）,,,错题集,2026-12-12,used,ep37
-der Todesfall,"der, ¨-e",Nomen,死亡事件,,,错题集,2026-12-12,unused,
+der Todesfall,"der, ¨-e",Nomen,死亡事件,,,错题集,2026-12-12,used,ep50
 der Wendepunkt,"der, -e",Nomen,转折点,,,错题集,2026-12-12,used,ep37
 bisher,,Adverb,到目前为止,,,错题集,2026-12-12,used,ep37
 das Ereignis,"das, -se",Nomen,事件（≠ das Ergebnis 结果）,,,错题集,2026-12-12,used,ep37
@@ -978,7 +978,7 @@ die Bescherung,"die, -en",Nomen,圣诞节送礼物/拆礼物的时刻（平安�
 umkehren,kehrt um · kehrte um · ist umgekehrt,Verb,掉头；返回；颠倒,Wir müssen umkehren.,我们必须掉头回去。,生活,2026-12-13,used,ep49
 nachvollziehbar,,Adjektiv,可理解的；说得通的,Das ist nachvollziehbar.,这可以理解。,生活,2026-12-13,used,ep38
 zur Welt kommen,"kam zur Welt, ist zur Welt gekommen",Ausdruck,出生,,,错题集,2026-12-14,used,ep44
-der Soldat,"der, -en（n-变格）",Nomen,士兵,,,错题集,2026-12-14,unused,
+der Soldat,"der, -en（n-变格）",Nomen,士兵,,,错题集,2026-12-14,used,ep50
 die Wolke,"die, -n",Nomen,云,,,错题集,2026-12-14,used,ep44
 auf Wolke sieben sein,,Ausdruck,非常非常幸福,,,错题集,2026-12-14,used,ep42
 der Treffer,"der, -",Nomen,（搜索）结果；命中,,,错题集,2026-12-14,used,ep42

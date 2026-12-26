@@ -1,8 +1,8 @@
-# A1–B1 语法树（自动生成，2026-12-25）
+# A1–B1 语法树（自动生成，2026-12-26）
 
 每个节点 = 一份专题讲义。状态来自错题档案：缺口（错 ≥3 次且没巩固）→ 薄弱 → 巩固中 → 稳定；没有错题的节点：有视频 / 练习册的标「学过·未检验」，A1/A2 基础标「基础·未检验」，B1 没材料的标「未学」。
 
-统计：薄弱 14，未学 1，学过·未检验 31，基础·未检验 3，巩固中 12；讲义已写 24 / 61。
+统计：薄弱 13，学过·未检验 33，基础·未检验 2，巩固中 13；讲义已写 26 / 61。
 
 ## 1 动词与时态
 
@@ -34,10 +34,10 @@
 |---|---|---|---|---|---|---|
 | A1 | 名词的性与复数（Genus und Plural） `genus-plural` | 巩固中 | 7 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html) |  |  |
 | A1 | 第一 / 四格冠词（Artikel im Nominativ und Akkusativ） `nom-akk-artikel` | 薄弱 | 5 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/genus-plural.html) | [ep42](https://jiedong726.github.io/Germanlearning/videos/ep42.html) |  |
-| A1 | kein / nicht 否定（Negation） `negation` | 基础·未检验 |  |  |  |  |
+| A1 | kein / nicht 否定（Negation） `negation` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/mittelfeld-nicht.html) |  |  |
 | A2 | 第三格（冠词、名词词尾）（Dativ） `dativ` | 薄弱 | 4 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/dativ.html) |  | [1](https://jiedong726.github.io/Germanlearning/B1_Dativ_Beruf_Training.html) |
 | B1 | 第二格（Genitiv） `genitiv` | 学过·未检验 |  |  | [ep44](https://jiedong726.github.io/Germanlearning/videos/ep44.html) | [1](https://jiedong726.github.io/Germanlearning/B1.1.%20Grammer.Genitive.html) |
-| B1 | n-变格（der Kollege → den Kollegen）（n-Deklination） `n-deklination` | 未学 |  |  |  |  |
+| B1 | n-变格（der Kollege → den Kollegen）（n-Deklination） `n-deklination` | 学过·未检验 |  |  | [ep50](https://jiedong726.github.io/Germanlearning/videos/ep50.html) |  |
 
 ## 3 代词
 
@@ -57,7 +57,7 @@
 |---|---|---|---|---|---|---|
 | A1 | 形容词作表语（Das ist gut.）（prädikative Adjektive） `adj-praedikativ` | 巩固中 | 2 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html) |  |  |
 | A2 | 形容词变格（定冠词 / 不定冠词 / 无冠词）（Adjektivdeklination） `adj-deklination` | 薄弱 | 4 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/adj-deklination.html) | [ep08](https://jiedong726.github.io/Germanlearning/videos/ep08.html) [ep19](https://jiedong726.github.io/Germanlearning/videos/ep19.html) |  |
-| A2 | 比较级和最高级（Komparativ und Superlativ） `komparativ` | 薄弱 | 1 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/komparativ.html) | [ep15](https://jiedong726.github.io/Germanlearning/videos/ep15.html) |  |
+| A2 | 比较级和最高级（Komparativ und Superlativ） `komparativ` | 巩固中 | 1 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/komparativ.html) | [ep15](https://jiedong726.github.io/Germanlearning/videos/ep15.html) |  |
 | B1 | als / wie / genauso … wie（Vergleichssätze） `vergleich` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/komparativ.html) | [ep27](https://jiedong726.github.io/Germanlearning/videos/ep27.html) |  |
 | B1 | 分词作形容词（interessant / interessiert）（Partizipien als Adjektive） `partizip-adj` | 巩固中 | 2 |  | [ep49](https://jiedong726.github.io/Germanlearning/videos/ep49.html) |  |
 | B1 | 名词化形容词（der Angestellte）（substantivierte Adjektive） `adj-nominal` | 学过·未检验 |  |  | [ep47](https://jiedong726.github.io/Germanlearning/videos/ep47.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Substantivierte_Adjektive_Beruf_Sprechen.html) |
@@ -80,7 +80,7 @@
 | A1 | W- 问句和是非问句（W-Fragen und Ja/Nein-Fragen） `fragen` | 学过·未检验 |  | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/v2-inversion.html) |  |  |
 | A2 | 并列连词 und / aber / oder / denn / sondern（Konjunktionen (Position 0)） `konj-hauptsatz` | 学过·未检验 |  |  |  | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) |
 | A2 | 从句语序：dass / weil / wenn / ob，动词放句末（Nebensatz: Verb am Ende） `nebensatz` | 巩固中 | 4 |  | [ep30](https://jiedong726.github.io/Germanlearning/videos/ep30.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) |
-| A2 | 句中词序和 nicht 的位置（Satzmitte und Position von nicht） `mittelfeld-nicht` | 薄弱 | 1 |  |  |  |
+| A2 | 句中词序和 nicht 的位置（Satzmitte und Position von nicht） `mittelfeld-nicht` | 薄弱 | 1 | [讲义](https://jiedong726.github.io/Germanlearning/grammatik/thema/mittelfeld-nicht.html) |  |  |
 | B1 | 时间从句 als / wenn / während / bevor / nachdem / seit / bis / sobald（Temporalsätze） `temporalsatz` | 学过·未检验 |  |  | [ep06](https://jiedong726.github.io/Germanlearning/videos/ep06.html) [ep11](https://jiedong726.github.io/Germanlearning/videos/ep11.html) [ep21](https://jiedong726.github.io/Germanlearning/videos/ep21.html) |  |
 | B1 | 原因和结果：weil / da / denn / deshalb / darum / sodass（kausale und konsekutive Verbindungen） `kausal-konsekutiv` | 学过·未检验 |  |  | [ep13](https://jiedong726.github.io/Germanlearning/videos/ep13.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) [2](https://jiedong726.github.io/Germanlearning/B1_Lassen_Konsekutivsatz_Beruf.html) |
 | B1 | obwohl / trotzdem / trotz（konzessive Verbindungen） `konzessiv` | 学过·未检验 |  |  | [ep24](https://jiedong726.github.io/Germanlearning/videos/ep24.html) | [1](https://jiedong726.github.io/Germanlearning/B1_Satzverbindungen_Weil_Da_Deshalb_Wenn_Falls_Obwohl_Trotzdem.html) |
